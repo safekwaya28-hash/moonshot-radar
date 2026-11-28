@@ -1,11 +1,13 @@
 # SCAN C — Meta / Flywheel
-**2026-11-28 21:54 UTC** · cambios estructurales de días/semanas · nunca es orden de compra: la entrada la decides tú
+**2026-11-28 22:59 UTC** · cambios estructurales de días/semanas · nunca es orden de compra: la entrada la decides tú
+
+> GeckoTerminal no disponible: no responde: https://api.geckoterminal.com/api/v2/networks/solana/new_pools
 
 ## Metas por token de pago (0 activándose)
 
 ### ⚪ en observación — SPCX
 - **Quote:** `SPCXxcqXj6e5dJDVNovHN8744zkbhM2bYudU45BimGb`
-- **Pools nuevos:** 1h 4 (antes 0) · 6h 4 (antes 0, nuevo) · 24h 4 (antes 0, nuevo)
+- **Pools nuevos:** 1h 0 (antes 4) · 6h 4 (antes 0, nuevo) · 24h 4 (antes 0, nuevo)
 
 ### ⚪ en observación — ANT
 - **Quote:** `ANTBTZQ1EUuTxUs3tfeampxdqTWPHmwyJmcWj4xoAyNe`
@@ -33,7 +35,7 @@
 
 ### ⚪ en observación — Artcoin
 - **Quote:** `HnRPNwcYZFhsuRg5ChqdBEUR7DLx1XrGXdYkuSBqpump`
-- **Pools nuevos:** 1h 1 (antes 0) · 6h 1 (antes 0, nuevo) · 24h 1 (antes 0, nuevo)
+- **Pools nuevos:** 1h 0 (antes 1) · 6h 1 (antes 0, nuevo) · 24h 1 (antes 0, nuevo)
 
 ### ⚪ en observación — updog
 - **Quote:** `77HqxiDCgYfXUsDXDD6YVefPhTTz1Z2n8jX4gTxipump`
@@ -47,7 +49,7 @@
 
 ### 🟡 FLYWHEEL ACELERANDO — Exponent Yield Exchange (Yield)
 - **Ingresos 7d:** $85.1k · 7d anteriores $4.5k · cambio 19.0×
-- **Ingresos 24h:** $494 · 24h anteriores $6.4k · -92% (¿sigue acelerando hoy?)
+- **Ingresos 24h:** $507 · 24h anteriores $6.4k · -92% (¿sigue acelerando hoy?)
 - **A holders (recompras/quemas/repartos) 7d:** —
 - **Token:** sin token listado en CoinGecko
 
