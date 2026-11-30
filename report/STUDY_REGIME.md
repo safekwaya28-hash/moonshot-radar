@@ -1,7 +1,7 @@
 # ESTUDIO · por trimestre (¿funciona en todos o solo en uno?)
-**2026-11-29 19:15 UTC** · fuente: todas las graduadas de pump.fun (PumpSwap)
+**2026-11-30 01:28 UTC** · fuente: todas las graduadas de pump.fun (PumpSwap)
 
-- Monedas revisadas: **58,620 / 206,007** (28%) · con pico ≥ $500k: **12,078**
+- Monedas revisadas: **58,707 / 206,007** (28%) · con pico ≥ $500k: **12,094**
 
 EV por trimestre de entrada (entre paréntesis, nº de operaciones y % que cobró ≥10x):
 
