@@ -1,60 +1,53 @@
 # SCAN C — Meta / Flywheel
-**2026-11-30 12:24 UTC** · cambios estructurales de días/semanas · nunca es orden de compra: la entrada la decides tú
+**2026-12-01 02:38 UTC** · cambios estructurales de días/semanas · nunca es orden de compra: la entrada la decides tú
 
-> GeckoTerminal no disponible: no responde: https://api.geckoterminal.com/api/v2/networks/solana/new_pools
+## Metas por token de pago (0 activándose)
 
-## Metas por token de pago (1 activándose)
+### ⚪ en observación — CARDS
+- **Quote:** `CARDSccUMFKoPRZxt5vt3ksUbxEFEcnZ3H2pd3dKxYjp`
+- **Pools nuevos:** 1h 2 (antes 0) · 6h 2 (antes 0, nuevo) · 24h 2 (antes 0, nuevo)
 
-### 🟡 META ACTIVÁNDOSE — TikTok
-- **Quote:** `2ivZ5tAGejZ8kABgEN22jNcFeXBZ64MSfFdYV8MFiTTK`
-- **Pools nuevos:** 1h 0 (antes 0) · 6h 0 (antes 26, -100%) · 24h 26 (antes 0, nuevo)
-- **Amplitud (24h):** 26 tokens distintos · 0 superan $100k · 0 superan $1M · el mayor = — del volumen
-- **Token de pago:** MC $10.9k · volumen 24h $1.72M · liquidez $7.0k
-- **Líder (más volumen):** Tako `HtgvuSwSuoJmpX1QUi4W8mnVTaLGVaFNnfp4hLdQpump` · MC — · vol 24h — · 24h None%
-- **Líder (mayor subida 24h):** Tako `HtgvuSwSuoJmpX1QUi4W8mnVTaLGVaFNnfp4hLdQpump` · MC — · vol 24h — · 24h None%
-- **Catalizador:** META ACCELERATION (pools 24h nuevo)
-
-### ⚪ en observación — SPCX
-- **Quote:** `SPCXxcqXj6e5dJDVNovHN8744zkbhM2bYudU45BimGb`
-- **Pools nuevos:** 1h 0 (antes 0) · 6h 0 (antes 5, -100%) · 24h 6 (antes 4, +50%)
-
-### ⚪ en observación — WOJAK
-- **Quote:** `8J69rbLTzWWgUJziFY8jeu5tDwEPBwUz4pKBMr5rpump`
-- **Pools nuevos:** 1h 0 (antes 0) · 6h 0 (antes 0, —) · 24h 3 (antes 0, nuevo)
+### ⚪ en observación — Pois
+- **Quote:** `CM65K38bqGePYkNQBjGRRDYMhyxgh9xTQg2HPQTFpump`
+- **Pools nuevos:** 1h 2 (antes 0) · 6h 2 (antes 0, nuevo) · 24h 2 (antes 0, nuevo)
 
 ### ⚪ en observación — ANT
 - **Quote:** `ANTBTZQ1EUuTxUs3tfeampxdqTWPHmwyJmcWj4xoAyNe`
-- **Pools nuevos:** 1h 0 (antes 0) · 6h 0 (antes 0, —) · 24h 2 (antes 2, +0%)
+- **Pools nuevos:** 1h 1 (antes 0) · 6h 1 (antes 0, nuevo) · 24h 1 (antes 2, -50%)
 
-### ⚪ en observación — TSLAx
-- **Quote:** `XsDoVfqeBukxuZHWhdvWHBhgEHjGNst4MLodqsJHzoB`
-- **Pools nuevos:** 1h 0 (antes 0) · 6h 0 (antes 0, —) · 24h 2 (antes 0, nuevo)
+### ⚪ en observación — WETH
+- **Quote:** `7vfCXTUXx5WJV5JADk17DUJ4ksgau7utNKj4b963voxs`
+- **Pools nuevos:** 1h 1 (antes 0) · 6h 1 (antes 0, nuevo) · 24h 1 (antes 0, nuevo)
 
-### ⚪ en observación — PUMP
-- **Quote:** `pumpCmXqMfrsAkQ5r49WcJnRayYRqmXz6ae8H7H9Dfn`
-- **Pools nuevos:** 1h 0 (antes 0) · 6h 0 (antes 0, —) · 24h 1 (antes 2, -50%)
+### ⚪ en observación — Aircoin
+- **Quote:** `ntHUtpTDBYpDknJUHhLRPbdN8GrR3p5PCyvTWwwpump`
+- **Pools nuevos:** 1h 0 (antes 0) · 6h 0 (antes 0, —) · 24h 0 (antes 0, —)
 
-### ⚪ en observación — DOGE
-- **Quote:** `DoGEV7LASBkQbibMc5k5vKnTZoMg423GpJ5QtJEGfm7R`
-- **Pools nuevos:** 1h 0 (antes 0) · 6h 0 (antes 1, -100%) · 24h 1 (antes 0, nuevo)
+### ⚪ en observación — ANTHRP
+- **Quote:** `Pren1FvFX6J3E4kXhJuCiAD5aDmGEb7qJRncwA8Lkhw`
+- **Pools nuevos:** 1h 0 (antes 0) · 6h 0 (antes 0, —) · 24h 0 (antes 0, —)
 
-### ⚪ en observación — hSOL
-- **Quote:** `he1iusmfkpAdwvxLNGV8Y1iSbj4rUy6yMhEA3fotn9A`
-- **Pools nuevos:** 1h 0 (antes 0) · 6h 0 (antes 0, —) · 24h 1 (antes 0, nuevo)
+### ⚪ en observación — SPCX
+- **Quote:** `SPCXxcqXj6e5dJDVNovHN8744zkbhM2bYudU45BimGb`
+- **Pools nuevos:** 1h 0 (antes 0) · 6h 0 (antes 0, —) · 24h 0 (antes 6, -100%)
 
-### ⚪ en observación — AAPLx
-- **Quote:** `XsbEhLAtcf6HdfpFZ5xEMdqW8nfAvcsP5bdudRLJzJp`
-- **Pools nuevos:** 1h 0 (antes 0) · 6h 0 (antes 1, -100%) · 24h 1 (antes 0, nuevo)
+### ⚪ en observación — MSFTx
+- **Quote:** `XspzcW1PRtgf6Wj92HCiZdjzKCyFekVD8P5Ueh3dRMX`
+- **Pools nuevos:** 1h 0 (antes 0) · 6h 0 (antes 0, —) · 24h 0 (antes 0, —)
 
-### ⚪ en observación — MUMU
-- **Quote:** `9wkT6yFntUcjFZoQ8N97K1wcisH4LjVFYFdoqgFBcJgW`
-- **Pools nuevos:** 1h 0 (antes 0) · 6h 0 (antes 0, —) · 24h 1 (antes 0, nuevo)
+### ⚪ en observación — Blazely
+- **Quote:** `GxHr6tdvmMmih5fUU6fgAiJa6vnVwDbnCUFDN7vh3964`
+- **Pools nuevos:** 1h 0 (antes 0) · 6h 0 (antes 0, —) · 24h 0 (antes 0, —)
+
+### ⚪ en observación — ZCAT
+- **Quote:** `HcRLc9VDgjLeK154xDawfb1dmVJ98DoSqcwTHGqiDeJR`
+- **Pools nuevos:** 1h 0 (antes 0) · 6h 0 (antes 0, —) · 24h 0 (antes 0, —)
 
 ## Plataformas con ingresos acelerando (DefiLlama)
 
 ### 🟡 FLYWHEEL ACELERANDO — Exponent Yield Exchange (Yield)
-- **Ingresos 7d:** $85.1k · 7d anteriores $4.4k · cambio 19.2×
-- **Ingresos 24h:** $358 · 24h anteriores $507 · -29% (¿sigue acelerando hoy?)
+- **Ingresos 7d:** $85.4k · 7d anteriores $4.3k · cambio 19.9×
+- **Ingresos 24h:** $691 · 24h anteriores $358 · +93% (¿sigue acelerando hoy?)
 - **A holders (recompras/quemas/repartos) 7d:** —
 - **Token:** sin token listado en CoinGecko
 
