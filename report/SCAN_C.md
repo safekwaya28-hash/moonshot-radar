@@ -1,5 +1,7 @@
 # SCAN C — Meta / Flywheel
-**2026-12-02 16:15 UTC** · cambios estructurales de días/semanas · nunca es orden de compra: la entrada la decides tú
+**2026-12-02 17:02 UTC** · cambios estructurales de días/semanas · nunca es orden de compra: la entrada la decides tú
+
+> GeckoTerminal no disponible: no responde: https://api.geckoterminal.com/api/v2/networks/solana/new_pools
 
 ## Metas por token de pago (0 activándose)
 
@@ -47,7 +49,7 @@
 
 ### 🟡 FLYWHEEL ACELERANDO — Exponent Yield Exchange (Yield)
 - **Ingresos 7d:** $88.4k · 7d anteriores $3.4k · cambio 26.3×
-- **Ingresos 24h:** $389 · 24h anteriores $691 · -44% (¿sigue acelerando hoy?)
+- **Ingresos 24h:** $383 · 24h anteriores $691 · -45% (¿sigue acelerando hoy?)
 - **A holders (recompras/quemas/repartos) 7d:** —
 - **Token:** sin token listado en CoinGecko
 
