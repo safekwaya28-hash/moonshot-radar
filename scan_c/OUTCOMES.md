@@ -1,12 +1,12 @@
 # OUTCOMES — qué pasó después de cada decisión (incluidas las descartadas)
-**2026-12-01 21:23 UTC** · 2557 monedas seguidas · la decisión original nunca se cambia
+**2026-12-02 16:15 UTC** · 2557 monedas seguidas · la decisión original nunca se cambia
 
 | Escáner | Decisión | Monedas | con 24h | Mediana MC 24h / inicial | Muertas a 24h (≤ −50%) | Máx. ≥2x | ≥5x | ≥10x | 2x antes de −30% | 5x antes de −50% | 10x antes de −70% |
 |---|---|---|---|---|---|---|---|---|---|---|---|
 | A | NO | 1 | 1 | 1.00x | 0% | 0% | 0% | 0% | 0% (n=1) | 0% (n=1) | — |
 | B | DESCARTAR | 1412 | 843 | 0.32x | 74% | 23% | 5% | 2% | 4% (n=1316) | 3% (n=1305) | 2% (n=957) |
 | B | FUERA | 174 | 135 | 0.43x | 80% | 47% | 9% | 2% | 8% (n=138) | 8% (n=132) | 17% (n=18) |
-| B | WATCH | 656 | 497 | 0.25x | 90% | 38% | 11% | 5% | 11% (n=501) | 8% (n=497) | 6% (n=385) |
+| B | WATCH | 656 | 497 | 0.25x | 90% | 38% | 11% | 5% | 11% (n=501) | 8% (n=497) | 6% (n=386) |
 | C-meta | 🟡 META ACTIVÁNDOSE | 313 | 180 | 0.86x | 28% | 24% | 7% | 2% | 41% (n=99) | 25% (n=65) | 10% (n=39) |
 | C-meta | 🟢 CANDIDATA | 1 | 1 | 0.03x | 100% | 0% | 0% | 0% | 0% (n=1) | 0% (n=1) | 0% (n=1) |
 
