@@ -1,5 +1,5 @@
 # SCAN C — Meta / Flywheel
-**2026-12-05 01:53 UTC** · cambios estructurales de días/semanas · nunca es orden de compra: la entrada la decides tú
+**2026-12-05 09:52 UTC** · cambios estructurales de días/semanas · nunca es orden de compra: la entrada la decides tú
 
 > GeckoTerminal no disponible: no responde: https://api.geckoterminal.com/api/v2/networks/solana/new_pools
 
@@ -7,49 +7,49 @@
 
 ### 🟡 META ACTIVÁNDOSE — HYPE
 - **Quote:** `98sMhvDwXj1RQi5c5Mndm3vPe9cBqPrbLaufMXFNMh5g`
-- **Pools nuevos:** 1h 0 (antes 0) · 6h 0 (antes 13, -100%) · 24h 13 (antes 0, nuevo)
+- **Pools nuevos:** 1h 0 (antes 0) · 6h 0 (antes 0, —) · 24h 13 (antes 0, nuevo)
 - **Amplitud (24h):** 13 tokens distintos · 0 superan $100k · 0 superan $1M · el mayor = 100% del volumen ⚠️ una sola moneda domina: puede no ser una moda
-- **Token de pago:** MC $64.8k · volumen 24h $5.38M · liquidez $2.23M
-- **Líder (más volumen):** HI `AHGfqUn9GjGUtw4HtBPi7ay354ditNr5cfAcoaQaZyKd` · MC $3.0k · vol 24h $45.4k · 24h -8.84%
-- **Líder (mayor subida 24h):** HI `AHGfqUn9GjGUtw4HtBPi7ay354ditNr5cfAcoaQaZyKd` · MC $3.0k · vol 24h $45.4k · 24h -8.84%
+- **Token de pago:** MC $64.4k · volumen 24h $4.60M · liquidez $2.27M
+- **Líder (más volumen):** HI `AHGfqUn9GjGUtw4HtBPi7ay354ditNr5cfAcoaQaZyKd` · MC $2.9k · vol 24h $45.4k · 24h -12.05%
+- **Líder (mayor subida 24h):** HI `AHGfqUn9GjGUtw4HtBPi7ay354ditNr5cfAcoaQaZyKd` · MC $2.9k · vol 24h $45.4k · 24h -12.05%
 - **Catalizador:** META ACCELERATION (pools 24h nuevo)
 - **Riesgos:** liquidez 0% del MC
 
 ### ⚪ en observación — PUMP
 - **Quote:** `pumpCmXqMfrsAkQ5r49WcJnRayYRqmXz6ae8H7H9Dfn`
-- **Pools nuevos:** 1h 0 (antes 0) · 6h 0 (antes 7, -100%) · 24h 7 (antes 2, +250%)
+- **Pools nuevos:** 1h 0 (antes 0) · 6h 0 (antes 0, —) · 24h 7 (antes 2, +250%)
 
 ### ⚪ en observación — NVDAx
 - **Quote:** `Xsc9qvGR1efVDFGLrVsmkzv3qi45LTBjeUKSPmx9qEh`
-- **Pools nuevos:** 1h 0 (antes 0) · 6h 0 (antes 5, -100%) · 24h 5 (antes 1, +400%)
+- **Pools nuevos:** 1h 0 (antes 0) · 6h 0 (antes 0, —) · 24h 5 (antes 1, +400%)
 
 ### ⚪ en observación — WBTC
 - **Quote:** `3NZ9JMVBmGAqocybic2c7LQCJScmgsAZ6vQqTDzcqmJh`
-- **Pools nuevos:** 1h 0 (antes 0) · 6h 0 (antes 2, -100%) · 24h 2 (antes 0, nuevo)
+- **Pools nuevos:** 1h 0 (antes 0) · 6h 0 (antes 0, —) · 24h 2 (antes 0, nuevo)
 
 ### ⚪ en observación — ANT
 - **Quote:** `ANTBTZQ1EUuTxUs3tfeampxdqTWPHmwyJmcWj4xoAyNe`
-- **Pools nuevos:** 1h 0 (antes 0) · 6h 0 (antes 1, -100%) · 24h 1 (antes 0, nuevo)
+- **Pools nuevos:** 1h 0 (antes 0) · 6h 0 (antes 0, —) · 24h 1 (antes 0, nuevo)
 
 ### ⚪ en observación — SPCX
 - **Quote:** `SPCXxcqXj6e5dJDVNovHN8744zkbhM2bYudU45BimGb`
-- **Pools nuevos:** 1h 0 (antes 0) · 6h 0 (antes 1, -100%) · 24h 1 (antes 0, nuevo)
+- **Pools nuevos:** 1h 0 (antes 0) · 6h 0 (antes 0, —) · 24h 1 (antes 0, nuevo)
 
 ### ⚪ en observación — CARDS
 - **Quote:** `CARDSccUMFKoPRZxt5vt3ksUbxEFEcnZ3H2pd3dKxYjp`
-- **Pools nuevos:** 1h 0 (antes 0) · 6h 0 (antes 1, -100%) · 24h 1 (antes 0, nuevo)
+- **Pools nuevos:** 1h 0 (antes 0) · 6h 0 (antes 0, —) · 24h 1 (antes 0, nuevo)
 
 ### ⚪ en observación — GMEx
 - **Quote:** `Xsf9mBktVB9BSU5kf4nHxPq5hCBJ2j2ui3ecFGxPRGc`
-- **Pools nuevos:** 1h 0 (antes 0) · 6h 0 (antes 1, -100%) · 24h 1 (antes 0, nuevo)
+- **Pools nuevos:** 1h 0 (antes 0) · 6h 0 (antes 0, —) · 24h 1 (antes 0, nuevo)
 
 ### ⚪ en observación — ICG
 - **Quote:** `Gx5pseus49D1J29f7pahFHKu7vFqiJVtFsiFKPr6pump`
-- **Pools nuevos:** 1h 0 (antes 0) · 6h 0 (antes 1, -100%) · 24h 1 (antes 0, nuevo)
+- **Pools nuevos:** 1h 0 (antes 0) · 6h 0 (antes 0, —) · 24h 1 (antes 0, nuevo)
 
 ### ⚪ en observación — FALCON
 - **Quote:** `3JpsrHbm6VXMLfqctxeRp65JULFVyjYXJB1Zxcq8pump`
-- **Pools nuevos:** 1h 0 (antes 0) · 6h 0 (antes 1, -100%) · 24h 1 (antes 0, nuevo)
+- **Pools nuevos:** 1h 0 (antes 0) · 6h 0 (antes 0, —) · 24h 1 (antes 0, nuevo)
 
 ## Plataformas con ingresos acelerando (DefiLlama)
 
@@ -65,6 +65,12 @@
 - **A holders (recompras/quemas/repartos) 7d:** $270.7k
 - **Token:** sin token listado en CoinGecko
 
+### 🟡 FLYWHEEL ACELERANDO — Sanctum Validator LSTs (Liquid Staking)
+- **Ingresos 7d:** $214.5k · 7d anteriores $86.9k · cambio 2.5×
+- **Ingresos 24h:** $163.8k · 24h anteriores $11.7k · +1300% (¿sigue acelerando hoy?)
+- **A holders (recompras/quemas/repartos) 7d:** $0
+- **Token:** sin token listado en CoinGecko
+
 ### 🟡 FLYWHEEL ACELERANDO — Binance Staked SOL (Liquid Staking)
 - **Ingresos 7d:** $147.8k · 7d anteriores $67.9k · cambio 2.2×
 - **Ingresos 24h:** $21.1k · 24h anteriores $12.5k · +69% (¿sigue acelerando hoy?)
@@ -72,9 +78,9 @@
 - **Token:** sin token listado en CoinGecko
 
 ### 🟡 FLYWHEEL ACELERANDO — Render Network BME (DePIN)
-- **Ingresos 7d:** $89.2k · 7d anteriores $33.2k · cambio 2.7×
-- **Ingresos 24h:** $24.6k · 24h anteriores $25.0k · -1% (¿sigue acelerando hoy?)
-- **A holders (recompras/quemas/repartos) 7d:** $84.8k
+- **Ingresos 7d:** $89.1k · 7d anteriores $33.2k · cambio 2.7×
+- **Ingresos 24h:** $24.5k · 24h anteriores $25.0k · -2% (¿sigue acelerando hoy?)
+- **A holders (recompras/quemas/repartos) 7d:** $84.7k
 - **Token:** sin token listado en CoinGecko
 
 ### 🟡 FLYWHEEL ACELERANDO — Jupiter Developer Platform (Developer Tools)
