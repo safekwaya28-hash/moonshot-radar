@@ -1,5 +1,5 @@
 # SCAN C — Meta / Flywheel
-**2026-12-05 01:25 UTC** · cambios estructurales de días/semanas · nunca es orden de compra: la entrada la decides tú
+**2026-12-05 01:53 UTC** · cambios estructurales de días/semanas · nunca es orden de compra: la entrada la decides tú
 
 > GeckoTerminal no disponible: no responde: https://api.geckoterminal.com/api/v2/networks/solana/new_pools
 
@@ -9,7 +9,7 @@
 - **Quote:** `98sMhvDwXj1RQi5c5Mndm3vPe9cBqPrbLaufMXFNMh5g`
 - **Pools nuevos:** 1h 0 (antes 0) · 6h 0 (antes 13, -100%) · 24h 13 (antes 0, nuevo)
 - **Amplitud (24h):** 13 tokens distintos · 0 superan $100k · 0 superan $1M · el mayor = 100% del volumen ⚠️ una sola moneda domina: puede no ser una moda
-- **Token de pago:** MC $65.3k · volumen 24h $5.23M · liquidez $2.27M
+- **Token de pago:** MC $64.8k · volumen 24h $5.38M · liquidez $2.23M
 - **Líder (más volumen):** HI `AHGfqUn9GjGUtw4HtBPi7ay354ditNr5cfAcoaQaZyKd` · MC $3.0k · vol 24h $45.4k · 24h -8.84%
 - **Líder (mayor subida 24h):** HI `AHGfqUn9GjGUtw4HtBPi7ay354ditNr5cfAcoaQaZyKd` · MC $3.0k · vol 24h $45.4k · 24h -8.84%
 - **Catalizador:** META ACCELERATION (pools 24h nuevo)
