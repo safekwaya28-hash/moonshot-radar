@@ -1,8 +1,8 @@
 # ESTUDIO · ¿qué entrada y qué forma de vender dan más 10x–50x cobrados?
-**2026-12-07 01:52 UTC** · fuente: todas las graduadas de pump.fun (PumpSwap)
+**2026-12-07 11:35 UTC** · fuente: todas las graduadas de pump.fun (PumpSwap)
 
-- Monedas revisadas: **59,849 / 206,007** (29%) · con pico ≥ $500k: **12,337**
-- Entradas simuladas: **1,075 monedas** · **100% con < 180 días de datos después** (⚠️ con tanta censura el estudio todavía no puede afirmar nada sobre 50x)
+- Monedas revisadas: **59,935 / 206,007** (29%) · con pico ≥ $500k: **12,348**
+- Entradas simuladas: **1,076 monedas** · **100% con < 180 días de datos después** (⚠️ con tanta censura el estudio todavía no puede afirmar nada sobre 50x)
 
 ## Ranking (EV = lo que multiplicas de media por operación, cobrado con esa regla de venta)
 
@@ -10,20 +10,20 @@
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
 | 1 | dd70_mc50k_72h_base | trailing | 133 | 2.46x | 0.76x–3.77x | 0.95x ⚠️ | 0.95x | 1.21x | 1% | 1% | -24% | -26% |
 | 2 | dd85_mc50k_72h_base | trailing | 133 | 2.46x | 0.76x–3.77x | 0.95x ⚠️ | 0.95x | 1.21x | 1% | 1% | -24% | -26% |
-| 3 | dd85_mc150k_72h_base | trailing | 139 | 2.39x | 0.80x–3.65x | 0.94x ⚠️ | 0.94x | 1.21x | 1% | 1% | +1977% | -25% |
-| 4 | dd70_mc150k_72h_base | trailing | 141 | 2.37x | 0.80x–3.61x | 0.94x ⚠️ | 0.94x | 1.21x | 1% | 1% | +1977% | -25% |
+| 3 | dd85_mc150k_72h_base | trailing | 140 | 2.38x | 0.80x–3.65x | 0.94x ⚠️ | 0.94x | 1.21x | 1% | 1% | +1977% | -25% |
+| 4 | dd70_mc150k_72h_base | trailing | 142 | 2.36x | 0.80x–3.61x | 0.94x ⚠️ | 0.94x | 1.21x | 1% | 1% | +1977% | -25% |
 | 5 | dd70_mc50k_72h_base | escalonada | 133 | 1.84x | 0.76x–2.59x | 0.96x ⚠️ | 0.95x | 1.23x | 1% | 1% | -21% | -22% |
 | 6 | dd85_mc50k_72h_base | escalonada | 133 | 1.84x | 0.76x–2.59x | 0.96x ⚠️ | 0.95x | 1.23x | 1% | 1% | -21% | -22% |
-| 7 | dd85_mc150k_72h_base | escalonada | 139 | 1.79x | 0.80x–2.51x | 0.95x ⚠️ | 0.95x | 1.22x | 1% | 1% | +1133% | -22% |
-| 8 | dd70_mc150k_72h_base | escalonada | 141 | 1.78x | 0.80x–2.49x | 0.95x ⚠️ | 0.95x | 1.21x | 1% | 1% | +1133% | -22% |
+| 7 | dd85_mc150k_72h_base | escalonada | 140 | 1.78x | 0.80x–2.51x | 0.95x ⚠️ | 0.95x | 1.22x | 1% | 1% | +1133% | -22% |
+| 8 | dd70_mc150k_72h_base | escalonada | 142 | 1.77x | 0.80x–2.49x | 0.95x ⚠️ | 0.95x | 1.21x | 1% | 1% | +1133% | -22% |
 | 9 | TIPO_SOAP_pico200k_dd75_mc50k_72h_base | trailing | 292 | 1.65x | 0.87x–2.22x | 0.95x ⚠️ | 0.95x | 1.19x | 0% | 0% | -1% | -21% |
-| 10 | REF_dd85_mc150k_sin_base | trailing | 493 | 1.45x | 0.99x–1.94x | 1.00x | 0.98x | 1.27x | 0% | 0% | +96% | -29% |
-| 11 | REF_dd70_mc150k_sin_base | trailing | 499 | 1.43x | 0.97x–1.93x | 0.99x ⚠️ | 0.98x | 1.27x | 0% | 0% | +17% | -27% |
+| 10 | REF_dd85_mc150k_sin_base | trailing | 494 | 1.45x | 0.99x–1.94x | 1.00x | 0.98x | 1.27x | 0% | 0% | +80% | -27% |
+| 11 | REF_dd70_mc150k_sin_base | trailing | 500 | 1.43x | 0.97x–1.93x | 0.99x ⚠️ | 0.98x | 1.27x | 0% | 0% | -15% | -37% |
 | 12 | TIPO_SOAP_pico200k_dd75_mc50k_72h_base | escalonada | 292 | 1.38x | 0.88x–1.72x | 0.97x ⚠️ | 0.96x | 1.21x | 0% | 0% | +4% | -18% |
-| 13 | REF_dd85_mc150k_sin_base | escalonada | 493 | 1.29x | 1.04x–1.58x | 1.02x | 0.98x | 1.28x | 0% | 0% | +116% | -22% |
-| 14 | REF_dd70_mc150k_sin_base | escalonada | 499 | 1.28x | 1.03x–1.56x | 1.01x | 0.98x | 1.28x | 0% | 0% | +37% | -22% |
-| 15 | REF_dd85_mc150k_sin_base | tuya | 493 | 1.04x | 1.04x–1.22x | 1.02x | 0.99x | 1.32x | 0% | 0% | +75% | -18% |
-| 16 | dd70_mc150k_72h_base ⭐ | tuya | 141 | 0.98x | 0.80x–0.98x | 0.96x | 0.95x | 1.23x | 0% | 0% | -9% | -20% |
+| 13 | REF_dd85_mc150k_sin_base | escalonada | 494 | 1.29x | 1.04x–1.58x | 1.02x | 0.98x | 1.28x | 0% | 0% | +105% | -20% |
+| 14 | REF_dd70_mc150k_sin_base | escalonada | 500 | 1.28x | 1.03x–1.56x | 1.01x | 0.98x | 1.28x | 0% | 0% | +5% | -29% |
+| 15 | REF_dd85_mc150k_sin_base | tuya | 494 | 1.05x | 1.04x–1.22x | 1.02x | 0.99x | 1.32x | 0% | 0% | +68% | -19% |
+| 16 | dd70_mc150k_72h_base ⭐ | tuya | 142 | 0.98x | 0.80x–0.98x | 0.96x | 0.95x | 1.23x | 0% | 0% | -9% | -20% |
 
 ⭐ = tus reglas actuales. ⚠️ = el EV pasa de ganar a perder quitando las 3 mejores: es suerte, no estrategia.
 EV > 1x = gana de media. Solo filas con ≥ 5 operaciones (con menos de ~30 los números bailan mucho).
