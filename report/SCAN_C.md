@@ -1,60 +1,52 @@
 # SCAN C — Meta / Flywheel
-**2026-12-08 07:45 UTC** · cambios estructurales de días/semanas · nunca es orden de compra: la entrada la decides tú
+**2026-12-08 17:14 UTC** · cambios estructurales de días/semanas · nunca es orden de compra: la entrada la decides tú
 
-> GeckoTerminal no disponible: no responde: https://api.geckoterminal.com/api/v2/networks/solana/new_pools
-
-## Metas por token de pago (2 activándose)
-
-### 🟡 META ACTIVÁNDOSE — PUMP
-- **Quote:** `pumpCmXqMfrsAkQ5r49WcJnRayYRqmXz6ae8H7H9Dfn`
-- **Pools nuevos:** 1h 0 (antes 0) · 6h 0 (antes 9, -100%) · 24h 17 (antes 1, +1600%)
-- **Amplitud (24h):** 17 tokens distintos · 0 superan $100k · 0 superan $1M · el mayor = 24% del volumen
-- **Token de pago:** MC $822.04M · volumen 24h $1.72M · liquidez $17.47M
-- **Líder (más volumen):** Sexcoin `GJ9GxduiW9iBcTENGKPZ9xLLjna6KkTWkRuHWNdWUF8o` · MC $3.0k · vol 24h $5.4k · 24h -38.4%
-- **Líder (mayor subida 24h):** NSFW `3yDS37SfFfUczY4HgMVkSkugZWCZmkGUaFgRBPKhnGkJ` · MC $3.0k · vol 24h $150 · 24h -3.46%
-- **Catalizador:** META ACCELERATION (pools 24h +1600%)
-- **Riesgos:** liquidez 0% del MC
+## Metas por token de pago (1 activándose)
 
 ### 🟡 META ACTIVÁNDOSE — WBTC
 - **Quote:** `3NZ9JMVBmGAqocybic2c7LQCJScmgsAZ6vQqTDzcqmJh`
-- **Pools nuevos:** 1h 0 (antes 0) · 6h 2 (antes 2, +0%) · 24h 10 (antes 3, +233%)
-- **Amplitud (24h):** 10 tokens distintos · 0 superan $100k · 0 superan $1M · el mayor = 100% del volumen ⚠️ una sola moneda domina: puede no ser una moda
-- **Token de pago:** MC $183.76M · volumen 24h $6.63M · liquidez $1.27M
-- **Líder (más volumen):** SHRINCS `BKGYsKkJ8f3CkvYWYRaP6imVg5tM2yLZHMKcDctq6x7T` · MC $84.4k · vol 24h $438.4k · 24h 89.98%
-- **Líder (mayor subida 24h):** SHRINCS `BKGYsKkJ8f3CkvYWYRaP6imVg5tM2yLZHMKcDctq6x7T` · MC $84.4k · vol 24h $438.4k · 24h 89.98%
-- **Catalizador:** META ACCELERATION (pools 24h +233%)
+- **Pools nuevos:** 1h 12 (antes 0) · 6h 12 (antes 2, +500%) · 24h 16 (antes 8, +100%)
+- **Amplitud (24h):** 16 tokens distintos · 0 superan $100k · 0 superan $1M · el mayor = 47% del volumen
+- **Token de pago:** MC $179.23M · volumen 24h $5.44M · liquidez $1.23M
+- **Líder (más volumen):** SHRINCS `BKGYsKkJ8f3CkvYWYRaP6imVg5tM2yLZHMKcDctq6x7T` · MC $117.1k · vol 24h $458.5k · 24h 212%
+- **Líder (mayor subida 24h):** SHRINCS `BKGYsKkJ8f3CkvYWYRaP6imVg5tM2yLZHMKcDctq6x7T` · MC $117.1k · vol 24h $458.5k · 24h 212%
+- **Catalizador:** META ACCELERATION (pools 24h +100%)
+
+### ⚪ en observación — PUMP
+- **Quote:** `pumpCmXqMfrsAkQ5r49WcJnRayYRqmXz6ae8H7H9Dfn`
+- **Pools nuevos:** 1h 0 (antes 0) · 6h 0 (antes 0, —) · 24h 9 (antes 9, +0%)
 
 ### ⚪ en observación — SOLANA
 - **Quote:** `7nWa2RdeRgVo2s43AW1CRDZZ7PF9KPPvTvZfbZSr9oJu`
-- **Pools nuevos:** 1h 0 (antes 0) · 6h 0 (antes 7, -100%) · 24h 7 (antes 0, nuevo)
+- **Pools nuevos:** 1h 0 (antes 0) · 6h 0 (antes 0, —) · 24h 7 (antes 0, nuevo)
+
+### ⚪ en observación — SHIPORDIE
+- **Quote:** `Ammyox1oLHUTNHGGv9a4MW8nYYM9dKD3PBW5iEFApump`
+- **Pools nuevos:** 1h 5 (antes 0) · 6h 5 (antes 0, nuevo) · 24h 5 (antes 0, nuevo)
 
 ### ⚪ en observación — SPCX
 - **Quote:** `SPCXxcqXj6e5dJDVNovHN8744zkbhM2bYudU45BimGb`
-- **Pools nuevos:** 1h 0 (antes 0) · 6h 3 (antes 0, nuevo) · 24h 3 (antes 1, +200%)
+- **Pools nuevos:** 1h 0 (antes 0) · 6h 0 (antes 3, -100%) · 24h 3 (antes 1, +200%)
 
 ### ⚪ en observación — TSLAx
 - **Quote:** `XsDoVfqeBukxuZHWhdvWHBhgEHjGNst4MLodqsJHzoB`
-- **Pools nuevos:** 1h 0 (antes 0) · 6h 3 (antes 0, nuevo) · 24h 3 (antes 0, nuevo)
+- **Pools nuevos:** 1h 0 (antes 0) · 6h 0 (antes 3, -100%) · 24h 3 (antes 0, nuevo)
 
-### ⚪ en observación — Popdog
-- **Quote:** `DwmAtQL6cxqtjvfa2tdkhJ4x4JkSGmpxcUrVWiSy4cQG`
-- **Pools nuevos:** 1h 0 (antes 0) · 6h 0 (antes 0, —) · 24h 3 (antes 0, nuevo)
+### ⚪ en observación — GOOGLx
+- **Quote:** `XsCPL9dNWBMvFtTmwcCA5v3xWPSMEBCszbQdiLLq6aN`
+- **Pools nuevos:** 1h 3 (antes 0) · 6h 3 (antes 0, nuevo) · 24h 3 (antes 0, nuevo)
 
 ### ⚪ en observación — NVDAx
 - **Quote:** `Xsc9qvGR1efVDFGLrVsmkzv3qi45LTBjeUKSPmx9qEh`
-- **Pools nuevos:** 1h 0 (antes 0) · 6h 2 (antes 0, nuevo) · 24h 2 (antes 0, nuevo)
+- **Pools nuevos:** 1h 0 (antes 0) · 6h 0 (antes 2, -100%) · 24h 2 (antes 0, nuevo)
 
-### ⚪ en observación — ZEC
-- **Quote:** `A7bdiYdS5GjqGFtxf17ppRHtDKPkkRqbKtR27dxvQXaS`
-- **Pools nuevos:** 1h 0 (antes 0) · 6h 0 (antes 0, —) · 24h 2 (antes 1, +100%)
+### ⚪ en observación — ANT
+- **Quote:** `ANTBTZQ1EUuTxUs3tfeampxdqTWPHmwyJmcWj4xoAyNe`
+- **Pools nuevos:** 1h 1 (antes 0) · 6h 1 (antes 0, nuevo) · 24h 2 (antes 3, -33%)
 
 ### ⚪ en observación — AXOLOTL
 - **Quote:** `BftctwdVFddZUKLVxbdmnBf8S7v4ctMToLzSYZNHpump`
-- **Pools nuevos:** 1h 0 (antes 0) · 6h 0 (antes 2, -100%) · 24h 2 (antes 0, nuevo)
-
-### ⚪ en observación — ALM
-- **Quote:** `Csk6nz4xeFrN5qnt1JQmSoLPtXa41iNfNWg8yn4ddrMz`
-- **Pools nuevos:** 1h 0 (antes 0) · 6h 2 (antes 0, nuevo) · 24h 2 (antes 0, nuevo)
+- **Pools nuevos:** 1h 0 (antes 0) · 6h 0 (antes 0, —) · 24h 2 (antes 0, nuevo)
 
 ## Plataformas con ingresos acelerando (DefiLlama)
 
@@ -77,9 +69,9 @@
 - **Token:** sin token listado en CoinGecko
 
 ### 🟡 FLYWHEEL ACELERANDO — StonkFun (Launchpad)
-- **Ingresos 7d:** $688.1k · 7d anteriores $131.0k · cambio 5.3×
-- **Ingresos 24h:** $35.3k · 24h anteriores $35.3k · +0% (¿sigue acelerando hoy?)
-- **A holders (recompras/quemas/repartos) 7d:** $328.9k
+- **Ingresos 7d:** $727.7k · 7d anteriores $131.0k · cambio 5.6×
+- **Ingresos 24h:** $39.6k · 24h anteriores $35.3k · +12% (¿sigue acelerando hoy?)
+- **A holders (recompras/quemas/repartos) 7d:** $351.2k
 - **Token:** sin token listado en CoinGecko
 
 ### 🟡 FLYWHEEL ACELERANDO — Sanctum Validator LSTs (Liquid Staking)
@@ -90,13 +82,13 @@
 
 ### 🟡 FLYWHEEL ACELERANDO — Orca DEX (Dexs)
 - **Ingresos 7d:** $228.8k · 7d anteriores $97.2k · cambio 2.4×
-- **Ingresos 24h:** $22.5k · 24h anteriores $21.7k · +4% (¿sigue acelerando hoy?)
+- **Ingresos 24h:** $18.0k · 24h anteriores $21.7k · -17% (¿sigue acelerando hoy?)
 - **A holders (recompras/quemas/repartos) 7d:** $21.1k
 - **Token:** sin token listado en CoinGecko
 
 ### 🟡 FLYWHEEL ACELERANDO — Render Network BME (DePIN)
 - **Ingresos 7d:** $179.3k · 7d anteriores $20.7k · cambio 8.7×
-- **Ingresos 24h:** $3.4k · 24h anteriores $65.4k · -95% (¿sigue acelerando hoy?)
+- **Ingresos 24h:** $3.7k · 24h anteriores $65.4k · -94% (¿sigue acelerando hoy?)
 - **A holders (recompras/quemas/repartos) 7d:** $170.4k
 - **Token:** sin token listado en CoinGecko
 
