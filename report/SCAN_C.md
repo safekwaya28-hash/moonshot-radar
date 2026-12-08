@@ -1,5 +1,7 @@
 # SCAN C — Meta / Flywheel
-**2026-12-08 05:28 UTC** · cambios estructurales de días/semanas · nunca es orden de compra: la entrada la decides tú
+**2026-12-08 07:45 UTC** · cambios estructurales de días/semanas · nunca es orden de compra: la entrada la decides tú
+
+> GeckoTerminal no disponible: no responde: https://api.geckoterminal.com/api/v2/networks/solana/new_pools
 
 ## Metas por token de pago (2 activándose)
 
@@ -7,7 +9,7 @@
 - **Quote:** `pumpCmXqMfrsAkQ5r49WcJnRayYRqmXz6ae8H7H9Dfn`
 - **Pools nuevos:** 1h 0 (antes 0) · 6h 0 (antes 9, -100%) · 24h 17 (antes 1, +1600%)
 - **Amplitud (24h):** 17 tokens distintos · 0 superan $100k · 0 superan $1M · el mayor = 24% del volumen
-- **Token de pago:** MC $820.96M · volumen 24h $1.77M · liquidez $17.45M
+- **Token de pago:** MC $822.04M · volumen 24h $1.72M · liquidez $17.47M
 - **Líder (más volumen):** Sexcoin `GJ9GxduiW9iBcTENGKPZ9xLLjna6KkTWkRuHWNdWUF8o` · MC $3.0k · vol 24h $5.4k · 24h -38.4%
 - **Líder (mayor subida 24h):** NSFW `3yDS37SfFfUczY4HgMVkSkugZWCZmkGUaFgRBPKhnGkJ` · MC $3.0k · vol 24h $150 · 24h -3.46%
 - **Catalizador:** META ACCELERATION (pools 24h +1600%)
@@ -15,11 +17,11 @@
 
 ### 🟡 META ACTIVÁNDOSE — WBTC
 - **Quote:** `3NZ9JMVBmGAqocybic2c7LQCJScmgsAZ6vQqTDzcqmJh`
-- **Pools nuevos:** 1h 2 (antes 0) · 6h 2 (antes 2, +0%) · 24h 10 (antes 3, +233%)
+- **Pools nuevos:** 1h 0 (antes 0) · 6h 2 (antes 2, +0%) · 24h 10 (antes 3, +233%)
 - **Amplitud (24h):** 10 tokens distintos · 0 superan $100k · 0 superan $1M · el mayor = 100% del volumen ⚠️ una sola moneda domina: puede no ser una moda
-- **Token de pago:** MC $182.65M · volumen 24h $6.77M · liquidez $1.27M
-- **Líder (más volumen):** SHRINCS `BKGYsKkJ8f3CkvYWYRaP6imVg5tM2yLZHMKcDctq6x7T` · MC $65.1k · vol 24h $421.7k · 24h 46.44%
-- **Líder (mayor subida 24h):** SHRINCS `BKGYsKkJ8f3CkvYWYRaP6imVg5tM2yLZHMKcDctq6x7T` · MC $65.1k · vol 24h $421.7k · 24h 46.44%
+- **Token de pago:** MC $183.76M · volumen 24h $6.63M · liquidez $1.27M
+- **Líder (más volumen):** SHRINCS `BKGYsKkJ8f3CkvYWYRaP6imVg5tM2yLZHMKcDctq6x7T` · MC $84.4k · vol 24h $438.4k · 24h 89.98%
+- **Líder (mayor subida 24h):** SHRINCS `BKGYsKkJ8f3CkvYWYRaP6imVg5tM2yLZHMKcDctq6x7T` · MC $84.4k · vol 24h $438.4k · 24h 89.98%
 - **Catalizador:** META ACCELERATION (pools 24h +233%)
 
 ### ⚪ en observación — SOLANA
@@ -28,11 +30,11 @@
 
 ### ⚪ en observación — SPCX
 - **Quote:** `SPCXxcqXj6e5dJDVNovHN8744zkbhM2bYudU45BimGb`
-- **Pools nuevos:** 1h 3 (antes 0) · 6h 3 (antes 0, nuevo) · 24h 3 (antes 1, +200%)
+- **Pools nuevos:** 1h 0 (antes 0) · 6h 3 (antes 0, nuevo) · 24h 3 (antes 1, +200%)
 
 ### ⚪ en observación — TSLAx
 - **Quote:** `XsDoVfqeBukxuZHWhdvWHBhgEHjGNst4MLodqsJHzoB`
-- **Pools nuevos:** 1h 3 (antes 0) · 6h 3 (antes 0, nuevo) · 24h 3 (antes 0, nuevo)
+- **Pools nuevos:** 1h 0 (antes 0) · 6h 3 (antes 0, nuevo) · 24h 3 (antes 0, nuevo)
 
 ### ⚪ en observación — Popdog
 - **Quote:** `DwmAtQL6cxqtjvfa2tdkhJ4x4JkSGmpxcUrVWiSy4cQG`
@@ -40,7 +42,7 @@
 
 ### ⚪ en observación — NVDAx
 - **Quote:** `Xsc9qvGR1efVDFGLrVsmkzv3qi45LTBjeUKSPmx9qEh`
-- **Pools nuevos:** 1h 2 (antes 0) · 6h 2 (antes 0, nuevo) · 24h 2 (antes 0, nuevo)
+- **Pools nuevos:** 1h 0 (antes 0) · 6h 2 (antes 0, nuevo) · 24h 2 (antes 0, nuevo)
 
 ### ⚪ en observación — ZEC
 - **Quote:** `A7bdiYdS5GjqGFtxf17ppRHtDKPkkRqbKtR27dxvQXaS`
@@ -52,7 +54,7 @@
 
 ### ⚪ en observación — ALM
 - **Quote:** `Csk6nz4xeFrN5qnt1JQmSoLPtXa41iNfNWg8yn4ddrMz`
-- **Pools nuevos:** 1h 2 (antes 0) · 6h 2 (antes 0, nuevo) · 24h 2 (antes 0, nuevo)
+- **Pools nuevos:** 1h 0 (antes 0) · 6h 2 (antes 0, nuevo) · 24h 2 (antes 0, nuevo)
 
 ## Plataformas con ingresos acelerando (DefiLlama)
 
