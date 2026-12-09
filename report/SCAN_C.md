@@ -1,40 +1,36 @@
 # SCAN C — Meta / Flywheel
-**2026-12-08 19:48 UTC** · cambios estructurales de días/semanas · nunca es orden de compra: la entrada la decides tú
+**2026-12-09 02:45 UTC** · cambios estructurales de días/semanas · nunca es orden de compra: la entrada la decides tú
 
 ## Metas por token de pago (1 activándose)
 
 ### 🟡 META ACTIVÁNDOSE — WBTC
 - **Quote:** `3NZ9JMVBmGAqocybic2c7LQCJScmgsAZ6vQqTDzcqmJh`
-- **Pools nuevos:** 1h 2 (antes 0) · 6h 14 (antes 0, nuevo) · 24h 18 (antes 6, +200%)
-- **Amplitud (24h):** 18 tokens distintos · 0 superan $100k · 0 superan $1M · el mayor = 31% del volumen
-- **Token de pago:** MC $183.99M · volumen 24h $5.59M · liquidez $1.25M
-- **Líder (más volumen):** SHRINCS `BKGYsKkJ8f3CkvYWYRaP6imVg5tM2yLZHMKcDctq6x7T` · MC $82.3k · vol 24h $382.9k · 24h 44.98%
-- **Líder (mayor subida 24h):** SATOSHI `F2pQNPo1uPSztSD4h7jdwhNWukwHwm75qyXGcHez5UsW` · MC $5.2k · vol 24h $2.1k · 24h 46.85%
-- **Catalizador:** META ACCELERATION (pools 24h +200%)
+- **Pools nuevos:** 1h 0 (antes 0) · 6h 0 (antes 14, -100%) · 24h 16 (antes 8, +100%)
+- **Amplitud (24h):** 16 tokens distintos · 0 superan $100k · 0 superan $1M · el mayor = 29% del volumen
+- **Token de pago:** MC $182.04M · volumen 24h $5.54M · liquidez $1.24M
+- **Líder (más volumen):** SHRINCS `BKGYsKkJ8f3CkvYWYRaP6imVg5tM2yLZHMKcDctq6x7T` · MC $48.2k · vol 24h $245.4k · 24h -47.28%
+- **Líder (mayor subida 24h):** SC `DhhRj49jCCwPzQtPjKfd6JJnX3dVybYFRsGrLbNqbe8N` · MC $3.0k · vol 24h $11 · 24h -0.33%
+- **Catalizador:** META ACCELERATION (pools 24h +100%)
 
-### ⚪ en observación — PUMP
-- **Quote:** `pumpCmXqMfrsAkQ5r49WcJnRayYRqmXz6ae8H7H9Dfn`
-- **Pools nuevos:** 1h 0 (antes 0) · 6h 0 (antes 0, —) · 24h 9 (antes 8, +12%)
-
-### ⚪ en observación — SOLANA
-- **Quote:** `7nWa2RdeRgVo2s43AW1CRDZZ7PF9KPPvTvZfbZSr9oJu`
-- **Pools nuevos:** 1h 0 (antes 0) · 6h 0 (antes 0, —) · 24h 7 (antes 0, nuevo)
-
-### ⚪ en observación — SHIPORDIE
-- **Quote:** `Ammyox1oLHUTNHGGv9a4MW8nYYM9dKD3PBW5iEFApump`
-- **Pools nuevos:** 1h 0 (antes 0) · 6h 5 (antes 0, nuevo) · 24h 5 (antes 0, nuevo)
-
-### ⚪ en observación — lean
-- **Quote:** `9ZC1Bhq6agae9PDqgT2eG8ZCqrtLMFsK6pVKXf9Npump`
-- **Pools nuevos:** 1h 5 (antes 0) · 6h 5 (antes 0, nuevo) · 24h 5 (antes 0, nuevo)
+### ⚪ en observación — METAx
+- **Quote:** `Xsa62P5mvPszXL1krVUnU5ar38bBSVcWAB6fmPCo5Zu`
+- **Pools nuevos:** 1h 6 (antes 0) · 6h 6 (antes 0, nuevo) · 24h 6 (antes 0, nuevo)
 
 ### ⚪ en observación — SPCX
 - **Quote:** `SPCXxcqXj6e5dJDVNovHN8744zkbhM2bYudU45BimGb`
-- **Pools nuevos:** 1h 1 (antes 0) · 6h 1 (antes 0, nuevo) · 24h 4 (antes 0, nuevo)
+- **Pools nuevos:** 1h 1 (antes 0) · 6h 1 (antes 1, +0%) · 24h 5 (antes 0, nuevo)
+
+### ⚪ en observación — SHIPORDIE
+- **Quote:** `Ammyox1oLHUTNHGGv9a4MW8nYYM9dKD3PBW5iEFApump`
+- **Pools nuevos:** 1h 0 (antes 0) · 6h 0 (antes 5, -100%) · 24h 5 (antes 0, nuevo)
+
+### ⚪ en observación — lean
+- **Quote:** `9ZC1Bhq6agae9PDqgT2eG8ZCqrtLMFsK6pVKXf9Npump`
+- **Pools nuevos:** 1h 0 (antes 0) · 6h 0 (antes 5, -100%) · 24h 5 (antes 0, nuevo)
 
 ### ⚪ en observación — GOOGLx
 - **Quote:** `XsCPL9dNWBMvFtTmwcCA5v3xWPSMEBCszbQdiLLq6aN`
-- **Pools nuevos:** 1h 1 (antes 0) · 6h 4 (antes 0, nuevo) · 24h 4 (antes 0, nuevo)
+- **Pools nuevos:** 1h 0 (antes 0) · 6h 0 (antes 4, -100%) · 24h 4 (antes 0, nuevo)
 
 ### ⚪ en observación — TSLAx
 - **Quote:** `XsDoVfqeBukxuZHWhdvWHBhgEHjGNst4MLodqsJHzoB`
@@ -44,22 +40,26 @@
 - **Quote:** `Xsc9qvGR1efVDFGLrVsmkzv3qi45LTBjeUKSPmx9qEh`
 - **Pools nuevos:** 1h 0 (antes 0) · 6h 0 (antes 0, —) · 24h 2 (antes 0, nuevo)
 
-### ⚪ en observación — ANT
-- **Quote:** `ANTBTZQ1EUuTxUs3tfeampxdqTWPHmwyJmcWj4xoAyNe`
-- **Pools nuevos:** 1h 0 (antes 0) · 6h 1 (antes 0, nuevo) · 24h 2 (antes 0, nuevo)
+### ⚪ en observación — ALM
+- **Quote:** `Csk6nz4xeFrN5qnt1JQmSoLPtXa41iNfNWg8yn4ddrMz`
+- **Pools nuevos:** 1h 0 (antes 0) · 6h 0 (antes 0, —) · 24h 2 (antes 0, nuevo)
+
+### ⚪ en observación — LIANG
+- **Quote:** `h649hRTwuLGWh68BzEq8EZqburVdLoiX8ckRcV3pump`
+- **Pools nuevos:** 1h 0 (antes 0) · 6h 0 (antes 0, —) · 24h 2 (antes 0, nuevo)
 
 ## Plataformas con ingresos acelerando (DefiLlama)
 
 ### 🟡 FLYWHEEL ACELERANDO — Jupiter Perpetual Exchange (Derivatives)
-- **Ingresos 7d:** $1.25M · 7d anteriores $404.1k · cambio 3.1×
-- **Ingresos 24h:** $64.3k · 24h anteriores $73.2k · -12% (¿sigue acelerando hoy?)
+- **Ingresos 7d:** $1.24M · 7d anteriores $383.2k · cambio 3.2×
+- **Ingresos 24h:** $42.3k · 24h anteriores $64.3k · -34% (¿sigue acelerando hoy?)
 - **A holders (recompras/quemas/repartos) 7d:** $0
 - **Token:** sin token listado en CoinGecko
 
 ### 🟡 FLYWHEEL ACELERANDO — GMX Solana (Derivatives)
-- **Ingresos 7d:** $825.2k · 7d anteriores $392.4k · cambio 2.1×
-- **Ingresos 24h:** $73.7k · 24h anteriores $39.1k · +88% (¿sigue acelerando hoy?)
-- **A holders (recompras/quemas/repartos) 7d:** $656.9k
+- **Ingresos 7d:** $800.4k · 7d anteriores $368.6k · cambio 2.2×
+- **Ingresos 24h:** $24.6k · 24h anteriores $73.7k · -67% (¿sigue acelerando hoy?)
+- **A holders (recompras/quemas/repartos) 7d:** $629.7k
 - **Token:** sin token listado en CoinGecko
 
 ### 🟡 FLYWHEEL ACELERANDO — Pyth Pro (Oracle)
@@ -69,45 +69,33 @@
 - **Token:** sin token listado en CoinGecko
 
 ### 🟡 FLYWHEEL ACELERANDO — StonkFun (Launchpad)
-- **Ingresos 7d:** $727.7k · 7d anteriores $131.0k · cambio 5.6×
-- **Ingresos 24h:** $39.6k · 24h anteriores $35.3k · +12% (¿sigue acelerando hoy?)
-- **A holders (recompras/quemas/repartos) 7d:** $351.2k
+- **Ingresos 7d:** $585.5k · 7d anteriores $260.4k · cambio 2.2×
+- **Ingresos 24h:** $39.6k · 24h anteriores $39.6k · +0% (¿sigue acelerando hoy?)
+- **A holders (recompras/quemas/repartos) 7d:** $298.6k
 - **Token:** sin token listado en CoinGecko
 
 ### 🟡 FLYWHEEL ACELERANDO — Sanctum Validator LSTs (Liquid Staking)
-- **Ingresos 7d:** $257.1k · 7d anteriores $84.4k · cambio 3.0×
-- **Ingresos 24h:** $12.2k · 24h anteriores $5.0k · +142% (¿sigue acelerando hoy?)
+- **Ingresos 7d:** $249.6k · 7d anteriores $90.3k · cambio 2.8×
+- **Ingresos 24h:** $3.7k · 24h anteriores $12.2k · -69% (¿sigue acelerando hoy?)
 - **A holders (recompras/quemas/repartos) 7d:** $0
 - **Token:** sin token listado en CoinGecko
 
 ### 🟡 FLYWHEEL ACELERANDO — Orca DEX (Dexs)
-- **Ingresos 7d:** $228.8k · 7d anteriores $97.2k · cambio 2.4×
-- **Ingresos 24h:** $17.7k · 24h anteriores $21.7k · -18% (¿sigue acelerando hoy?)
-- **A holders (recompras/quemas/repartos) 7d:** $21.1k
+- **Ingresos 7d:** $230.3k · 7d anteriores $98.5k · cambio 2.3×
+- **Ingresos 24h:** $17.7k · 24h anteriores $22.6k · -22% (¿sigue acelerando hoy?)
+- **A holders (recompras/quemas/repartos) 7d:** $21.3k
 - **Token:** sin token listado en CoinGecko
 
 ### 🟡 FLYWHEEL ACELERANDO — Render Network BME (DePIN)
-- **Ingresos 7d:** $179.3k · 7d anteriores $20.7k · cambio 8.7×
-- **Ingresos 24h:** $3.7k · 24h anteriores $65.4k · -94% (¿sigue acelerando hoy?)
-- **A holders (recompras/quemas/repartos) 7d:** $170.4k
+- **Ingresos 7d:** $162.3k · 7d anteriores $42.2k · cambio 3.8×
+- **Ingresos 24h:** $6.8k · 24h anteriores $2.8k · +146% (¿sigue acelerando hoy?)
+- **A holders (recompras/quemas/repartos) 7d:** $154.2k
 - **Token:** sin token listado en CoinGecko
 
-### 🟡 FLYWHEEL ACELERANDO — Binance Staked SOL (Liquid Staking)
-- **Ingresos 7d:** $159.2k · 7d anteriores $67.2k · cambio 2.4×
-- **Ingresos 24h:** $23.8k · 24h anteriores $9.1k · +161% (¿sigue acelerando hoy?)
+### 🟡 FLYWHEEL ACELERANDO — Hylo Protocol (Dual-Token Stablecoin)
+- **Ingresos 7d:** $63.5k · 7d anteriores $12.7k · cambio 5.0×
+- **Ingresos 24h:** $1.8k · 24h anteriores $5.8k · -69% (¿sigue acelerando hoy?)
 - **A holders (recompras/quemas/repartos) 7d:** —
-- **Token:** sin token listado en CoinGecko
-
-### 🟡 FLYWHEEL ACELERANDO — Jupiter YOLO (Derivatives)
-- **Ingresos 7d:** $141.0k · 7d anteriores $65.1k · cambio 2.2×
-- **Ingresos 24h:** $110.9k · 24h anteriores — · nuevo (¿sigue acelerando hoy?)
-- **A holders (recompras/quemas/repartos) 7d:** $0
-- **Token:** sin token listado en CoinGecko
-
-### 🟡 FLYWHEEL ACELERANDO — LaunchLab (Launchpad)
-- **Ingresos 7d:** $95.7k · 7d anteriores $44.3k · cambio 2.2×
-- **Ingresos 24h:** $5.5k · 24h anteriores $5.8k · -5% (¿sigue acelerando hoy?)
-- **A holders (recompras/quemas/repartos) 7d:** $23.9k
 - **Token:** sin token listado en CoinGecko
 
 ## Llamadas de Telegram (registro hacia delante)
