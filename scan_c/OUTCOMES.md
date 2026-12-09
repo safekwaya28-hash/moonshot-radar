@@ -1,22 +1,22 @@
 # OUTCOMES — qué pasó después de cada decisión (incluidas las descartadas)
-**2026-12-09 04:22 UTC** · 2629 monedas seguidas · la decisión original nunca se cambia
+**2026-12-09 15:35 UTC** · 2634 monedas seguidas · la decisión original nunca se cambia
 
 | Escáner | Decisión | Monedas | con 24h | Mediana MC 24h / inicial | Muertas a 24h (≤ −50%) | Máx. ≥2x | ≥5x | ≥10x | 2x antes de −30% | 5x antes de −50% | 10x antes de −70% |
 |---|---|---|---|---|---|---|---|---|---|---|---|
 | A | NO | 1 | 1 | 1.00x | 0% | 0% | 0% | 0% | 0% (n=1) | 0% (n=1) | — |
-| B | DESCARTAR | 1458 | 865 | 0.32x | 74% | 23% | 5% | 2% | 4% (n=1360) | 3% (n=1349) | 2% (n=1001) |
+| B | DESCARTAR | 1462 | 866 | 0.32x | 74% | 23% | 5% | 2% | 5% (n=1363) | 3% (n=1352) | 2% (n=1004) |
 | B | FUERA | 179 | 141 | 0.43x | 81% | 47% | 9% | 2% | 8% (n=143) | 7% (n=137) | 12% (n=24) |
-| B | WATCH | 674 | 511 | 0.25x | 90% | 38% | 11% | 5% | 11% (n=517) | 8% (n=513) | 6% (n=401) |
-| C-meta | 🟡 META ACTIVÁNDOSE | 316 | 181 | 0.86x | 29% | 24% | 7% | 2% | 42% (n=101) | 24% (n=66) | 10% (n=39) |
+| B | WATCH | 675 | 513 | 0.25x | 90% | 37% | 11% | 5% | 11% (n=518) | 8% (n=514) | 6% (n=403) |
+| C-meta | 🟡 META ACTIVÁNDOSE | 316 | 182 | 0.86x | 29% | 24% | 7% | 2% | 42% (n=101) | 24% (n=67) | 10% (n=39) |
 | C-meta | 🟢 CANDIDATA | 1 | 1 | 0.03x | 100% | 0% | 0% | 0% | 0% (n=1) | 0% (n=1) | 0% (n=1) |
 
 ## ¿Qué filtro mata ganadoras? (descartadas por motivo)
 
 | Motivo del descarte | Monedas | con 24h | Mediana 24h | Muertas a 24h | Máx. ≥5x | ≥10x | 2x antes de −30% | 5x antes de −50% | 10x antes de −70% |
 |---|---|---|---|---|---|---|---|---|---|
-| concentración | 947 | 397 | 0.47x | 52% | 4% | 1% | 2% (n=878) | 1% (n=872) | 1% (n=685) |
-| dev vendió | 283 | 256 | 0.26x | 93% | 8% | 3% | 8% (n=263) | 4% (n=259) | 5% (n=170) |
-| compras en el bloque de creación | 214 | 198 | 0.27x | 91% | 7% | 3% | 9% (n=205) | 5% (n=204) | 4% (n=138) |
+| concentración | 950 | 397 | 0.47x | 52% | 4% | 1% | 2% (n=880) | 1% (n=874) | 1% (n=687) |
+| dev vendió | 283 | 257 | 0.26x | 93% | 8% | 3% | 8% (n=263) | 4% (n=259) | 5% (n=170) |
+| compras en el bloque de creación | 215 | 198 | 0.27x | 91% | 8% | 3% | 9% (n=206) | 5% (n=205) | 4% (n=139) |
 | volumen en bucle | 12 | 12 | 0.34x | 92% | 8% | 8% | 17% (n=12) | 0% (n=12) | 0% (n=6) |
 | impuesto modificable | 7 | 7 | 0.64x | 29% | 0% | 0% | 14% (n=7) | 0% (n=5) | 0% (n=5) |
 | snipers | 2 | 2 | 0.16x | 100% | 0% | 0% | 0% (n=2) | 0% (n=2) | 0% (n=2) |
