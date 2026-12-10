@@ -1,5 +1,5 @@
 # SCAN C — Meta / Flywheel
-**2026-12-10 05:59 UTC** · cambios estructurales de días/semanas · nunca es orden de compra: la entrada la decides tú
+**2026-12-10 07:55 UTC** · cambios estructurales de días/semanas · nunca es orden de compra: la entrada la decides tú
 
 > GeckoTerminal no disponible: no responde: https://api.geckoterminal.com/api/v2/networks/solana/new_pools
 
@@ -48,15 +48,15 @@
 ## Plataformas con ingresos acelerando (DefiLlama)
 
 ### 🟡 FLYWHEEL ACELERANDO — Jupiter Perpetual Exchange (Derivatives)
-- **Ingresos 7d:** $1.24M · 7d anteriores $383.2k · cambio 3.2×
-- **Ingresos 24h:** $42.3k · 24h anteriores $64.3k · -34% (¿sigue acelerando hoy?)
+- **Ingresos 7d:** $1.24M · 7d anteriores $357.6k · cambio 3.5×
+- **Ingresos 24h:** $57.8k · 24h anteriores $42.3k · +36% (¿sigue acelerando hoy?)
 - **A holders (recompras/quemas/repartos) 7d:** $0
 - **Token:** sin token listado en CoinGecko
 
 ### 🟡 FLYWHEEL ACELERANDO — GMX Solana (Derivatives)
-- **Ingresos 7d:** $800.4k · 7d anteriores $368.6k · cambio 2.2×
-- **Ingresos 24h:** $24.6k · 24h anteriores $73.7k · -67% (¿sigue acelerando hoy?)
-- **A holders (recompras/quemas/repartos) 7d:** $629.7k
+- **Ingresos 7d:** $795.3k · 7d anteriores $331.6k · cambio 2.4×
+- **Ingresos 24h:** $49.7k · 24h anteriores $24.6k · +102% (¿sigue acelerando hoy?)
+- **A holders (recompras/quemas/repartos) 7d:** $617.5k
 - **Token:** sin token listado en CoinGecko
 
 ### 🟡 FLYWHEEL ACELERANDO — Pyth Pro (Oracle)
@@ -65,33 +65,33 @@
 - **A holders (recompras/quemas/repartos) 7d:** $734.8k
 - **Token:** sin token listado en CoinGecko
 
-### 🟡 FLYWHEEL ACELERANDO — StonkFun (Launchpad)
-- **Ingresos 7d:** $630.8k · 7d anteriores $260.4k · cambio 2.4×
-- **Ingresos 24h:** $45.3k · 24h anteriores $39.6k · +14% (¿sigue acelerando hoy?)
-- **A holders (recompras/quemas/repartos) 7d:** $324.2k
-- **Token:** sin token listado en CoinGecko
-
 ### 🟡 FLYWHEEL ACELERANDO — Sanctum Validator LSTs (Liquid Staking)
-- **Ingresos 7d:** $249.6k · 7d anteriores $90.3k · cambio 2.8×
-- **Ingresos 24h:** $3.7k · 24h anteriores $12.2k · -69% (¿sigue acelerando hoy?)
+- **Ingresos 7d:** $395.9k · 7d anteriores $45.1k · cambio 8.8×
+- **Ingresos 24h:** $152.8k · 24h anteriores $3.7k · +3994% (¿sigue acelerando hoy?)
 - **A holders (recompras/quemas/repartos) 7d:** $0
 - **Token:** sin token listado en CoinGecko
 
 ### 🟡 FLYWHEEL ACELERANDO — Orca DEX (Dexs)
-- **Ingresos 7d:** $230.3k · 7d anteriores $98.5k · cambio 2.3×
-- **Ingresos 24h:** $19.8k · 24h anteriores $22.6k · -13% (¿sigue acelerando hoy?)
-- **A holders (recompras/quemas/repartos) 7d:** $21.3k
+- **Ingresos 7d:** $231.9k · 7d anteriores $97.5k · cambio 2.4×
+- **Ingresos 24h:** $21.8k · 24h anteriores $18.3k · +19% (¿sigue acelerando hoy?)
+- **A holders (recompras/quemas/repartos) 7d:** $21.4k
 - **Token:** sin token listado en CoinGecko
 
 ### 🟡 FLYWHEEL ACELERANDO — Render Network BME (DePIN)
-- **Ingresos 7d:** $162.3k · 7d anteriores $42.2k · cambio 3.8×
-- **Ingresos 24h:** $46.1k · 24h anteriores $2.8k · +1557% (¿sigue acelerando hoy?)
-- **A holders (recompras/quemas/repartos) 7d:** $154.2k
+- **Ingresos 7d:** $202.0k · 7d anteriores $45.5k · cambio 4.4×
+- **Ingresos 24h:** $47.5k · 24h anteriores $6.8k · +593% (¿sigue acelerando hoy?)
+- **A holders (recompras/quemas/repartos) 7d:** $191.9k
 - **Token:** sin token listado en CoinGecko
 
 ### 🟡 FLYWHEEL ACELERANDO — Hylo Protocol (Dual-Token Stablecoin)
-- **Ingresos 7d:** $63.5k · 7d anteriores $12.7k · cambio 5.0×
-- **Ingresos 24h:** $1.8k · 24h anteriores $5.8k · -69% (¿sigue acelerando hoy?)
+- **Ingresos 7d:** $65.4k · 7d anteriores $11.7k · cambio 5.6×
+- **Ingresos 24h:** $3.9k · 24h anteriores $1.8k · +117% (¿sigue acelerando hoy?)
+- **A holders (recompras/quemas/repartos) 7d:** —
+- **Token:** sin token listado en CoinGecko
+
+### 🟡 FLYWHEEL ACELERANDO — OnRe (RWA)
+- **Ingresos 7d:** $51.4k · 7d anteriores $2.4k · cambio 21.1×
+- **Ingresos 24h:** $2.8k · 24h anteriores $2.9k · -4% (¿sigue acelerando hoy?)
 - **A holders (recompras/quemas/repartos) 7d:** —
 - **Token:** sin token listado en CoinGecko
 
