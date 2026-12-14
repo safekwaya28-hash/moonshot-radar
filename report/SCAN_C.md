@@ -1,19 +1,21 @@
 # SCAN C — Meta / Flywheel
-**2026-12-14 01:27 UTC** · cambios estructurales de días/semanas · nunca es orden de compra: la entrada la decides tú
+**2026-12-14 05:08 UTC** · cambios estructurales de días/semanas · nunca es orden de compra: la entrada la decides tú
+
+> GeckoTerminal no disponible: no responde: https://api.geckoterminal.com/api/v2/networks/solana/new_pools
 
 ## Metas por token de pago (0 activándose)
 
 ### ⚪ en observación — WBTC
 - **Quote:** `3NZ9JMVBmGAqocybic2c7LQCJScmgsAZ6vQqTDzcqmJh`
-- **Pools nuevos:** 1h 4 (antes 0) · 6h 4 (antes 0, nuevo) · 24h 4 (antes 0, nuevo)
+- **Pools nuevos:** 1h 0 (antes 0) · 6h 4 (antes 0, nuevo) · 24h 4 (antes 0, nuevo)
 
 ### ⚪ en observación — wXMR
 - **Quote:** `WXMRyRZhsa19ety5erZhHg4N3xj3EVN92u94422teJp`
-- **Pools nuevos:** 1h 1 (antes 0) · 6h 1 (antes 0, nuevo) · 24h 1 (antes 0, nuevo)
+- **Pools nuevos:** 1h 0 (antes 0) · 6h 1 (antes 0, nuevo) · 24h 1 (antes 0, nuevo)
 
 ### ⚪ en observación — BROK
 - **Quote:** `2eqFvLZTCUNxNPSKVdcpjFPuudvP44fHSQVJHyVgETCH`
-- **Pools nuevos:** 1h 1 (antes 0) · 6h 1 (antes 0, nuevo) · 24h 1 (antes 0, nuevo)
+- **Pools nuevos:** 1h 0 (antes 0) · 6h 1 (antes 0, nuevo) · 24h 1 (antes 0, nuevo)
 
 ### ⚪ en observación — Popdog
 - **Quote:** `DwmAtQL6cxqtjvfa2tdkhJ4x4JkSGmpxcUrVWiSy4cQG`
@@ -52,14 +54,14 @@
 - **Token:** sin token listado en CoinGecko
 
 ### 🟡 FLYWHEEL ACELERANDO — Hylo LSTs (Liquid Staking)
-- **Ingresos 7d:** $144.4k · 7d anteriores $1.9k · cambio 76.0×
-- **Ingresos 24h:** $1.1k · 24h anteriores $1.1k · +0% (¿sigue acelerando hoy?)
+- **Ingresos 7d:** $144.9k · 7d anteriores $1.9k · cambio 76.3×
+- **Ingresos 24h:** $474 · 24h anteriores $1.1k · -58% (¿sigue acelerando hoy?)
 - **A holders (recompras/quemas/repartos) 7d:** —
 - **Token:** sin token listado en CoinGecko
 
 ### 🟡 FLYWHEEL ACELERANDO — Sanctum Reserve (Yield)
-- **Ingresos 7d:** $100.6k · 7d anteriores $14.9k · cambio 6.8×
-- **Ingresos 24h:** $1.5k · 24h anteriores $1.5k · +0% (¿sigue acelerando hoy?)
+- **Ingresos 7d:** $101.2k · 7d anteriores $14.9k · cambio 6.8×
+- **Ingresos 24h:** $598 · 24h anteriores $1.5k · -60% (¿sigue acelerando hoy?)
 - **A holders (recompras/quemas/repartos) 7d:** $0
 - **Token:** sin token listado en CoinGecko
 
