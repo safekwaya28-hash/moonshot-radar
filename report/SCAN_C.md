@@ -1,73 +1,73 @@
 # SCAN C — Meta / Flywheel
-**2026-12-15 16:51 UTC** · cambios estructurales de días/semanas · nunca es orden de compra: la entrada la decides tú
+**2026-12-16 06:39 UTC** · cambios estructurales de días/semanas · nunca es orden de compra: la entrada la decides tú
 
 > GeckoTerminal no disponible: no responde: https://api.geckoterminal.com/api/v2/networks/solana/new_pools
 
 ## Metas por token de pago (0 activándose)
 
-### ⚪ en observación — Hamsey
-- **Quote:** `3QEKnuih1rXRm2JpySpfnLpz7gg1JG2yDoXViNhWV6ce`
-- **Pools nuevos:** 1h 0 (antes 0) · 6h 0 (antes 0, —) · 24h 4 (antes 0, nuevo)
-
-### ⚪ en observación — WBTC
-- **Quote:** `3NZ9JMVBmGAqocybic2c7LQCJScmgsAZ6vQqTDzcqmJh`
-- **Pools nuevos:** 1h 0 (antes 0) · 6h 0 (antes 0, —) · 24h 0 (antes 10, -100%)
-
-### ⚪ en observación — SHIPORDIE
-- **Quote:** `Ammyox1oLHUTNHGGv9a4MW8nYYM9dKD3PBW5iEFApump`
+### ⚪ en observación — BITBUX
+- **Quote:** `GBToirHgDHpZGa7fhKCvdbWqojAE8YTDjcTH9srEETCH`
 - **Pools nuevos:** 1h 0 (antes 0) · 6h 0 (antes 0, —) · 24h 0 (antes 0, —)
 
-### ⚪ en observación — Olive
-- **Quote:** `AefCmTJjNNxC5vABu3H3Q8NttRNMFNRuTMDeb9bCWKGE`
-- **Pools nuevos:** 1h 0 (antes 0) · 6h 0 (antes 0, —) · 24h 0 (antes 0, —)
-
-### ⚪ en observación — NIO
-- **Quote:** `7SL2VnfYsChvog5oQY9Nmtqu1wceaMiQzWoqoLQpump`
-- **Pools nuevos:** 1h 0 (antes 0) · 6h 0 (antes 0, —) · 24h 0 (antes 0, —)
-
-### ⚪ en observación — GOOGLx
-- **Quote:** `XsCPL9dNWBMvFtTmwcCA5v3xWPSMEBCszbQdiLLq6aN`
-- **Pools nuevos:** 1h 0 (antes 0) · 6h 0 (antes 0, —) · 24h 0 (antes 0, —)
-
-### ⚪ en observación — ANT
-- **Quote:** `ANTBTZQ1EUuTxUs3tfeampxdqTWPHmwyJmcWj4xoAyNe`
-- **Pools nuevos:** 1h 0 (antes 0) · 6h 0 (antes 0, —) · 24h 0 (antes 0, —)
-
-### ⚪ en observación — lean
-- **Quote:** `9ZC1Bhq6agae9PDqgT2eG8ZCqrtLMFsK6pVKXf9Npump`
-- **Pools nuevos:** 1h 0 (antes 0) · 6h 0 (antes 0, —) · 24h 0 (antes 0, —)
-
-### ⚪ en observación — DJT
-- **Quote:** `DJTu7vi8norVzdVAffgvb39VP7wjKeTsgaMBJrzfxvoF`
+### ⚪ en observación — PUMP
+- **Quote:** `pumpCmXqMfrsAkQ5r49WcJnRayYRqmXz6ae8H7H9Dfn`
 - **Pools nuevos:** 1h 0 (antes 0) · 6h 0 (antes 0, —) · 24h 0 (antes 0, —)
 
 ### ⚪ en observación — SPCX
 - **Quote:** `SPCXxcqXj6e5dJDVNovHN8744zkbhM2bYudU45BimGb`
 - **Pools nuevos:** 1h 0 (antes 0) · 6h 0 (antes 0, —) · 24h 0 (antes 0, —)
 
+### ⚪ en observación — PIXIE
+- **Quote:** `GW7rmNW8sKYTAcdDGLjKKo3g5dx94VZCLmcK9wfQ3pix`
+- **Pools nuevos:** 1h 0 (antes 0) · 6h 0 (antes 0, —) · 24h 0 (antes 0, —)
+
+### ⚪ en observación — WBTC
+- **Quote:** `3NZ9JMVBmGAqocybic2c7LQCJScmgsAZ6vQqTDzcqmJh`
+- **Pools nuevos:** 1h 0 (antes 0) · 6h 0 (antes 0, —) · 24h 0 (antes 6, -100%)
+
+### ⚪ en observación — ANT
+- **Quote:** `ANTBTZQ1EUuTxUs3tfeampxdqTWPHmwyJmcWj4xoAyNe`
+- **Pools nuevos:** 1h 0 (antes 0) · 6h 0 (antes 0, —) · 24h 0 (antes 0, —)
+
+### ⚪ en observación — ZEC
+- **Quote:** `A7bdiYdS5GjqGFtxf17ppRHtDKPkkRqbKtR27dxvQXaS`
+- **Pools nuevos:** 1h 0 (antes 0) · 6h 0 (antes 0, —) · 24h 0 (antes 1, -100%)
+
+### ⚪ en observación — PETA
+- **Quote:** `KksaDsKTHhyAGErLWRUehWKyNjYPha2ayB4myVgpump`
+- **Pools nuevos:** 1h 0 (antes 0) · 6h 0 (antes 0, —) · 24h 0 (antes 0, —)
+
+### ⚪ en observación — Koji
+- **Quote:** `24DAbYi94FaFHLHk4JQpD6oGpTRh1Gs6X3WBuRWQpump`
+- **Pools nuevos:** 1h 0 (antes 0) · 6h 0 (antes 0, —) · 24h 0 (antes 0, —)
+
+### ⚪ en observación — TTWO
+- **Quote:** `TTWofwAge91oFhZs7kpQdyrVRkmevgM88xijGvQFbKo`
+- **Pools nuevos:** 1h 0 (antes 0) · 6h 0 (antes 0, —) · 24h 0 (antes 0, —)
+
 ## Plataformas con ingresos acelerando (DefiLlama)
 
 ### 🟡 FLYWHEEL ACELERANDO — Hylo Protocol (Dual-Token Stablecoin)
-- **Ingresos 7d:** $2.69M · 7d anteriores $63.6k · cambio 42.3×
-- **Ingresos 24h:** — · 24h anteriores — · — (¿sigue acelerando hoy?)
+- **Ingresos 7d:** $2.69M · 7d anteriores $63.5k · cambio 42.3×
+- **Ingresos 24h:** $672 · 24h anteriores — · nuevo (¿sigue acelerando hoy?)
 - **A holders (recompras/quemas/repartos) 7d:** —
 - **Token:** sin token listado en CoinGecko
 
 ### 🟡 FLYWHEEL ACELERANDO — Hylo LSTs (Liquid Staking)
-- **Ingresos 7d:** $144.7k · 7d anteriores $1.8k · cambio 81.5×
-- **Ingresos 24h:** $130 · 24h anteriores $474 · -73% (¿sigue acelerando hoy?)
+- **Ingresos 7d:** $144.6k · 7d anteriores $1.7k · cambio 83.7×
+- **Ingresos 24h:** $106 · 24h anteriores $130 · -18% (¿sigue acelerando hoy?)
 - **A holders (recompras/quemas/repartos) 7d:** —
 - **Token:** sin token listado en CoinGecko
 
 ### 🟡 FLYWHEEL ACELERANDO — Closer (Prediction Market)
-- **Ingresos 7d:** $115.7k · 7d anteriores $46.7k · cambio 2.5×
-- **Ingresos 24h:** $2.2k · 24h anteriores $29.2k · -92% (¿sigue acelerando hoy?)
+- **Ingresos 7d:** $109.3k · 7d anteriores $47.1k · cambio 2.3×
+- **Ingresos 24h:** $2.2k · 24h anteriores $2.2k · +0% (¿sigue acelerando hoy?)
 - **A holders (recompras/quemas/repartos) 7d:** —
 - **Token:** sin token listado en CoinGecko
 
 ### 🟡 FLYWHEEL ACELERANDO — Sanctum Reserve (Yield)
-- **Ingresos 7d:** $101.2k · 7d anteriores $11.9k · cambio 8.5×
-- **Ingresos 24h:** $32 · 24h anteriores $598 · -95% (¿sigue acelerando hoy?)
+- **Ingresos 7d:** $101.7k · 7d anteriores $11.0k · cambio 9.2×
+- **Ingresos 24h:** $494 · 24h anteriores $32 · +1444% (¿sigue acelerando hoy?)
 - **A holders (recompras/quemas/repartos) 7d:** $0
 - **Token:** sin token listado en CoinGecko
 
