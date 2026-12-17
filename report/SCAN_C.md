@@ -1,5 +1,5 @@
 # SCAN C — Meta / Flywheel
-**2026-12-17 10:37 UTC** · cambios estructurales de días/semanas · nunca es orden de compra: la entrada la decides tú
+**2026-12-17 14:39 UTC** · cambios estructurales de días/semanas · nunca es orden de compra: la entrada la decides tú
 
 > GeckoTerminal no disponible: no responde: https://api.geckoterminal.com/api/v2/networks/solana/new_pools
 
@@ -11,7 +11,7 @@
 
 ### ⚪ en observación — WBTC
 - **Quote:** `3NZ9JMVBmGAqocybic2c7LQCJScmgsAZ6vQqTDzcqmJh`
-- **Pools nuevos:** 1h 0 (antes 0) · 6h 0 (antes 1, -100%) · 24h 3 (antes 0, nuevo)
+- **Pools nuevos:** 1h 0 (antes 0) · 6h 0 (antes 0, —) · 24h 3 (antes 0, nuevo)
 
 ### ⚪ en observación — STONK
 - **Quote:** `6GmAFSYs4gk3FDao5FzzySQpPZaWsa4rUJHacpMpUNgx`
@@ -43,7 +43,7 @@
 
 ### ⚪ en observación — RAY
 - **Quote:** `4k3Dyjzvzp8eMZWUXbBCjEvwSkkk59S5iCNLY3QrkX6R`
-- **Pools nuevos:** 1h 0 (antes 0) · 6h 0 (antes 1, -100%) · 24h 1 (antes 0, nuevo)
+- **Pools nuevos:** 1h 0 (antes 0) · 6h 0 (antes 0, —) · 24h 1 (antes 0, nuevo)
 
 ## Plataformas con ingresos acelerando (DefiLlama)
 
@@ -59,6 +59,12 @@
 - **A holders (recompras/quemas/repartos) 7d:** —
 - **Token:** sin token listado en CoinGecko
 
+### 🟡 FLYWHEEL ACELERANDO — Closer (Prediction Market)
+- **Ingresos 7d:** $107.6k · 7d anteriores $50.8k · cambio 2.1×
+- **Ingresos 24h:** $9.9k · 24h anteriores $2.5k · +299% (¿sigue acelerando hoy?)
+- **A holders (recompras/quemas/repartos) 7d:** —
+- **Token:** sin token listado en CoinGecko
+
 ### 🟡 FLYWHEEL ACELERANDO — Sanctum Reserve (Yield)
 - **Ingresos 7d:** $102.4k · 7d anteriores $11.0k · cambio 9.3×
 - **Ingresos 24h:** $768 · 24h anteriores $494 · +55% (¿sigue acelerando hoy?)
@@ -67,7 +73,7 @@
 
 ### 🟡 FLYWHEEL ACELERANDO — Phygitals (Physical TCG)
 - **Ingresos 7d:** $80.5k · 7d anteriores $37.2k · cambio 2.2×
-- **Ingresos 24h:** $21.9k · 24h anteriores $0 · nuevo (¿sigue acelerando hoy?)
+- **Ingresos 24h:** $22.4k · 24h anteriores $0 · nuevo (¿sigue acelerando hoy?)
 - **A holders (recompras/quemas/repartos) 7d:** $0
 - **Token:** sin token listado en CoinGecko
 
