@@ -1,11 +1,13 @@
 # SCAN C — Meta / Flywheel
-**2026-12-18 23:44 UTC** · cambios estructurales de días/semanas · nunca es orden de compra: la entrada la decides tú
+**2026-12-19 01:45 UTC** · cambios estructurales de días/semanas · nunca es orden de compra: la entrada la decides tú
+
+> GeckoTerminal no disponible: no responde: https://api.geckoterminal.com/api/v2/networks/solana/new_pools
 
 ## Metas por token de pago (0 activándose)
 
 ### ⚪ en observación — SPCX
 - **Quote:** `SPCXxcqXj6e5dJDVNovHN8744zkbhM2bYudU45BimGb`
-- **Pools nuevos:** 1h 4 (antes 0) · 6h 4 (antes 1, +300%) · 24h 7 (antes 1, +600%)
+- **Pools nuevos:** 1h 0 (antes 0) · 6h 4 (antes 0, nuevo) · 24h 7 (antes 1, +600%)
 
 ### ⚪ en observación — PUMP
 - **Quote:** `pumpCmXqMfrsAkQ5r49WcJnRayYRqmXz6ae8H7H9Dfn`
@@ -17,7 +19,7 @@
 
 ### ⚪ en observación — 1B
 - **Quote:** `4cpRQyQ9fLPKMNdceSR4o8it8ixGpySuDZLd1LnHpump`
-- **Pools nuevos:** 1h 2 (antes 0) · 6h 2 (antes 0, nuevo) · 24h 2 (antes 0, nuevo)
+- **Pools nuevos:** 1h 0 (antes 0) · 6h 2 (antes 0, nuevo) · 24h 2 (antes 0, nuevo)
 
 ### ⚪ en observación — wXMR
 - **Quote:** `WXMRyRZhsa19ety5erZhHg4N3xj3EVN92u94422teJp`
@@ -33,28 +35,22 @@
 
 ### ⚪ en observación — AgenC
 - **Quote:** `5yC9BM8KUsJTPbWPLfA2N8qH1s9V8DQ3Vcw1G6Jdpump`
-- **Pools nuevos:** 1h 0 (antes 0) · 6h 0 (antes 1, -100%) · 24h 1 (antes 0, nuevo)
+- **Pools nuevos:** 1h 0 (antes 0) · 6h 0 (antes 0, —) · 24h 1 (antes 0, nuevo)
 
 ### ⚪ en observación — METAx
 - **Quote:** `Xsa62P5mvPszXL1krVUnU5ar38bBSVcWAB6fmPCo5Zu`
-- **Pools nuevos:** 1h 1 (antes 0) · 6h 1 (antes 0, nuevo) · 24h 1 (antes 0, nuevo)
+- **Pools nuevos:** 1h 0 (antes 0) · 6h 1 (antes 0, nuevo) · 24h 1 (antes 0, nuevo)
 
 ### ⚪ en observación — SHIB
 - **Quote:** `shib5gSoVKPjwkXrxRk7SbQFzb2R9rQB3TgQWYX4RwW`
-- **Pools nuevos:** 1h 1 (antes 0) · 6h 1 (antes 0, nuevo) · 24h 1 (antes 0, nuevo)
+- **Pools nuevos:** 1h 0 (antes 0) · 6h 1 (antes 0, nuevo) · 24h 1 (antes 0, nuevo)
 
 ## Plataformas con ingresos acelerando (DefiLlama)
 
-### 🟡 FLYWHEEL ACELERANDO — Sanctum Reserve (Yield)
-- **Ingresos 7d:** $102.4k · 7d anteriores $6.5k · cambio 15.7×
-- **Ingresos 24h:** $141 · 24h anteriores $768 · -82% (¿sigue acelerando hoy?)
-- **A holders (recompras/quemas/repartos) 7d:** $0
-- **Token:** sin token listado en CoinGecko
-
-### 🟡 FLYWHEEL ACELERANDO — Phygitals (Physical TCG)
-- **Ingresos 7d:** $84.2k · 7d anteriores $38.7k · cambio 2.2×
-- **Ingresos 24h:** $10.6k · 24h anteriores $29.4k · -64% (¿sigue acelerando hoy?)
-- **A holders (recompras/quemas/repartos) 7d:** $0
+### 🟡 FLYWHEEL ACELERANDO — Sat Rush (Gamified Mining)
+- **Ingresos 7d:** $67.6k · 7d anteriores $9.2k · cambio 7.4×
+- **Ingresos 24h:** $46.2k · 24h anteriores $13.7k · +238% (¿sigue acelerando hoy?)
+- **A holders (recompras/quemas/repartos) 7d:** $22.5k
 - **Token:** sin token listado en CoinGecko
 
 ## Llamadas de Telegram (registro hacia delante)
