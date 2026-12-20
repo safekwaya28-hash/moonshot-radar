@@ -1,5 +1,5 @@
 # SCAN C — Meta / Flywheel
-**2026-12-20 16:14 UTC** · cambios estructurales de días/semanas · nunca es orden de compra: la entrada la decides tú
+**2026-12-20 17:49 UTC** · cambios estructurales de días/semanas · nunca es orden de compra: la entrada la decides tú
 
 > GeckoTerminal no disponible: no responde: https://api.geckoterminal.com/api/v2/networks/solana/new_pools
 
@@ -9,8 +9,8 @@
 - **Quote:** `Xsv9hRk1z5ystj9MhnA7Lq4vjSsLwzL2nxrwmwtD3re`
 - **Pools nuevos:** 1h 0 (antes 0) · 6h 0 (antes 0, —) · 24h 11 (antes 0, nuevo)
 - **Amplitud (24h):** 11 tokens distintos · 0 superan $100k · 0 superan $1M · el mayor = 90% del volumen ⚠️ una sola moneda domina: puede no ser una moda
-- **Token de pago:** MC $9.60M · volumen 24h $334.0k · liquidez $534.5k
-- **Líder (más volumen):** LCC `F8n4kcqx4xFsiNMX1P3kgFXPwLRXPdGzrwKXpVzajqbM` · MC $3.4k · vol 24h $84.6k · 24h -32.11%
+- **Token de pago:** MC $9.60M · volumen 24h $334.3k · liquidez $534.5k
+- **Líder (más volumen):** LCC `F8n4kcqx4xFsiNMX1P3kgFXPwLRXPdGzrwKXpVzajqbM` · MC $3.1k · vol 24h $84.7k · 24h -38.3%
 - **Líder (mayor subida 24h):** LCC `4ptSVcwwWNQN1Qzx7ncT3eyURX1ZtoFqr1voUHcX1Z4H` · MC $3.1k · vol 24h $28 · 24h -0.45%
 - **Catalizador:** META ACCELERATION (pools 24h nuevo)
 - **Riesgos:** liquidez 0% del MC
@@ -25,7 +25,7 @@
 
 ### ⚪ en observación — OPENAI
 - **Quote:** `PreweJYECqtQwBtpxHL171nL2K6umo692gTm7Q3rpgF`
-- **Pools nuevos:** 1h 0 (antes 0) · 6h 0 (antes 1, -100%) · 24h 2 (antes 0, nuevo)
+- **Pools nuevos:** 1h 0 (antes 0) · 6h 0 (antes 0, —) · 24h 2 (antes 0, nuevo)
 
 ### ⚪ en observación — CAPX
 - **Quote:** `7AoBuYcGKQYadxc9wmGxpuu29bpC1EDQezkoXACWZRFF`
