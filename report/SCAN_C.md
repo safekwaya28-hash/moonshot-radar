@@ -1,5 +1,5 @@
 # SCAN C — Meta / Flywheel
-**2026-12-20 00:10 UTC** · cambios estructurales de días/semanas · nunca es orden de compra: la entrada la decides tú
+**2026-12-20 01:03 UTC** · cambios estructurales de días/semanas · nunca es orden de compra: la entrada la decides tú
 
 > GeckoTerminal no disponible: no responde: https://api.geckoterminal.com/api/v2/networks/solana/new_pools
 
@@ -9,8 +9,8 @@
 - **Quote:** `Xsv9hRk1z5ystj9MhnA7Lq4vjSsLwzL2nxrwmwtD3re`
 - **Pools nuevos:** 1h 0 (antes 0) · 6h 11 (antes 0, nuevo) · 24h 11 (antes 0, nuevo)
 - **Amplitud (24h):** 11 tokens distintos · 0 superan $100k · 0 superan $1M · el mayor = 90% del volumen ⚠️ una sola moneda domina: puede no ser una moda
-- **Token de pago:** MC $9.61M · volumen 24h $315.5k · liquidez $535.5k
-- **Líder (más volumen):** LCC `F8n4kcqx4xFsiNMX1P3kgFXPwLRXPdGzrwKXpVzajqbM` · MC $3.5k · vol 24h $83.4k · 24h -30%
+- **Token de pago:** MC $9.60M · volumen 24h $314.0k · liquidez $533.7k
+- **Líder (más volumen):** LCC `F8n4kcqx4xFsiNMX1P3kgFXPwLRXPdGzrwKXpVzajqbM` · MC $3.4k · vol 24h $83.4k · 24h -31.89%
 - **Líder (mayor subida 24h):** LCC `4ptSVcwwWNQN1Qzx7ncT3eyURX1ZtoFqr1voUHcX1Z4H` · MC $3.1k · vol 24h $28 · 24h -0.45%
 - **Catalizador:** META ACCELERATION (pools 24h nuevo)
 - **Riesgos:** liquidez 0% del MC
@@ -53,16 +53,16 @@
 
 ## Plataformas con ingresos acelerando (DefiLlama)
 
-### 🟡 FLYWHEEL ACELERANDO — Migrate.Fun (Interface)
-- **Ingresos 7d:** $99.4k · 7d anteriores $0 · cambio nuevo
-- **Ingresos 24h:** $99.4k · 24h anteriores $0 · nuevo (¿sigue acelerando hoy?)
-- **A holders (recompras/quemas/repartos) 7d:** $0
+### 🟡 FLYWHEEL ACELERANDO — Sat Rush (Gamified Mining)
+- **Ingresos 7d:** $113.9k · 7d anteriores $9.4k · cambio 12.2×
+- **Ingresos 24h:** $47.8k · 24h anteriores $46.2k · +4% (¿sigue acelerando hoy?)
+- **A holders (recompras/quemas/repartos) 7d:** $38.0k
 - **Token:** sin token listado en CoinGecko
 
-### 🟡 FLYWHEEL ACELERANDO — Sat Rush (Gamified Mining)
-- **Ingresos 7d:** $67.6k · 7d anteriores $9.2k · cambio 7.4×
-- **Ingresos 24h:** $48.0k · 24h anteriores $13.7k · +251% (¿sigue acelerando hoy?)
-- **A holders (recompras/quemas/repartos) 7d:** $22.5k
+### 🟡 FLYWHEEL ACELERANDO — Migrate.Fun (Interface)
+- **Ingresos 7d:** $99.4k · 7d anteriores $0 · cambio nuevo
+- **Ingresos 24h:** $99.4k · 24h anteriores $99.4k · +0% (¿sigue acelerando hoy?)
+- **A holders (recompras/quemas/repartos) 7d:** $0
 - **Token:** sin token listado en CoinGecko
 
 ## Llamadas de Telegram (registro hacia delante)
