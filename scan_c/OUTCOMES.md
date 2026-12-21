@@ -1,12 +1,12 @@
 # OUTCOMES — qué pasó después de cada decisión (incluidas las descartadas)
-**2026-12-21 13:36 UTC** · 2793 monedas seguidas · la decisión original nunca se cambia
+**2026-12-21 19:33 UTC** · 2798 monedas seguidas · la decisión original nunca se cambia
 
 | Escáner | Decisión | Monedas | con 24h | Mediana MC 24h / inicial | Muertas a 24h (≤ −50%) | Máx. ≥2x | ≥5x | ≥10x | 2x antes de −30% | 5x antes de −50% | 10x antes de −70% |
 |---|---|---|---|---|---|---|---|---|---|---|---|
 | A | NO | 1 | 1 | 1.00x | 0% | 0% | 0% | 0% | 0% (n=1) | 0% (n=1) | — |
-| B | DESCARTAR | 1592 | 908 | 0.32x | 74% | 22% | 5% | 2% | 5% (n=1482) | 2% (n=1471) | 2% (n=1122) |
+| B | DESCARTAR | 1596 | 910 | 0.32x | 74% | 22% | 5% | 2% | 5% (n=1486) | 2% (n=1475) | 2% (n=1126) |
 | B | FUERA | 189 | 149 | 0.42x | 82% | 48% | 10% | 2% | 8% (n=153) | 8% (n=147) | 9% (n=34) |
-| B | WATCH | 692 | 528 | 0.24x | 91% | 37% | 11% | 5% | 11% (n=532) | 8% (n=528) | 6% (n=417) |
+| B | WATCH | 693 | 528 | 0.24x | 91% | 37% | 11% | 5% | 11% (n=532) | 8% (n=527) | 6% (n=416) |
 | C-meta | 🟡 META ACTIVÁNDOSE | 318 | 184 | 0.85x | 29% | 24% | 6% | 2% | 42% (n=103) | 24% (n=68) | 10% (n=41) |
 | C-meta | 🟢 CANDIDATA | 1 | 1 | 0.03x | 100% | 0% | 0% | 0% | 0% (n=1) | 0% (n=1) | 0% (n=1) |
 
@@ -14,8 +14,8 @@
 
 | Motivo del descarte | Monedas | con 24h | Mediana 24h | Muertas a 24h | Máx. ≥5x | ≥10x | 2x antes de −30% | 5x antes de −50% | 10x antes de −70% |
 |---|---|---|---|---|---|---|---|---|---|
-| concentración | 1060 | 428 | 0.45x | 53% | 4% | 1% | 3% (n=983) | 1% (n=977) | 1% (n=789) |
-| dev vendió | 301 | 266 | 0.26x | 92% | 8% | 3% | 8% (n=278) | 4% (n=274) | 5% (n=185) |
+| concentración | 1063 | 429 | 0.45x | 53% | 4% | 1% | 3% (n=986) | 1% (n=980) | 1% (n=792) |
+| dev vendió | 302 | 267 | 0.26x | 92% | 8% | 3% | 8% (n=279) | 4% (n=275) | 5% (n=186) |
 | compras en el bloque de creación | 217 | 200 | 0.26x | 92% | 8% | 3% | 9% (n=207) | 5% (n=206) | 4% (n=140) |
 | volumen en bucle | 12 | 12 | 0.34x | 92% | 8% | 8% | 17% (n=12) | 0% (n=12) | 0% (n=6) |
 | impuesto modificable | 7 | 7 | 0.64x | 29% | 0% | 0% | 14% (n=7) | 0% (n=5) | 0% (n=5) |
