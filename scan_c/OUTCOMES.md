@@ -1,20 +1,20 @@
 # OUTCOMES — qué pasó después de cada decisión (incluidas las descartadas)
-**2026-12-22 23:14 UTC** · 2820 monedas seguidas · la decisión original nunca se cambia
+**2026-12-23 02:36 UTC** · 2826 monedas seguidas · la decisión original nunca se cambia
 
 | Escáner | Decisión | Monedas | con 24h | Mediana MC 24h / inicial | Muertas a 24h (≤ −50%) | Máx. ≥2x | ≥5x | ≥10x | 2x antes de −30% | 5x antes de −50% | 10x antes de −70% |
 |---|---|---|---|---|---|---|---|---|---|---|---|
 | A | NO | 1 | 1 | 1.00x | 0% | 0% | 0% | 0% | 0% (n=1) | 0% (n=1) | — |
-| B | DESCARTAR | 1609 | 920 | 0.32x | 74% | 22% | 5% | 2% | 5% (n=1499) | 2% (n=1488) | 2% (n=1139) |
+| B | DESCARTAR | 1613 | 920 | 0.32x | 74% | 22% | 5% | 2% | 5% (n=1503) | 2% (n=1492) | 2% (n=1143) |
 | B | FUERA | 192 | 153 | 0.42x | 82% | 47% | 10% | 2% | 8% (n=155) | 8% (n=149) | 8% (n=36) |
-| B | WATCH | 697 | 530 | 0.24x | 90% | 37% | 11% | 5% | 11% (n=535) | 8% (n=530) | 6% (n=419) |
-| C-meta | 🟡 META ACTIVÁNDOSE | 320 | 184 | 0.85x | 29% | 24% | 6% | 2% | 42% (n=104) | 24% (n=68) | 10% (n=41) |
+| B | WATCH | 698 | 530 | 0.24x | 90% | 37% | 11% | 5% | 11% (n=536) | 8% (n=531) | 6% (n=420) |
+| C-meta | 🟡 META ACTIVÁNDOSE | 321 | 184 | 0.85x | 29% | 25% | 7% | 2% | 43% (n=105) | 25% (n=69) | 12% (n=42) |
 | C-meta | 🟢 CANDIDATA | 1 | 1 | 0.03x | 100% | 0% | 0% | 0% | 0% (n=1) | 0% (n=1) | 0% (n=1) |
 
 ## ¿Qué filtro mata ganadoras? (descartadas por motivo)
 
 | Motivo del descarte | Monedas | con 24h | Mediana 24h | Muertas a 24h | Máx. ≥5x | ≥10x | 2x antes de −30% | 5x antes de −50% | 10x antes de −70% |
 |---|---|---|---|---|---|---|---|---|---|
-| concentración | 1075 | 432 | 0.45x | 53% | 4% | 1% | 3% (n=998) | 1% (n=992) | 1% (n=804) |
+| concentración | 1079 | 432 | 0.45x | 53% | 4% | 1% | 2% (n=1002) | 1% (n=996) | 1% (n=808) |
 | dev vendió | 303 | 274 | 0.26x | 92% | 7% | 3% | 8% (n=280) | 4% (n=276) | 5% (n=187) |
 | compras en el bloque de creación | 217 | 200 | 0.26x | 92% | 8% | 3% | 9% (n=207) | 5% (n=206) | 4% (n=140) |
 | volumen en bucle | 12 | 12 | 0.34x | 92% | 8% | 8% | 17% (n=12) | 0% (n=12) | 0% (n=6) |

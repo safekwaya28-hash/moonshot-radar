@@ -1,46 +1,45 @@
 # SCAN C — Meta / Flywheel
-**2026-12-22 23:14 UTC** · cambios estructurales de días/semanas · nunca es orden de compra: la entrada la decides tú
+**2026-12-23 02:36 UTC** · cambios estructurales de días/semanas · nunca es orden de compra: la entrada la decides tú
 
 ## Metas por token de pago (1 activándose)
 
 ### 🟡 META ACTIVÁNDOSE — ZEC
 - **Quote:** `A7bdiYdS5GjqGFtxf17ppRHtDKPkkRqbKtR27dxvQXaS`
-- **Pools nuevos:** 1h 15 (antes 13) · 6h 28 (antes 0, nuevo) · 24h 28 (antes 0, nuevo)
-- **Amplitud (24h):** 28 tokens distintos · 0 superan $100k · 0 superan $1M · el mayor = 49% del volumen
-- **Token de pago:** MC $19.7k · volumen 24h $28.64M · liquidez $4.98M
-- **Líder (más volumen):** Alice `9DPsyFL3fvAxHuEUeCB4UaQcNwwhKYFnur1t5Wuzcash` · MC $28.6k · vol 24h $10.3k · 24h 29.29%
-- **Líder (mayor subida 24h):** Alice `9DPsyFL3fvAxHuEUeCB4UaQcNwwhKYFnur1t5Wuzcash` · MC $28.6k · vol 24h $10.3k · 24h 29.29%
+- **Pools nuevos:** 1h 2 (antes 0) · 6h 30 (antes 0, nuevo) · 24h 30 (antes 0, nuevo)
+- **Amplitud (24h):** 30 tokens distintos · 0 superan $100k · 0 superan $1M · el mayor = 86% del volumen ⚠️ una sola moneda domina: puede no ser una moda
+- **Token de pago:** MC $18.0k · volumen 24h $34.92M · liquidez $4.62M
+- **Líder (más volumen):** dih `B1xp3Ymh1HuHNwHB7R5p6k8tH7an5fMLbgVQKZrjmPsU` · MC $42.0k · vol 24h $359.3k · 24h 67.42%
+- **Líder (mayor subida 24h):** dih `B1xp3Ymh1HuHNwHB7R5p6k8tH7an5fMLbgVQKZrjmPsU` · MC $42.0k · vol 24h $359.3k · 24h 67.42%
 - **Catalizador:** META ACCELERATION (pools 24h nuevo)
-- **Riesgos:** concentración: top10 65%, wallet máx 21.4%; impuesto 3% · lo puede cambiar: 69nv6e… · cobra: 69nv6e… → revisar a dónde va y si esa wallet vende
-- **Descartado por seguridad:** impuesto 3% que alguien puede cambiar
+- **Riesgos:** concentración: top10 37%, wallet máx 15.6%
 
 ### ⚪ en observación — SPCX
 - **Quote:** `SPCXxcqXj6e5dJDVNovHN8744zkbhM2bYudU45BimGb`
-- **Pools nuevos:** 1h 5 (antes 0) · 6h 6 (antes 0, nuevo) · 24h 6 (antes 3, +100%)
-
-### ⚪ en observación — WBTC
-- **Quote:** `3NZ9JMVBmGAqocybic2c7LQCJScmgsAZ6vQqTDzcqmJh`
-- **Pools nuevos:** 1h 1 (antes 1) · 6h 3 (antes 0, nuevo) · 24h 3 (antes 1, +200%)
+- **Pools nuevos:** 1h 3 (antes 0) · 6h 8 (antes 1, +700%) · 24h 9 (antes 3, +200%)
 
 ### ⚪ en observación — ANT
 - **Quote:** `ANTBTZQ1EUuTxUs3tfeampxdqTWPHmwyJmcWj4xoAyNe`
-- **Pools nuevos:** 1h 0 (antes 3) · 6h 3 (antes 0, nuevo) · 24h 3 (antes 1, +200%)
+- **Pools nuevos:** 1h 4 (antes 0) · 6h 7 (antes 0, nuevo) · 24h 7 (antes 1, +600%)
+
+### ⚪ en observación — WBTC
+- **Quote:** `3NZ9JMVBmGAqocybic2c7LQCJScmgsAZ6vQqTDzcqmJh`
+- **Pools nuevos:** 1h 0 (antes 0) · 6h 2 (antes 1, +100%) · 24h 3 (antes 1, +200%)
 
 ### ⚪ en observación — PUMP
 - **Quote:** `pumpCmXqMfrsAkQ5r49WcJnRayYRqmXz6ae8H7H9Dfn`
-- **Pools nuevos:** 1h 1 (antes 0) · 6h 1 (antes 0, nuevo) · 24h 3 (antes 1, +200%)
+- **Pools nuevos:** 1h 0 (antes 0) · 6h 1 (antes 0, nuevo) · 24h 3 (antes 1, +200%)
 
 ### ⚪ en observación — JUP
 - **Quote:** `JUPyiwrYJFskUPiHa7hkeR8VUtAeFoSYbKedZNsDvCN`
-- **Pools nuevos:** 1h 0 (antes 0) · 6h 3 (antes 0, nuevo) · 24h 3 (antes 0, nuevo)
+- **Pools nuevos:** 1h 0 (antes 0) · 6h 0 (antes 3, -100%) · 24h 3 (antes 0, nuevo)
 
 ### ⚪ en observación — WETH
 - **Quote:** `7vfCXTUXx5WJV5JADk17DUJ4ksgau7utNKj4b963voxs`
-- **Pools nuevos:** 1h 1 (antes 0) · 6h 1 (antes 0, nuevo) · 24h 2 (antes 1, +100%)
+- **Pools nuevos:** 1h 0 (antes 0) · 6h 1 (antes 0, nuevo) · 24h 2 (antes 1, +100%)
 
 ### ⚪ en observación — SOLC
 - **Quote:** `9Dhqtqn6CbMobNBcEZVDD6MUNJjsxdx4RNrtKWAUSoLC`
-- **Pools nuevos:** 1h 0 (antes 1) · 6h 1 (antes 0, nuevo) · 24h 2 (antes 3, -33%)
+- **Pools nuevos:** 1h 0 (antes 0) · 6h 1 (antes 0, nuevo) · 24h 2 (antes 3, -33%)
 
 ### ⚪ en observación — 솔라나
 - **Quote:** `3L7qLV2tHBQ67JRdUCGg9gyzjbqV4S8DnBYtNuQApump`
@@ -48,14 +47,20 @@
 
 ### ⚪ en observación — P27
 - **Quote:** `dj32WX6vXXR4FbL9BHDcP6uEtYCkDDQ8ctqmyG3pump`
-- **Pools nuevos:** 1h 2 (antes 0) · 6h 2 (antes 0, nuevo) · 24h 2 (antes 0, nuevo)
+- **Pools nuevos:** 1h 0 (antes 0) · 6h 2 (antes 0, nuevo) · 24h 2 (antes 0, nuevo)
 
 ## Plataformas con ingresos acelerando (DefiLlama)
 
+### 🟡 FLYWHEEL ACELERANDO — Render Network BME (DePIN)
+- **Ingresos 7d:** $304.9k · 7d anteriores $137.5k · cambio 2.2×
+- **Ingresos 24h:** $48.8k · 24h anteriores $17.1k · +186% (¿sigue acelerando hoy?)
+- **A holders (recompras/quemas/repartos) 7d:** $289.6k
+- **Token:** sin token listado en CoinGecko
+
 ### 🟡 FLYWHEEL ACELERANDO — Sat Rush (Gamified Mining)
-- **Ingresos 7d:** $203.7k · 7d anteriores $10.1k · cambio 20.2×
-- **Ingresos 24h:** $46.1k · 24h anteriores $47.4k · -3% (¿sigue acelerando hoy?)
-- **A holders (recompras/quemas/repartos) 7d:** $93.7k
+- **Ingresos 7d:** $248.7k · 7d anteriores $10.2k · cambio 24.3×
+- **Ingresos 24h:** $46.6k · 24h anteriores $46.1k · +1% (¿sigue acelerando hoy?)
+- **A holders (recompras/quemas/repartos) 7d:** $134.8k
 - **Token:** sin token listado en CoinGecko
 
 ### 🟡 FLYWHEEL ACELERANDO — Migrate.Fun (Interface)
@@ -65,15 +70,9 @@
 - **Token:** sin token listado en CoinGecko
 
 ### 🟡 FLYWHEEL ACELERANDO — Jupiter Gacha (Physical TCG)
-- **Ingresos 7d:** $83.1k · 7d anteriores $38.6k · cambio 2.2×
+- **Ingresos 7d:** $80.0k · 7d anteriores $34.5k · cambio 2.3×
 - **Ingresos 24h:** — · 24h anteriores — · — (¿sigue acelerando hoy?)
 - **A holders (recompras/quemas/repartos) 7d:** $0
-- **Token:** sin token listado en CoinGecko
-
-### 🟡 FLYWHEEL ACELERANDO — Bags (Launchpad)
-- **Ingresos 7d:** $53.3k · 7d anteriores $24.6k · cambio 2.2×
-- **Ingresos 24h:** $4.2k · 24h anteriores $6.4k · -35% (¿sigue acelerando hoy?)
-- **A holders (recompras/quemas/repartos) 7d:** —
 - **Token:** sin token listado en CoinGecko
 
 ## Llamadas de Telegram (registro hacia delante)
