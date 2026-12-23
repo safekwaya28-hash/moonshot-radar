@@ -1,17 +1,19 @@
 # SCAN C — Meta / Flywheel
-**2026-12-23 02:36 UTC** · cambios estructurales de días/semanas · nunca es orden de compra: la entrada la decides tú
+**2026-12-23 03:22 UTC** · cambios estructurales de días/semanas · nunca es orden de compra: la entrada la decides tú
+
+> GeckoTerminal no disponible: no responde: https://api.geckoterminal.com/api/v2/networks/solana/new_pools
 
 ## Metas por token de pago (1 activándose)
 
 ### 🟡 META ACTIVÁNDOSE — ZEC
 - **Quote:** `A7bdiYdS5GjqGFtxf17ppRHtDKPkkRqbKtR27dxvQXaS`
 - **Pools nuevos:** 1h 2 (antes 0) · 6h 30 (antes 0, nuevo) · 24h 30 (antes 0, nuevo)
-- **Amplitud (24h):** 30 tokens distintos · 0 superan $100k · 0 superan $1M · el mayor = 86% del volumen ⚠️ una sola moneda domina: puede no ser una moda
-- **Token de pago:** MC $18.0k · volumen 24h $34.92M · liquidez $4.62M
-- **Líder (más volumen):** dih `B1xp3Ymh1HuHNwHB7R5p6k8tH7an5fMLbgVQKZrjmPsU` · MC $42.0k · vol 24h $359.3k · 24h 67.42%
-- **Líder (mayor subida 24h):** dih `B1xp3Ymh1HuHNwHB7R5p6k8tH7an5fMLbgVQKZrjmPsU` · MC $42.0k · vol 24h $359.3k · 24h 67.42%
+- **Amplitud (24h):** 30 tokens distintos · 0 superan $100k · 0 superan $1M · el mayor = 87% del volumen ⚠️ una sola moneda domina: puede no ser una moda
+- **Token de pago:** MC $17.8k · volumen 24h $35.99M · liquidez $4.62M
+- **Líder (más volumen):** dih `B1xp3Ymh1HuHNwHB7R5p6k8tH7an5fMLbgVQKZrjmPsU` · MC $30.9k · vol 24h $375.6k · 24h 23.16%
+- **Líder (mayor subida 24h):** dih `B1xp3Ymh1HuHNwHB7R5p6k8tH7an5fMLbgVQKZrjmPsU` · MC $30.9k · vol 24h $375.6k · 24h 23.16%
 - **Catalizador:** META ACCELERATION (pools 24h nuevo)
-- **Riesgos:** concentración: top10 37%, wallet máx 15.6%
+- **Riesgos:** concentración: top10 42%, wallet máx 19.5%
 
 ### ⚪ en observación — SPCX
 - **Quote:** `SPCXxcqXj6e5dJDVNovHN8744zkbhM2bYudU45BimGb`
@@ -37,10 +39,6 @@
 - **Quote:** `7vfCXTUXx5WJV5JADk17DUJ4ksgau7utNKj4b963voxs`
 - **Pools nuevos:** 1h 0 (antes 0) · 6h 1 (antes 0, nuevo) · 24h 2 (antes 1, +100%)
 
-### ⚪ en observación — SOLC
-- **Quote:** `9Dhqtqn6CbMobNBcEZVDD6MUNJjsxdx4RNrtKWAUSoLC`
-- **Pools nuevos:** 1h 0 (antes 0) · 6h 1 (antes 0, nuevo) · 24h 2 (antes 3, -33%)
-
 ### ⚪ en observación — 솔라나
 - **Quote:** `3L7qLV2tHBQ67JRdUCGg9gyzjbqV4S8DnBYtNuQApump`
 - **Pools nuevos:** 1h 0 (antes 0) · 6h 0 (antes 0, —) · 24h 2 (antes 0, nuevo)
@@ -48,6 +46,10 @@
 ### ⚪ en observación — P27
 - **Quote:** `dj32WX6vXXR4FbL9BHDcP6uEtYCkDDQ8ctqmyG3pump`
 - **Pools nuevos:** 1h 0 (antes 0) · 6h 2 (antes 0, nuevo) · 24h 2 (antes 0, nuevo)
+
+### ⚪ en observación — STONK
+- **Quote:** `6GmAFSYs4gk3FDao5FzzySQpPZaWsa4rUJHacpMpUNgx`
+- **Pools nuevos:** 1h 0 (antes 0) · 6h 1 (antes 0, nuevo) · 24h 1 (antes 0, nuevo)
 
 ## Plataformas con ingresos acelerando (DefiLlama)
 
