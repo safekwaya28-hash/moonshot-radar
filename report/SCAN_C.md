@@ -1,31 +1,35 @@
 # SCAN C — Meta / Flywheel
-**2026-12-25 02:37 UTC** · cambios estructurales de días/semanas · nunca es orden de compra: la entrada la decides tú
+**2026-12-25 09:12 UTC** · cambios estructurales de días/semanas · nunca es orden de compra: la entrada la decides tú
 
 ## Metas por token de pago (0 activándose)
 
 ### ⚪ en observación — call
 - **Quote:** `3jFx8YhymiZmqdJVTnU1pBsuzTWTLfyzoS8YNajPpump`
-- **Pools nuevos:** 1h 7 (antes 0) · 6h 7 (antes 0, nuevo) · 24h 7 (antes 0, nuevo)
+- **Pools nuevos:** 1h 0 (antes 0) · 6h 0 (antes 7, -100%) · 24h 7 (antes 0, nuevo)
+
+### ⚪ en observación — HELP
+- **Quote:** `2is7HzXNGndkc2zRVC4GbUJRqtnUGPiVCSSdv1BJjzgG`
+- **Pools nuevos:** 1h 4 (antes 0) · 6h 4 (antes 0, nuevo) · 24h 4 (antes 0, nuevo)
 
 ### ⚪ en observación — PAIR
 - **Quote:** `efqTwkdmewkW26CbrvMXuxBZSKcum2bjeiHHtvrpump`
 - **Pools nuevos:** 1h 0 (antes 0) · 6h 0 (antes 0, —) · 24h 3 (antes 0, nuevo)
 
-### ⚪ en observación — OPENAI
-- **Quote:** `PreweJYECqtQwBtpxHL171nL2K6umo692gTm7Q3rpgF`
-- **Pools nuevos:** 1h 0 (antes 0) · 6h 0 (antes 0, —) · 24h 2 (antes 0, nuevo)
-
 ### ⚪ en observación — ANT
 - **Quote:** `ANTBTZQ1EUuTxUs3tfeampxdqTWPHmwyJmcWj4xoAyNe`
+- **Pools nuevos:** 1h 0 (antes 0) · 6h 0 (antes 1, -100%) · 24h 1 (antes 0, nuevo)
+
+### ⚪ en observación — CAPX
+- **Quote:** `7AoBuYcGKQYadxc9wmGxpuu29bpC1EDQezkoXACWZRFF`
 - **Pools nuevos:** 1h 1 (antes 0) · 6h 1 (antes 0, nuevo) · 24h 1 (antes 0, nuevo)
 
 ### ⚪ en observación — WBTC
 - **Quote:** `3NZ9JMVBmGAqocybic2c7LQCJScmgsAZ6vQqTDzcqmJh`
-- **Pools nuevos:** 1h 0 (antes 0) · 6h 1 (antes 0, nuevo) · 24h 1 (antes 0, nuevo)
+- **Pools nuevos:** 1h 0 (antes 0) · 6h 0 (antes 1, -100%) · 24h 1 (antes 0, nuevo)
 
-### ⚪ en observación — RSI
-- **Quote:** `8hDKCWvoEsYhuVUgAnHAAGMh6suLGeTvNMKkhjHpump`
-- **Pools nuevos:** 1h 0 (antes 0) · 6h 0 (antes 0, —) · 24h 1 (antes 0, nuevo)
+### ⚪ en observación — OPENAI
+- **Quote:** `PreweJYECqtQwBtpxHL171nL2K6umo692gTm7Q3rpgF`
+- **Pools nuevos:** 1h 0 (antes 0) · 6h 0 (antes 0, —) · 24h 1 (antes 1, +0%)
 
 ### ⚪ en observación — WBTC
 - **Quote:** `5XZw2LKTyrfvfiskJ78AMpackRjPcyCif1WhUsPDuVqQ`
@@ -37,11 +41,7 @@
 
 ### ⚪ en observación — MUSK
 - **Quote:** `MUSKtxveEkz1AmVhtrzbjXvHyHhKd8S3pNenCmwsd9a`
-- **Pools nuevos:** 1h 0 (antes 0) · 6h 1 (antes 0, nuevo) · 24h 1 (antes 0, nuevo)
-
-### ⚪ en observación — AgenC
-- **Quote:** `5yC9BM8KUsJTPbWPLfA2N8qH1s9V8DQ3Vcw1G6Jdpump`
-- **Pools nuevos:** 1h 0 (antes 0) · 6h 0 (antes 0, —) · 24h 0 (antes 0, —)
+- **Pools nuevos:** 1h 0 (antes 0) · 6h 0 (antes 1, -100%) · 24h 1 (antes 0, nuevo)
 
 ## Plataformas con ingresos acelerando (DefiLlama)
 
