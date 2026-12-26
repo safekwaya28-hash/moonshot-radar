@@ -1,5 +1,5 @@
 # SCAN C — Meta / Flywheel
-**2026-12-25 21:58 UTC** · cambios estructurales de días/semanas · nunca es orden de compra: la entrada la decides tú
+**2026-12-26 01:51 UTC** · cambios estructurales de días/semanas · nunca es orden de compra: la entrada la decides tú
 
 > GeckoTerminal no disponible: no responde: https://api.geckoterminal.com/api/v2/networks/solana/new_pools
 
@@ -25,44 +25,38 @@
 - **Quote:** `ANTBTZQ1EUuTxUs3tfeampxdqTWPHmwyJmcWj4xoAyNe`
 - **Pools nuevos:** 1h 0 (antes 0) · 6h 0 (antes 0, —) · 24h 1 (antes 0, nuevo)
 
-### ⚪ en observación — WBTC
-- **Quote:** `3NZ9JMVBmGAqocybic2c7LQCJScmgsAZ6vQqTDzcqmJh`
-- **Pools nuevos:** 1h 0 (antes 0) · 6h 0 (antes 0, —) · 24h 1 (antes 0, nuevo)
-
 ### ⚪ en observación — ZEC
 - **Quote:** `A7bdiYdS5GjqGFtxf17ppRHtDKPkkRqbKtR27dxvQXaS`
-- **Pools nuevos:** 1h 0 (antes 0) · 6h 0 (antes 0, —) · 24h 1 (antes 0, nuevo)
-
-### ⚪ en observación — MUSK
-- **Quote:** `MUSKtxveEkz1AmVhtrzbjXvHyHhKd8S3pNenCmwsd9a`
 - **Pools nuevos:** 1h 0 (antes 0) · 6h 0 (antes 0, —) · 24h 1 (antes 0, nuevo)
 
 ### ⚪ en observación — PLTRx
 - **Quote:** `XsoBhf2ufR8fTyNSjqfU71DYGaE6Z3SUGAidpzriAA4`
 - **Pools nuevos:** 1h 0 (antes 0) · 6h 0 (antes 0, —) · 24h 1 (antes 0, nuevo)
 
-### ⚪ en observación — SPCX
-- **Quote:** `SPCXxcqXj6e5dJDVNovHN8744zkbhM2bYudU45BimGb`
+### ⚪ en observación — WETH
+- **Quote:** `7vfCXTUXx5WJV5JADk17DUJ4ksgau7utNKj4b963voxs`
+- **Pools nuevos:** 1h 0 (antes 0) · 6h 0 (antes 0, —) · 24h 0 (antes 0, —)
+
+### ⚪ en observación — 67
+- **Quote:** `9AvytnUKsLxPxFHFqS6VLxaxt5p6BhYNr53SD2Chpump`
+- **Pools nuevos:** 1h 0 (antes 0) · 6h 0 (antes 0, —) · 24h 0 (antes 0, —)
+
+### ⚪ en observación — PUMP
+- **Quote:** `pumpCmXqMfrsAkQ5r49WcJnRayYRqmXz6ae8H7H9Dfn`
 - **Pools nuevos:** 1h 0 (antes 0) · 6h 0 (antes 0, —) · 24h 0 (antes 0, —)
 
 ## Plataformas con ingresos acelerando (DefiLlama)
 
 ### 🟡 FLYWHEEL ACELERANDO — Sat Rush (Gamified Mining)
-- **Ingresos 7d:** $335.3k · 7d anteriores $22.6k · cambio 14.8×
-- **Ingresos 24h:** $49.4k · 24h anteriores $52.0k · -5% (¿sigue acelerando hoy?)
-- **A holders (recompras/quemas/repartos) 7d:** $220.3k
+- **Ingresos 7d:** $344.2k · 7d anteriores $67.6k · cambio 5.1×
+- **Ingresos 24h:** $55.1k · 24h anteriores $49.4k · +12% (¿sigue acelerando hoy?)
+- **A holders (recompras/quemas/repartos) 7d:** $254.1k
 - **Token:** sin token listado en CoinGecko
 
-### 🟡 FLYWHEEL ACELERANDO — Jupiter Gacha (Physical TCG)
-- **Ingresos 7d:** $123.5k · 7d anteriores $55.9k · cambio 2.2×
-- **Ingresos 24h:** $34.2k · 24h anteriores $34.2k · +0% (¿sigue acelerando hoy?)
-- **A holders (recompras/quemas/repartos) 7d:** $0
-- **Token:** sin token listado en CoinGecko
-
-### 🟡 FLYWHEEL ACELERANDO — Migrate.Fun (Interface)
-- **Ingresos 7d:** $105.1k · 7d anteriores $0 · cambio nuevo
-- **Ingresos 24h:** $0 · 24h anteriores $0 · — (¿sigue acelerando hoy?)
-- **A holders (recompras/quemas/repartos) 7d:** $0
+### 🟡 FLYWHEEL ACELERANDO — Bags (Launchpad)
+- **Ingresos 7d:** $52.4k · 7d anteriores $25.8k · cambio 2.0×
+- **Ingresos 24h:** $3.8k · 24h anteriores $3.8k · +0% (¿sigue acelerando hoy?)
+- **A holders (recompras/quemas/repartos) 7d:** —
 - **Token:** sin token listado en CoinGecko
 
 ## Llamadas de Telegram (registro hacia delante)
