@@ -1,12 +1,12 @@
 # OUTCOMES — qué pasó después de cada decisión (incluidas las descartadas)
-**2026-12-26 01:51 UTC** · 2886 monedas seguidas · la decisión original nunca se cambia
+**2026-12-26 02:23 UTC** · 2891 monedas seguidas · la decisión original nunca se cambia
 
 | Escáner | Decisión | Monedas | con 24h | Mediana MC 24h / inicial | Muertas a 24h (≤ −50%) | Máx. ≥2x | ≥5x | ≥10x | 2x antes de −30% | 5x antes de −50% | 10x antes de −70% |
 |---|---|---|---|---|---|---|---|---|---|---|---|
 | A | NO | 1 | 1 | 1.00x | 0% | 0% | 0% | 0% | 0% (n=1) | 0% (n=1) | — |
-| B | DESCARTAR | 1662 | 936 | 0.32x | 73% | 22% | 5% | 2% | 5% (n=1546) | 2% (n=1535) | 2% (n=1186) |
+| B | DESCARTAR | 1667 | 936 | 0.32x | 73% | 22% | 5% | 2% | 5% (n=1555) | 2% (n=1544) | 2% (n=1195) |
 | B | FUERA | 193 | 154 | 0.42x | 82% | 47% | 10% | 2% | 8% (n=156) | 8% (n=150) | 8% (n=37) |
-| B | WATCH | 707 | 537 | 0.24x | 90% | 37% | 11% | 5% | 11% (n=542) | 8% (n=538) | 6% (n=427) |
+| B | WATCH | 707 | 537 | 0.24x | 90% | 37% | 11% | 5% | 11% (n=543) | 8% (n=539) | 6% (n=428) |
 | C-meta | 🟡 META ACTIVÁNDOSE | 322 | 186 | 0.85x | 30% | 25% | 7% | 2% | 42% (n=105) | 24% (n=70) | 12% (n=43) |
 | C-meta | 🟢 CANDIDATA | 1 | 1 | 0.03x | 100% | 0% | 0% | 0% | 0% (n=1) | 0% (n=1) | 0% (n=1) |
 
@@ -14,7 +14,7 @@
 
 | Motivo del descarte | Monedas | con 24h | Mediana 24h | Muertas a 24h | Máx. ≥5x | ≥10x | 2x antes de −30% | 5x antes de −50% | 10x antes de −70% |
 |---|---|---|---|---|---|---|---|---|---|
-| concentración | 1123 | 444 | 0.45x | 52% | 4% | 1% | 3% (n=1041) | 1% (n=1035) | 1% (n=847) |
+| concentración | 1128 | 444 | 0.45x | 52% | 4% | 1% | 3% (n=1050) | 1% (n=1044) | 1% (n=856) |
 | dev vendió | 308 | 278 | 0.26x | 92% | 8% | 3% | 8% (n=284) | 4% (n=280) | 5% (n=191) |
 | compras en el bloque de creación | 217 | 200 | 0.26x | 92% | 8% | 3% | 9% (n=207) | 5% (n=206) | 4% (n=140) |
 | volumen en bucle | 12 | 12 | 0.34x | 92% | 8% | 8% | 17% (n=12) | 0% (n=12) | 0% (n=6) |

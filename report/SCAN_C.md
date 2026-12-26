@@ -1,5 +1,5 @@
 # SCAN C — Meta / Flywheel
-**2026-12-26 01:51 UTC** · cambios estructurales de días/semanas · nunca es orden de compra: la entrada la decides tú
+**2026-12-26 02:23 UTC** · cambios estructurales de días/semanas · nunca es orden de compra: la entrada la decides tú
 
 > GeckoTerminal no disponible: no responde: https://api.geckoterminal.com/api/v2/networks/solana/new_pools
 
@@ -54,8 +54,8 @@
 - **Token:** sin token listado en CoinGecko
 
 ### 🟡 FLYWHEEL ACELERANDO — Bags (Launchpad)
-- **Ingresos 7d:** $52.4k · 7d anteriores $25.8k · cambio 2.0×
-- **Ingresos 24h:** $3.8k · 24h anteriores $3.8k · +0% (¿sigue acelerando hoy?)
+- **Ingresos 7d:** $53.1k · 7d anteriores $25.8k · cambio 2.1×
+- **Ingresos 24h:** $770 · 24h anteriores $3.8k · -80% (¿sigue acelerando hoy?)
 - **A holders (recompras/quemas/repartos) 7d:** —
 - **Token:** sin token listado en CoinGecko
 
