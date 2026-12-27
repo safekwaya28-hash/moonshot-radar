@@ -1,5 +1,5 @@
 # SCAN C — Meta / Flywheel
-**2026-12-26 23:13 UTC** · cambios estructurales de días/semanas · nunca es orden de compra: la entrada la decides tú
+**2026-12-27 02:39 UTC** · cambios estructurales de días/semanas · nunca es orden de compra: la entrada la decides tú
 
 > GeckoTerminal no disponible: no responde: https://api.geckoterminal.com/api/v2/networks/solana/new_pools
 
@@ -7,7 +7,7 @@
 
 ### ⚪ en observación — ZEC
 - **Quote:** `A7bdiYdS5GjqGFtxf17ppRHtDKPkkRqbKtR27dxvQXaS`
-- **Pools nuevos:** 1h 0 (antes 0) · 6h 1 (antes 1, +0%) · 24h 2 (antes 1, +100%)
+- **Pools nuevos:** 1h 0 (antes 0) · 6h 0 (antes 2, -100%) · 24h 2 (antes 1, +100%)
 
 ### ⚪ en observación — METAx
 - **Quote:** `Xsa62P5mvPszXL1krVUnU5ar38bBSVcWAB6fmPCo5Zu`
@@ -35,27 +35,27 @@
 
 ### ⚪ en observación — TSLAx
 - **Quote:** `XsDoVfqeBukxuZHWhdvWHBhgEHjGNst4MLodqsJHzoB`
-- **Pools nuevos:** 1h 0 (antes 0) · 6h 1 (antes 0, nuevo) · 24h 1 (antes 0, nuevo)
+- **Pools nuevos:** 1h 0 (antes 0) · 6h 0 (antes 1, -100%) · 24h 1 (antes 0, nuevo)
 
 ### ⚪ en observación — TRUMP
 - **Quote:** `6p6xgHyF7AeE6TZkSmFsko444wqoP15icUSqi2jfGiPN`
-- **Pools nuevos:** 1h 1 (antes 0) · 6h 1 (antes 0, nuevo) · 24h 1 (antes 0, nuevo)
+- **Pools nuevos:** 1h 0 (antes 0) · 6h 1 (antes 0, nuevo) · 24h 1 (antes 0, nuevo)
 
 ### ⚪ en observación — 3DDAMIEN
 - **Quote:** `7SqL35iVZWKK2kKQBMAZXekUYTFG59Wjz9gvUcQpump`
-- **Pools nuevos:** 1h 1 (antes 0) · 6h 1 (antes 0, nuevo) · 24h 1 (antes 0, nuevo)
+- **Pools nuevos:** 1h 0 (antes 0) · 6h 1 (antes 0, nuevo) · 24h 1 (antes 0, nuevo)
 
 ## Plataformas con ingresos acelerando (DefiLlama)
 
 ### 🟡 FLYWHEEL ACELERANDO — Sat Rush (Gamified Mining)
-- **Ingresos 7d:** $344.2k · 7d anteriores $67.6k · cambio 5.1×
-- **Ingresos 24h:** $55.1k · 24h anteriores $49.4k · +12% (¿sigue acelerando hoy?)
-- **A holders (recompras/quemas/repartos) 7d:** $254.1k
+- **Ingresos 7d:** $368.5k · 7d anteriores $113.7k · cambio 3.2×
+- **Ingresos 24h:** $71.9k · 24h anteriores $55.1k · +30% (¿sigue acelerando hoy?)
+- **A holders (recompras/quemas/repartos) 7d:** $302.4k
 - **Token:** sin token listado en CoinGecko
 
-### 🟡 FLYWHEEL ACELERANDO — Bags (Launchpad)
-- **Ingresos 7d:** $53.1k · 7d anteriores $25.8k · cambio 2.1×
-- **Ingresos 24h:** $770 · 24h anteriores $3.8k · -80% (¿sigue acelerando hoy?)
+### 🟡 FLYWHEEL ACELERANDO — Beezie (Physical TCG)
+- **Ingresos 7d:** $85.9k · 7d anteriores $42.2k · cambio 2.0×
+- **Ingresos 24h:** $5.5k · 24h anteriores $19.1k · -71% (¿sigue acelerando hoy?)
 - **A holders (recompras/quemas/repartos) 7d:** —
 - **Token:** sin token listado en CoinGecko
 
