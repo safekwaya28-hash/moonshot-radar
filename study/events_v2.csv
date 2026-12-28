@@ -23904,3 +23904,13 @@ BcgpyBwFuVDgNivYmBUJAGpjfL3yWVqCmmSSUfDVpump,REF_dd85_mc150k_sin_base,estructura
 5THtNEGTF1y67eRWvcgz3MomDZePCVx1xdskHHeCpump,TIPO_SOAP_pico200k_dd75_mc50k_72h_base,trailing,1793876400,7288,51.6,1.005,0.8594,True,1,1.0,0
 5THtNEGTF1y67eRWvcgz3MomDZePCVx1xdskHHeCpump,TIPO_SOAP_pico200k_dd75_mc50k_72h_base,escalonada,1793876400,7288,51.6,1.005,0.8594,True,1,1.0,0
 5THtNEGTF1y67eRWvcgz3MomDZePCVx1xdskHHeCpump,TIPO_SOAP_pico200k_dd75_mc50k_72h_base,estructura,1793876400,7288,51.6,1.005,0.4948,True,36,1.0,0
+Aw6osK9b4vL6qSyP8peVkdicPDHdnZpnsCiovc1pump,REF_dd70_mc150k_sin_base,tuya,1788242400,1841,118.1,1.016,1.009,False,6,1.016,5
+Aw6osK9b4vL6qSyP8peVkdicPDHdnZpnsCiovc1pump,REF_dd70_mc150k_sin_base,solo_stop,1788242400,1841,118.1,1.016,1.009,False,6,1.016,5
+Aw6osK9b4vL6qSyP8peVkdicPDHdnZpnsCiovc1pump,REF_dd70_mc150k_sin_base,trailing,1788242400,1841,118.1,1.016,1.009,False,6,1.016,5
+Aw6osK9b4vL6qSyP8peVkdicPDHdnZpnsCiovc1pump,REF_dd70_mc150k_sin_base,escalonada,1788242400,1841,118.1,1.016,1.009,False,6,1.016,5
+Aw6osK9b4vL6qSyP8peVkdicPDHdnZpnsCiovc1pump,REF_dd70_mc150k_sin_base,estructura,1788242400,1841,118.1,1.016,1.009,False,6,1.016,5
+Aw6osK9b4vL6qSyP8peVkdicPDHdnZpnsCiovc1pump,REF_dd85_mc150k_sin_base,tuya,1788242400,1841,118.1,1.016,1.009,False,6,1.016,5
+Aw6osK9b4vL6qSyP8peVkdicPDHdnZpnsCiovc1pump,REF_dd85_mc150k_sin_base,solo_stop,1788242400,1841,118.1,1.016,1.009,False,6,1.016,5
+Aw6osK9b4vL6qSyP8peVkdicPDHdnZpnsCiovc1pump,REF_dd85_mc150k_sin_base,trailing,1788242400,1841,118.1,1.016,1.009,False,6,1.016,5
+Aw6osK9b4vL6qSyP8peVkdicPDHdnZpnsCiovc1pump,REF_dd85_mc150k_sin_base,escalonada,1788242400,1841,118.1,1.016,1.009,False,6,1.016,5
+Aw6osK9b4vL6qSyP8peVkdicPDHdnZpnsCiovc1pump,REF_dd85_mc150k_sin_base,estructura,1788242400,1841,118.1,1.016,1.009,False,6,1.016,5
