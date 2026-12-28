@@ -1,92 +1,92 @@
 # SCAN B — Despegues (objetivo 100x+)
-**2026-12-27 21:23 UTC** · 298 creaciones recientes revisadas · 10 en la ventana $8k–$40k · 5 con análisis profundo
+**2026-12-28 01:38 UTC** · 298 creaciones recientes revisadas · 11 en la ventana $8k–$40k · 5 con análisis profundo
 
 🟢 COMPRA AHORA **0** · 🟡 WATCH **0** · 🔴 DESCARTAR **5** · ⚪ FUERA **0**
 
-### 🔴 DESCARTAR — $RUKO
-- **CA:** `57xpcHT6V8goMQujZhy7r6hmQ7TDY2jWt7nw1nbehPEG`
-- **MC:** $7.7k · curva 1% · edad 0.0 h
+### 🔴 DESCARTAR — $DYNA83
+- **CA:** `7Hs6dmaW6fxSR1swtKf5TUoCvir8RiMYx6MwHaSMeJ5Z`
+- **MC:** $23.8k · curva 4% · edad 0.0 h
 - **Smart money:** ninguna de tus wallets
-- **B:** 2/9 · **M:** 3/5
-- **Compradores:** 30m 4 · nuevos 5m 4 (antes 0, BAI ∞) · compradores/vendedores 15m 2.00
-- **Volumen 15m:** $27 (antes $0) · wallet dominante 44% · retención 15m — · compra mediana $5
-- **Seguridad:** snipers 0 · bloque creación 0% · top10 101% · wallet máx 100.5% · dev tiene 0.0% · dev vendió 100% · 5 wallets = 100% del volumen
+- **B:** 1/9 · **M:** 3/5
+- **Compradores:** 30m 9 · nuevos 5m 12 (antes 0, BAI ∞) · compradores/vendedores 15m 0.75
+- **Volumen 15m:** $288 (antes $0) · wallet dominante 18% · retención 15m — · compra mediana $8
+- **Seguridad:** snipers 0 · bloque creación 0% · top10 103% · wallet máx 103.2% · dev tiene 0.0% · dev vendió 100% · 5 wallets = 66% del volumen
 - **Prueba de venta:** 0/3 con financiador verificado y distinto (no-dev, mantuvieron ≥5 min y vendieron; 0 en total, 0 no verificables)
 - **Cobertura de datos:** 1 min observados ⚠️ insuficiente
-- **Participantes 30m:** nuevos 4 · recompran 0 · compran y venden (flippers) 50% · volumen 15m / liquidez 448962153.0×
+- **Participantes 30m:** nuevos 12 · recompran 3 · compran y venden (flippers) 75% · volumen 15m / liquidez 514.3×
 - **Smart money:** convergencia 0 wallets en 10 min · posición entre los compradores — (entre los compradores observados, no entre todos)
 - **Financiación del top:** sin grupos detectados (1 nivel, wallets nuevas)
-- **Descartada por:** concentración: top10 101%, wallet máx 100.5%; dev vendió/sacó 100% de su compra
+- **Descartada por:** concentración: top10 103%, wallet máx 103.2%; dev vendió/sacó 100% de su compra
 - **A mano:** origen del dinero de los compradores (bundles/insiders en GMGN); narrativa (X/Telegram)
-- [GMGN](https://gmgn.ai/sol/token/57xpcHT6V8goMQujZhy7r6hmQ7TDY2jWt7nw1nbehPEG) · [pump.fun](https://pump.fun/coin/57xpcHT6V8goMQujZhy7r6hmQ7TDY2jWt7nw1nbehPEG) · [DexScreener](https://dexscreener.com/solana/57xpcHT6V8goMQujZhy7r6hmQ7TDY2jWt7nw1nbehPEG) · [Solscan](https://solscan.io/token/57xpcHT6V8goMQujZhy7r6hmQ7TDY2jWt7nw1nbehPEG)
+- [GMGN](https://gmgn.ai/sol/token/7Hs6dmaW6fxSR1swtKf5TUoCvir8RiMYx6MwHaSMeJ5Z) · [pump.fun](https://pump.fun/coin/7Hs6dmaW6fxSR1swtKf5TUoCvir8RiMYx6MwHaSMeJ5Z) · [DexScreener](https://dexscreener.com/solana/7Hs6dmaW6fxSR1swtKf5TUoCvir8RiMYx6MwHaSMeJ5Z) · [Solscan](https://solscan.io/token/7Hs6dmaW6fxSR1swtKf5TUoCvir8RiMYx6MwHaSMeJ5Z)
 
-### 🔴 DESCARTAR — $wApe
-- **CA:** `9Pw9CsytRB2xsJcTVQaDcshXXAq8jAUfm4MpVrYPpump`
-- **MC:** $23.6k · curva 1% · edad 0.0 h
+### 🔴 DESCARTAR — $Invation
+- **CA:** `3En4C1jRWec8KTrT5ERMqxFywQRRiQV277MxuG7Jpump`
+- **MC:** $20.0k · curva 1% · edad 0.0 h
 - **Smart money:** ninguna de tus wallets
 - **B:** 1/9 · **M:** 2/5
-- **Compradores:** 30m 3 · nuevos 5m 4 (antes 0, BAI ∞) · compradores/vendedores 15m 1.00
-- **Volumen 15m:** $106 (antes $0) · wallet dominante 66% · retención 15m — · compra mediana $1
-- **Seguridad:** snipers 0 · bloque creación 0% · top10 101% · wallet máx 100.9% · dev tiene 0.0% · dev vendió 97% · 5 wallets = 100% del volumen
-- **Prueba de venta:** 0/3 con financiador verificado y distinto (no-dev, mantuvieron ≥5 min y vendieron; 0 en total, 0 no verificables)
-- **Cobertura de datos:** 2 min observados ⚠️ insuficiente
-- **Participantes 30m:** nuevos 3 · recompran 2 · compran y venden (flippers) 100% · volumen 15m / liquidez 39.6×
-- **Smart money:** convergencia 0 wallets en 10 min · posición entre los compradores — (entre los compradores observados, no entre todos)
-- **Financiación del top:** sin grupos detectados (1 nivel, wallets nuevas)
-- **Descartada por:** concentración: top10 101%, wallet máx 100.9%; dev vendió/sacó 97% de su compra
-- **A mano:** origen del dinero de los compradores (bundles/insiders en GMGN); narrativa (X/Telegram)
-- [GMGN](https://gmgn.ai/sol/token/9Pw9CsytRB2xsJcTVQaDcshXXAq8jAUfm4MpVrYPpump) · [pump.fun](https://pump.fun/coin/9Pw9CsytRB2xsJcTVQaDcshXXAq8jAUfm4MpVrYPpump) · [DexScreener](https://dexscreener.com/solana/9Pw9CsytRB2xsJcTVQaDcshXXAq8jAUfm4MpVrYPpump) · [Solscan](https://solscan.io/token/9Pw9CsytRB2xsJcTVQaDcshXXAq8jAUfm4MpVrYPpump)
-
-### 🔴 DESCARTAR — $SLEEPYPO
-- **CA:** `6f4QvStEA4ZzvQ5dFFHuY41SamMhfzHiCo5tRXLokNva`
-- **MC:** $11.6k · curva 3% · edad 0.0 h
-- **Smart money:** ninguna de tus wallets
-- **B:** 1/9 · **M:** 2/5
-- **Compradores:** 30m 2 · nuevos 5m 5 (antes 0, BAI ∞) · compradores/vendedores 15m 0.50
-- **Volumen 15m:** $94 (antes $0) · wallet dominante 47% · retención 15m — · compra mediana $5
-- **Seguridad:** snipers 1 · bloque creación 0% · top10 103% · wallet máx 102.5% · dev tiene 0.0% · dev vendió 100% · 5 wallets = 100% del volumen
+- **Compradores:** 30m 4 · nuevos 5m 6 (antes 0, BAI ∞) · compradores/vendedores 15m 0.80
+- **Volumen 15m:** $71 (antes $0) · wallet dominante 50% · retención 15m — · compra mediana $5
+- **Seguridad:** snipers 0 · bloque creación 0% · top10 101% · wallet máx 101.1% · dev tiene 0.0% · dev vendió 100% · 5 wallets = 100% del volumen
 - **Prueba de venta:** 0/3 con financiador verificado y distinto (no-dev, mantuvieron ≥5 min y vendieron; 0 en total, 0 no verificables)
 - **Cobertura de datos:** 1 min observados ⚠️ insuficiente
-- **Participantes 30m:** nuevos 4 · recompran 1 · compran y venden (flippers) 50% · volumen 15m / liquidez 780959039.5×
+- **Participantes 30m:** nuevos 5 · recompran 1 · compran y venden (flippers) 80% · volumen 15m / liquidez 179.8×
+- **Smart money:** convergencia 0 wallets en 10 min · posición entre los compradores — (entre los compradores observados, no entre todos)
+- **Financiación del top:** sin grupos detectados (1 nivel, wallets nuevas)
+- **Descartada por:** concentración: top10 101%, wallet máx 101.1%; dev vendió/sacó 100% de su compra
+- **A mano:** origen del dinero de los compradores (bundles/insiders en GMGN); narrativa (X/Telegram)
+- [GMGN](https://gmgn.ai/sol/token/3En4C1jRWec8KTrT5ERMqxFywQRRiQV277MxuG7Jpump) · [pump.fun](https://pump.fun/coin/3En4C1jRWec8KTrT5ERMqxFywQRRiQV277MxuG7Jpump) · [DexScreener](https://dexscreener.com/solana/3En4C1jRWec8KTrT5ERMqxFywQRRiQV277MxuG7Jpump) · [Solscan](https://solscan.io/token/3En4C1jRWec8KTrT5ERMqxFywQRRiQV277MxuG7Jpump)
+
+### 🔴 DESCARTAR — $$BIR66
+- **CA:** `FqxSAPuNs36qZCJyevnHycc2xfkictTPpzLGbriKS3fC`
+- **MC:** $9.2k · curva 3% · edad 0.0 h
+- **Smart money:** ninguna de tus wallets
+- **B:** 1/9 · **M:** 2/5
+- **Compradores:** 30m 4 · nuevos 5m 7 (antes 0, BAI ∞) · compradores/vendedores 15m 0.57
+- **Volumen 15m:** $136 (antes $0) · wallet dominante 60% · retención 15m — · compra mediana $4
+- **Seguridad:** snipers 1 · bloque creación 0% · top10 103% · wallet máx 102.5% · dev tiene 0.0% · dev vendió 100% · 5 wallets = 97% del volumen
+- **Prueba de venta:** 0/3 con financiador verificado y distinto (no-dev, mantuvieron ≥5 min y vendieron; 0 en total, 0 no verificables)
+- **Cobertura de datos:** 1 min observados ⚠️ insuficiente
+- **Participantes 30m:** nuevos 7 · recompran 0 · compran y venden (flippers) 57% · volumen 15m / liquidez 70.8×
 - **Smart money:** convergencia 0 wallets en 10 min · posición entre los compradores — (entre los compradores observados, no entre todos)
 - **Financiación del top:** sin grupos detectados (1 nivel, wallets nuevas)
 - **Descartada por:** concentración: top10 103%, wallet máx 102.5%; dev vendió/sacó 100% de su compra
 - **A mano:** origen del dinero de los compradores (bundles/insiders en GMGN); narrativa (X/Telegram)
-- [GMGN](https://gmgn.ai/sol/token/6f4QvStEA4ZzvQ5dFFHuY41SamMhfzHiCo5tRXLokNva) · [pump.fun](https://pump.fun/coin/6f4QvStEA4ZzvQ5dFFHuY41SamMhfzHiCo5tRXLokNva) · [DexScreener](https://dexscreener.com/solana/6f4QvStEA4ZzvQ5dFFHuY41SamMhfzHiCo5tRXLokNva) · [Solscan](https://solscan.io/token/6f4QvStEA4ZzvQ5dFFHuY41SamMhfzHiCo5tRXLokNva)
+- [GMGN](https://gmgn.ai/sol/token/FqxSAPuNs36qZCJyevnHycc2xfkictTPpzLGbriKS3fC) · [pump.fun](https://pump.fun/coin/FqxSAPuNs36qZCJyevnHycc2xfkictTPpzLGbriKS3fC) · [DexScreener](https://dexscreener.com/solana/FqxSAPuNs36qZCJyevnHycc2xfkictTPpzLGbriKS3fC) · [Solscan](https://solscan.io/token/FqxSAPuNs36qZCJyevnHycc2xfkictTPpzLGbriKS3fC)
 
-### 🔴 DESCARTAR — $$CAT
-- **CA:** `Dh5DqxbA9iRgW26BCxf25Ry2mpSM7zYQQdiSd1TApump`
-- **MC:** $7.9k · curva 2% · edad 0.1 h
+### 🔴 DESCARTAR — $Invation
+- **CA:** `6A5qLY1HZzXWGEpMj4ZEeX1CbhnAc9tSSkQ6CKLEpump`
+- **MC:** $13.4k · curva 10% · edad 0.1 h
 - **Smart money:** ninguna de tus wallets
-- **B:** 1/9 · **M:** 2/5
-- **Compradores:** 30m 8 · nuevos 5m 10 (antes 0, BAI ∞) · compradores/vendedores 15m 1.14
-- **Volumen 15m:** $289 (antes $0) · wallet dominante 23% · retención 15m — · compra mediana $7
-- **Seguridad:** snipers 0 · bloque creación 0% · top10 101% · wallet máx 101.3% · dev tiene 0.0% · dev vendió 100% · 5 wallets = 84% del volumen
+- **B:** 1/9 · **M:** 1/5
+- **Compradores:** 30m 2 · nuevos 5m 1 (antes 1, BAI 1.00) · compradores/vendedores 15m 1.00
+- **Volumen 15m:** $33 (antes $0) · wallet dominante 94% · retención 15m — · compra mediana $0
+- **Seguridad:** snipers 0 · bloque creación 0% · top10 108% · wallet máx 108.3% · dev tiene 0.0% · dev vendió 100% · 5 wallets = 100% del volumen
 - **Prueba de venta:** 0/3 con financiador verificado y distinto (no-dev, mantuvieron ≥5 min y vendieron; 0 en total, 0 no verificables)
-- **Cobertura de datos:** 1 min observados ⚠️ insuficiente
-- **Participantes 30m:** nuevos 8 · recompran 6 · compran y venden (flippers) 88% · volumen 15m / liquidez 8942.4×
+- **Cobertura de datos:** 4 min observados ⚠️ insuficiente
+- **Participantes 30m:** nuevos 2 · recompran 2 · compran y venden (flippers) 100% · volumen 15m / liquidez 182310543.7×
 - **Smart money:** convergencia 0 wallets en 10 min · posición entre los compradores — (entre los compradores observados, no entre todos)
 - **Financiación del top:** sin grupos detectados (1 nivel, wallets nuevas)
-- **Descartada por:** concentración: top10 101%, wallet máx 101.3%; dev vendió/sacó 100% de su compra; volumen en bucle: 5 wallets = 84% y 4 compran-venden repetidamente
+- **Descartada por:** concentración: top10 108%, wallet máx 108.3%; dev vendió/sacó 100% de su compra
 - **A mano:** origen del dinero de los compradores (bundles/insiders en GMGN); narrativa (X/Telegram)
-- [GMGN](https://gmgn.ai/sol/token/Dh5DqxbA9iRgW26BCxf25Ry2mpSM7zYQQdiSd1TApump) · [pump.fun](https://pump.fun/coin/Dh5DqxbA9iRgW26BCxf25Ry2mpSM7zYQQdiSd1TApump) · [DexScreener](https://dexscreener.com/solana/Dh5DqxbA9iRgW26BCxf25Ry2mpSM7zYQQdiSd1TApump) · [Solscan](https://solscan.io/token/Dh5DqxbA9iRgW26BCxf25Ry2mpSM7zYQQdiSd1TApump)
+- [GMGN](https://gmgn.ai/sol/token/6A5qLY1HZzXWGEpMj4ZEeX1CbhnAc9tSSkQ6CKLEpump) · [pump.fun](https://pump.fun/coin/6A5qLY1HZzXWGEpMj4ZEeX1CbhnAc9tSSkQ6CKLEpump) · [DexScreener](https://dexscreener.com/solana/6A5qLY1HZzXWGEpMj4ZEeX1CbhnAc9tSSkQ6CKLEpump) · [Solscan](https://solscan.io/token/6A5qLY1HZzXWGEpMj4ZEeX1CbhnAc9tSSkQ6CKLEpump)
 
-### 🔴 DESCARTAR — $molly
-- **CA:** `SPjqoUjs4H7FYQc6UBBbFYbiqycgWAeYWMwMhmUpump`
-- **MC:** $6.5k · curva 3% · edad 0.0 h
+### 🔴 DESCARTAR — $ZOMX
+- **CA:** `7gABPUUYQDJyiQNuxHSxdEjqsqKmLesV6hibkwe4pump`
+- **MC:** $7.5k · curva 72% · edad -0.0 h
 - **Smart money:** ninguna de tus wallets
-- **B:** 1/9 · **M:** 2/5
-- **Compradores:** 30m 4 · nuevos 5m 4 (antes 0, BAI ∞) · compradores/vendedores 15m 1.00
-- **Volumen 15m:** $320 (antes $0) · wallet dominante 76% · retención 15m — · compra mediana $4
-- **Seguridad:** snipers 0 · bloque creación 0% · top10 103% · wallet máx 102.8% · dev tiene 0.0% · dev vendió 100% · 5 wallets = 100% del volumen
+- **B:** 0/9 · **M:** 0/5
+- **Compradores:** 30m 0 · nuevos 5m 0 (antes 0, BAI 0.00) · compradores/vendedores 15m 0.00
+- **Volumen 15m:** $0 (antes $0) · wallet dominante 0% · retención 15m — · compra mediana $6
+- **Seguridad:** snipers — · bloque creación — · top10 16% · wallet máx 2.2% · dev tiene 0.0% · dev vendió 100% · 5 wallets = 100% del volumen
 - **Prueba de venta:** 0/3 con financiador verificado y distinto (no-dev, mantuvieron ≥5 min y vendieron; 0 en total, 0 no verificables)
-- **Cobertura de datos:** 3 min observados ⚠️ insuficiente
-- **Participantes 30m:** nuevos 4 · recompran 2 · compran y venden (flippers) 100% · volumen 15m / liquidez 2649765476.0×
+- **Cobertura de datos:** -1 min observados ⚠️ insuficiente
+- **Participantes 30m:** nuevos 0 · recompran 0 · compran y venden (flippers) — · volumen 15m / liquidez 0.0×
 - **Smart money:** convergencia 0 wallets en 10 min · posición entre los compradores — (entre los compradores observados, no entre todos)
 - **Financiación del top:** sin grupos detectados (1 nivel, wallets nuevas)
-- **Descartada por:** concentración: top10 103%, wallet máx 102.8%; dev vendió/sacó 100% de su compra
-- **A mano:** origen del dinero de los compradores (bundles/insiders en GMGN); narrativa (X/Telegram)
-- [GMGN](https://gmgn.ai/sol/token/SPjqoUjs4H7FYQc6UBBbFYbiqycgWAeYWMwMhmUpump) · [pump.fun](https://pump.fun/coin/SPjqoUjs4H7FYQc6UBBbFYbiqycgWAeYWMwMhmUpump) · [DexScreener](https://dexscreener.com/solana/SPjqoUjs4H7FYQc6UBBbFYbiqycgWAeYWMwMhmUpump) · [Solscan](https://solscan.io/token/SPjqoUjs4H7FYQc6UBBbFYbiqycgWAeYWMwMhmUpump)
+- **Descartada por:** dev vendió/sacó 100% de su compra
+- **A mano:** snipers/bundle: mucha actividad, míralo en GMGN; origen del dinero de los compradores (bundles/insiders en GMGN); narrativa (X/Telegram)
+- [GMGN](https://gmgn.ai/sol/token/7gABPUUYQDJyiQNuxHSxdEjqsqKmLesV6hibkwe4pump) · [pump.fun](https://pump.fun/coin/7gABPUUYQDJyiQNuxHSxdEjqsqKmLesV6hibkwe4pump) · [DexScreener](https://dexscreener.com/solana/7gABPUUYQDJyiQNuxHSxdEjqsqKmLesV6hibkwe4pump) · [Solscan](https://solscan.io/token/7gABPUUYQDJyiQNuxHSxdEjqsqKmLesV6hibkwe4pump)
 
 ---
 **COMPRA AHORA** = seguridad OK + MC $8k–40k + edad < 6 h + B ≥ 6 + M ≥ 4 + smart money + prueba de venta ≥ 3 + ninguna wallet > 20% del volumen 15m. **WATCH** = pasa seguridad y ventana, falta algo (se indica). Umbrales provisionales: se calibran con `scan_b_log.jsonl`.
