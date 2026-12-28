@@ -1,8 +1,7 @@
 # SCAN C — Meta / Flywheel
-**2026-12-28 01:24 UTC** · cambios estructurales de días/semanas · nunca es orden de compra: la entrada la decides tú
+**2026-12-28 08:19 UTC** · cambios estructurales de días/semanas · nunca es orden de compra: la entrada la decides tú
 
 > GeckoTerminal no disponible: no responde: https://api.geckoterminal.com/api/v2/networks/solana/new_pools
-> DefiLlama no disponible: HTTPSConnectionPool(host='api.llama.fi', port=443): Read timed out. (read timeout=30)
 
 ## Metas por token de pago (0 activándose)
 
@@ -48,7 +47,12 @@
 
 ## Plataformas con ingresos acelerando (DefiLlama)
 
-_Ninguna plataforma con ingresos 7d ≥ $50k que se hayan multiplicado ×2 o más._
+### 🟡 FLYWHEEL ACELERANDO — Sat Rush (Gamified Mining)
+- **Ingresos 7d:** $422.2k · 7d anteriores $159.5k · cambio 2.6×
+- **Ingresos 24h:** $101.1k · 24h anteriores $71.9k · +41% (¿sigue acelerando hoy?)
+- **A holders (recompras/quemas/repartos) 7d:** $376.9k
+- **Token:** sin token listado en CoinGecko
+
 ## Llamadas de Telegram (registro hacia delante)
 
 _Aún sin llamadas registradas (o el canal no tiene vista pública)._
