@@ -1,7 +1,7 @@
 # ESTUDIO · ¿qué entrada y qué forma de vender dan más 10x–50x cobrados?
-**2026-12-28 19:03 UTC** · fuente: todas las graduadas de pump.fun (PumpSwap)
+**2026-12-29 02:25 UTC** · fuente: todas las graduadas de pump.fun (PumpSwap)
 
-- Monedas revisadas: **65,456 / 206,007** (32%) · con pico ≥ $500k: **13,473**
+- Monedas revisadas: **65,543 / 206,007** (32%) · con pico ≥ $500k: **13,490**
 - Entradas simuladas: **1,097 monedas** · **100% con < 180 días de datos después** (⚠️ con tanta censura el estudio todavía no puede afirmar nada sobre 50x)
 
 ## Ranking (EV = lo que multiplicas de media por operación, cobrado con esa regla de venta)
