@@ -1,7 +1,5 @@
 # SCAN C — Meta / Flywheel
-**2026-12-29 18:07 UTC** · cambios estructurales de días/semanas · nunca es orden de compra: la entrada la decides tú
-
-> GeckoTerminal no disponible: no responde: https://api.geckoterminal.com/api/v2/networks/solana/new_pools
+**2026-12-29 19:14 UTC** · cambios estructurales de días/semanas · nunca es orden de compra: la entrada la decides tú
 
 ## Metas por token de pago (1 activándose)
 
@@ -9,22 +7,10 @@
 - **Quote:** `DDNd4nRJeQ9SbgsEDgipzvcQVPv5CMgH5svT623epump`
 - **Pools nuevos:** 1h 0 (antes 0) · 6h 0 (antes 0, —) · 24h 10 (antes 0, nuevo)
 - **Amplitud (24h):** 10 tokens distintos · 0 superan $100k · 0 superan $1M · el mayor = — del volumen
-- **Token de pago:** MC $1.3k · volumen 24h $127.5k · liquidez $1.3k
+- **Token de pago:** MC $1.2k · volumen 24h $127.5k · liquidez $1.3k
 - **Líder (más volumen):** FENCE `C5aaiR2veHNnut18G1BH5fE4rnXDmUKHuG4nSee9nwRA` · MC — · vol 24h — · 24h None%
 - **Líder (mayor subida 24h):** FENCE `C5aaiR2veHNnut18G1BH5fE4rnXDmUKHuG4nSee9nwRA` · MC — · vol 24h — · 24h None%
 - **Catalizador:** META ACCELERATION (pools 24h nuevo)
-
-### ⚪ en observación — GPRO
-- **Quote:** `GPRR2u6NS5yBQHWGauoJ9HXgjrTH8dDsrBfTV5zAYvDH`
-- **Pools nuevos:** 1h 0 (antes 0) · 6h 0 (antes 0, —) · 24h 4 (antes 0, nuevo)
-
-### ⚪ en observación — RUSH
-- **Quote:** `SATqS9DYpLQsM2z51P4QCoqJRHa5wboV4qjJerJRUSH`
-- **Pools nuevos:** 1h 0 (antes 0) · 6h 0 (antes 0, —) · 24h 3 (antes 0, nuevo)
-
-### ⚪ en observación — STONK
-- **Quote:** `6GmAFSYs4gk3FDao5FzzySQpPZaWsa4rUJHacpMpUNgx`
-- **Pools nuevos:** 1h 0 (antes 0) · 6h 0 (antes 0, —) · 24h 2 (antes 0, nuevo)
 
 ### ⚪ en observación — CLANK
 - **Quote:** `6jQc5gPrhEQwQFztyvhNMTdJABNmdzYVWu95cKaVpump`
@@ -42,12 +28,24 @@
 - **Quote:** `9mUsvixt7axzYFNxux2ppM2VSBUm6P1wP9WyA1yCgato`
 - **Pools nuevos:** 1h 0 (antes 0) · 6h 0 (antes 0, —) · 24h 2 (antes 0, nuevo)
 
+### ⚪ en observación — 2027
+- **Quote:** `8LfGm2V7n27JRxdNuJsWoWJxHCwtDGZUxU3SU1wpump`
+- **Pools nuevos:** 1h 1 (antes 0) · 6h 1 (antes 0, nuevo) · 24h 2 (antes 0, nuevo)
+
+### ⚪ en observación — PCT
+- **Quote:** `5kaXfQUep7LDEueG5emg2EwFyD6PaBCh2PRq3vcTpump`
+- **Pools nuevos:** 1h 2 (antes 0) · 6h 2 (antes 0, nuevo) · 24h 2 (antes 0, nuevo)
+
 ### ⚪ en observación — ANT
 - **Quote:** `ANTBTZQ1EUuTxUs3tfeampxdqTWPHmwyJmcWj4xoAyNe`
 - **Pools nuevos:** 1h 0 (antes 0) · 6h 0 (antes 1, -100%) · 24h 1 (antes 0, nuevo)
 
-### ⚪ en observación — hSOL
-- **Quote:** `he1iusmfkpAdwvxLNGV8Y1iSbj4rUy6yMhEA3fotn9A`
+### ⚪ en observación — WBTC
+- **Quote:** `3NZ9JMVBmGAqocybic2c7LQCJScmgsAZ6vQqTDzcqmJh`
+- **Pools nuevos:** 1h 1 (antes 0) · 6h 1 (antes 0, nuevo) · 24h 1 (antes 0, nuevo)
+
+### ⚪ en observación — DJT
+- **Quote:** `DJTu7vi8norVzdVAffgvb39VP7wjKeTsgaMBJrzfxvoF`
 - **Pools nuevos:** 1h 0 (antes 0) · 6h 0 (antes 0, —) · 24h 1 (antes 0, nuevo)
 
 ## Plataformas con ingresos acelerando (DefiLlama)
