@@ -1,7 +1,16 @@
 # SCAN C — Meta / Flywheel
-**2026-12-29 02:28 UTC** · cambios estructurales de días/semanas · nunca es orden de compra: la entrada la decides tú
+**2026-12-29 03:03 UTC** · cambios estructurales de días/semanas · nunca es orden de compra: la entrada la decides tú
 
-## Metas por token de pago (0 activándose)
+## Metas por token de pago (1 activándose)
+
+### 🟡 META ACTIVÁNDOSE — DEXLAYER
+- **Quote:** `DDNd4nRJeQ9SbgsEDgipzvcQVPv5CMgH5svT623epump`
+- **Pools nuevos:** 1h 10 (antes 0) · 6h 10 (antes 0, nuevo) · 24h 10 (antes 0, nuevo)
+- **Amplitud (24h):** 10 tokens distintos · 0 superan $100k · 0 superan $1M · el mayor = — del volumen
+- **Token de pago:** MC $44.3k · volumen 24h $52.3k · liquidez $13.1k
+- **Líder (más volumen):** FENCE `C5aaiR2veHNnut18G1BH5fE4rnXDmUKHuG4nSee9nwRA` · MC — · vol 24h — · 24h None%
+- **Líder (mayor subida 24h):** FENCE `C5aaiR2veHNnut18G1BH5fE4rnXDmUKHuG4nSee9nwRA` · MC — · vol 24h — · 24h None%
+- **Catalizador:** META ACCELERATION (pools 24h nuevo)
 
 ### ⚪ en observación — eCash 2.0
 - **Quote:** `XmuwZpg7Atzuo3V5uqEyfpftEf9g9qG5zVH4ekBpump`
@@ -31,16 +40,12 @@
 - **Quote:** `8TiMkgvsrat9tM2esko8zVTt99LZLpefUM4SnZaziXaQ`
 - **Pools nuevos:** 1h 2 (antes 0) · 6h 2 (antes 0, nuevo) · 24h 2 (antes 0, nuevo)
 
+### ⚪ en observación — LORENZO
+- **Quote:** `9mUsvixt7axzYFNxux2ppM2VSBUm6P1wP9WyA1yCgato`
+- **Pools nuevos:** 1h 2 (antes 0) · 6h 2 (antes 0, nuevo) · 24h 2 (antes 0, nuevo)
+
 ### ⚪ en observación — PUMP
 - **Quote:** `pumpCmXqMfrsAkQ5r49WcJnRayYRqmXz6ae8H7H9Dfn`
-- **Pools nuevos:** 1h 0 (antes 0) · 6h 0 (antes 0, —) · 24h 1 (antes 0, nuevo)
-
-### ⚪ en observación — hSOL
-- **Quote:** `he1iusmfkpAdwvxLNGV8Y1iSbj4rUy6yMhEA3fotn9A`
-- **Pools nuevos:** 1h 0 (antes 0) · 6h 0 (antes 1, -100%) · 24h 1 (antes 0, nuevo)
-
-### ⚪ en observación — BAMBI
-- **Quote:** `GVTwxM3G4ksqey9r5zfw8h73qRFdkghCPbTgUF2Apump`
 - **Pools nuevos:** 1h 0 (antes 0) · 6h 0 (antes 0, —) · 24h 1 (antes 0, nuevo)
 
 ## Plataformas con ingresos acelerando (DefiLlama)
