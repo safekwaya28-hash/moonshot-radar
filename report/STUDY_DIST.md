@@ -1,7 +1,7 @@
 # ESTUDIO · distribución por entrada × venta
-**2026-12-29 18:51 UTC** · fuente: todas las graduadas de pump.fun (PumpSwap)
+**2026-12-30 00:40 UTC** · fuente: todas las graduadas de pump.fun (PumpSwap)
 
-- Monedas revisadas: **65,717 / 206,007** (32%) · con pico ≥ $500k: **13,529**
+- Monedas revisadas: **65,801 / 206,007** (32%) · con pico ≥ $500k: **13,546**
 
 | Entrada | Venta | Ops | Censura <180d | EV | Mediana | p75 | p90 | p99 | Cobró ≥10x | Tocó ≥10x | Cobró ≥50x | Tocó ≥50x | Días al pico (med/p90) | Top 3 |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
