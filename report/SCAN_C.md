@@ -1,13 +1,15 @@
 # SCAN C — Meta / Flywheel
-**2026-12-31 02:50 UTC** · cambios estructurales de días/semanas · nunca es orden de compra: la entrada la decides tú
+**2026-12-31 06:40 UTC** · cambios estructurales de días/semanas · nunca es orden de compra: la entrada la decides tú
+
+> GeckoTerminal no disponible: no responde: https://api.geckoterminal.com/api/v2/networks/solana/new_pools
 
 ## Metas por token de pago (1 activándose)
 
 ### 🟡 META ACTIVÁNDOSE — 2027
 - **Quote:** `AiusrkbyTV3nh4kT49zraLYqpJf4Hhyvmc2vfmwPpump`
-- **Pools nuevos:** 1h 15 (antes 0) · 6h 15 (antes 0, nuevo) · 24h 15 (antes 0, nuevo)
+- **Pools nuevos:** 1h 0 (antes 0) · 6h 15 (antes 0, nuevo) · 24h 15 (antes 0, nuevo)
 - **Amplitud (24h):** 15 tokens distintos · 0 superan $100k · 0 superan $1M · el mayor = — del volumen
-- **Token de pago:** MC $14.3k · volumen 24h $58.8k · liquidez $7.3k
+- **Token de pago:** MC $6.0k · volumen 24h $100.1k · liquidez $4.0k
 - **Líder (más volumen):** SOCALV `BSe2KtuAC8yL7Xn8SRxeFUFstGQSFYp62hpKvStznUH3` · MC — · vol 24h — · 24h None%
 - **Líder (mayor subida 24h):** SOCALV `BSe2KtuAC8yL7Xn8SRxeFUFstGQSFYp62hpKvStznUH3` · MC — · vol 24h — · 24h None%
 - **Catalizador:** META ACCELERATION (pools 24h nuevo)
@@ -26,7 +28,7 @@
 
 ### ⚪ en observación — LUDLOW
 - **Quote:** `2HHPFu729BDt14U8yAaJF84pWgfN6v7j79W4iamMpump`
-- **Pools nuevos:** 1h 3 (antes 0) · 6h 3 (antes 0, nuevo) · 24h 3 (antes 0, nuevo)
+- **Pools nuevos:** 1h 0 (antes 0) · 6h 3 (antes 0, nuevo) · 24h 3 (antes 0, nuevo)
 
 ### ⚪ en observación — PUMP
 - **Quote:** `pumpCmXqMfrsAkQ5r49WcJnRayYRqmXz6ae8H7H9Dfn`
@@ -64,7 +66,7 @@
 
 ### 🟡 FLYWHEEL ACELERANDO — Phygitals (Physical TCG)
 - **Ingresos 7d:** $137.0k · 7d anteriores $53.1k · cambio 2.6×
-- **Ingresos 24h:** $25.3k · 24h anteriores $4.8k · +423% (¿sigue acelerando hoy?)
+- **Ingresos 24h:** $0 · 24h anteriores $4.8k · -100% (¿sigue acelerando hoy?)
 - **A holders (recompras/quemas/repartos) 7d:** $0
 - **Token:** sin token listado en CoinGecko
 
