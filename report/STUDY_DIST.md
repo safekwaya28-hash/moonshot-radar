@@ -1,20 +1,20 @@
 # ESTUDIO · distribución por entrada × venta
-**2026-12-31 18:48 UTC** · fuente: todas las graduadas de pump.fun (PumpSwap)
+**2027-01-01 00:38 UTC** · fuente: todas las graduadas de pump.fun (PumpSwap)
 
-- Monedas revisadas: **66,352 / 206,007** (32%) · con pico ≥ $500k: **13,627**
+- Monedas revisadas: **66,439 / 206,007** (32%) · con pico ≥ $500k: **13,647**
 
 | Entrada | Venta | Ops | Censura <180d | EV | Mediana | p75 | p90 | p99 | Cobró ≥10x | Tocó ≥10x | Cobró ≥50x | Tocó ≥50x | Días al pico (med/p90) | Top 3 |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| REF_dd70_mc150k_sin_base | escalonada | 520 | 100% | 1.28x | 0.98x | 1.07x | 1.28x | 4.33x | 0% | 1% | 0% | 0% | 1 / 20 | 8.2x, 8.8x, 118.4x |
-| REF_dd70_mc150k_sin_base | estructura | 520 | 100% | 1.01x | 1.00x | 1.13x | 1.31x | 3.56x | 0% | 1% | 0% | 0% | 7 / 30 | 4.5x, 4.8x, 9.9x |
-| REF_dd70_mc150k_sin_base | solo_stop | 520 | 100% | 1.01x | 0.98x | 1.06x | 1.26x | 3.21x | 0% | 1% | 0% | 0% | 1 / 20 | 4.5x, 4.8x, 9.9x |
-| REF_dd70_mc150k_sin_base | trailing | 520 | 100% | 1.42x | 0.98x | 1.07x | 1.27x | 3.66x | 0% | 1% | 0% | 0% | 1 / 20 | 8.9x, 9.9x, 204.9x |
-| REF_dd70_mc150k_sin_base | tuya | 520 | 100% | 1.04x | 0.99x | 1.10x | 1.31x | 3.14x | 0% | 1% | 0% | 0% | 1 / 20 | 4.0x, 4.2x, 7.6x |
-| REF_dd85_mc150k_sin_base | escalonada | 514 | 100% | 1.29x | 0.98x | 1.07x | 1.28x | 4.38x | 0% | 1% | 0% | 0% | 1 / 20 | 8.2x, 8.8x, 118.4x |
-| REF_dd85_mc150k_sin_base | estructura | 514 | 100% | 1.02x | 1.01x | 1.13x | 1.30x | 3.59x | 0% | 1% | 0% | 0% | 7 / 30 | 4.5x, 4.8x, 9.9x |
-| REF_dd85_mc150k_sin_base | solo_stop | 514 | 100% | 1.02x | 0.98x | 1.06x | 1.25x | 3.22x | 0% | 1% | 0% | 0% | 1 / 20 | 4.5x, 4.8x, 9.9x |
-| REF_dd85_mc150k_sin_base | trailing | 514 | 100% | 1.43x | 0.98x | 1.07x | 1.26x | 3.74x | 0% | 1% | 0% | 0% | 1 / 20 | 8.9x, 9.9x, 204.9x |
-| REF_dd85_mc150k_sin_base | tuya | 514 | 100% | 1.04x | 0.99x | 1.10x | 1.30x | 3.14x | 0% | 1% | 0% | 0% | 1 / 20 | 4.0x, 4.2x, 7.6x |
+| REF_dd70_mc150k_sin_base | escalonada | 521 | 100% | 1.28x | 0.98x | 1.07x | 1.28x | 4.32x | 0% | 1% | 0% | 0% | 1 / 20 | 8.2x, 8.8x, 118.4x |
+| REF_dd70_mc150k_sin_base | estructura | 521 | 100% | 1.01x | 1.01x | 1.13x | 1.30x | 3.56x | 0% | 1% | 0% | 0% | 7 / 30 | 4.5x, 4.8x, 9.9x |
+| REF_dd70_mc150k_sin_base | solo_stop | 521 | 100% | 1.01x | 0.98x | 1.06x | 1.26x | 3.20x | 0% | 1% | 0% | 0% | 1 / 20 | 4.5x, 4.8x, 9.9x |
+| REF_dd70_mc150k_sin_base | trailing | 521 | 100% | 1.42x | 0.98x | 1.07x | 1.27x | 3.66x | 0% | 1% | 0% | 0% | 1 / 20 | 8.9x, 9.9x, 204.9x |
+| REF_dd70_mc150k_sin_base | tuya | 521 | 100% | 1.04x | 0.99x | 1.10x | 1.31x | 3.14x | 0% | 1% | 0% | 0% | 1 / 20 | 4.0x, 4.2x, 7.6x |
+| REF_dd85_mc150k_sin_base | escalonada | 515 | 100% | 1.29x | 0.98x | 1.07x | 1.28x | 4.37x | 0% | 1% | 0% | 0% | 1 / 20 | 8.2x, 8.8x, 118.4x |
+| REF_dd85_mc150k_sin_base | estructura | 515 | 100% | 1.02x | 1.01x | 1.13x | 1.30x | 3.58x | 0% | 1% | 0% | 0% | 7 / 30 | 4.5x, 4.8x, 9.9x |
+| REF_dd85_mc150k_sin_base | solo_stop | 515 | 100% | 1.02x | 0.98x | 1.06x | 1.25x | 3.21x | 0% | 1% | 0% | 0% | 1 / 20 | 4.5x, 4.8x, 9.9x |
+| REF_dd85_mc150k_sin_base | trailing | 515 | 100% | 1.43x | 0.98x | 1.07x | 1.26x | 3.74x | 0% | 1% | 0% | 0% | 1 / 20 | 8.9x, 9.9x, 204.9x |
+| REF_dd85_mc150k_sin_base | tuya | 515 | 100% | 1.04x | 0.99x | 1.10x | 1.30x | 3.14x | 0% | 1% | 0% | 0% | 1 / 20 | 4.0x, 4.2x, 7.6x |
 | TIPO_SOAP_pico200k_dd75_mc50k_72h_base | escalonada | 296 | 100% | 1.37x | 0.95x | 1.02x | 1.21x | 2.14x | 0% | 2% | 0% | 0% | 2 / 26 | 2.6x, 2.7x, 116.2x |
 | TIPO_SOAP_pico200k_dd75_mc50k_72h_base | estructura | 296 | 100% | 0.92x | 0.94x | 1.08x | 1.19x | 1.77x | 0% | 2% | 0% | 0% | 7 / 30 | 1.8x, 1.9x, 2.6x |
 | TIPO_SOAP_pico200k_dd75_mc50k_72h_base | solo_stop | 296 | 100% | 0.96x | 0.95x | 1.00x | 1.18x | 1.78x | 0% | 2% | 0% | 0% | 2 / 26 | 1.9x, 2.0x, 2.6x |
