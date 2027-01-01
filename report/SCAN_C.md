@@ -1,5 +1,5 @@
 # SCAN C — Meta / Flywheel
-**2027-01-01 22:20 UTC** · cambios estructurales de días/semanas · nunca es orden de compra: la entrada la decides tú
+**2027-01-01 23:51 UTC** · cambios estructurales de días/semanas · nunca es orden de compra: la entrada la decides tú
 
 ## Metas por token de pago (1 activándose)
 
@@ -7,7 +7,7 @@
 - **Quote:** `SPCXxcqXj6e5dJDVNovHN8744zkbhM2bYudU45BimGb`
 - **Pools nuevos:** 1h 0 (antes 0) · 6h 0 (antes 9, -100%) · 24h 10 (antes 0, nuevo)
 - **Amplitud (24h):** 10 tokens distintos · 0 superan $100k · 0 superan $1M · el mayor = 46% del volumen
-- **Token de pago:** MC — · volumen 24h $3.15M · liquidez $2.66M
+- **Token de pago:** MC — · volumen 24h $3.16M · liquidez $2.64M
 - **Líder (más volumen):** AGI `BB65c8bgsn2HqaX1J2Qo3qCC2rpUJcxuDtsMka7Epump` · MC $3.1k · vol 24h $17.4k · 24h -15.37%
 - **Líder (mayor subida 24h):** AGI `BRpZrDm5uk4StjryU4X1yWVwvVNG7Tze6Fspqfiupump` · MC $3.1k · vol 24h $101 · 24h -4.7%
 - **Catalizador:** META ACCELERATION (pools 24h nuevo)
@@ -27,7 +27,15 @@
 
 ### ⚪ en observación — PUMP
 - **Quote:** `pumpCmXqMfrsAkQ5r49WcJnRayYRqmXz6ae8H7H9Dfn`
-- **Pools nuevos:** 1h 2 (antes 0) · 6h 3 (antes 1, +200%) · 24h 5 (antes 2, +150%)
+- **Pools nuevos:** 1h 0 (antes 2) · 6h 3 (antes 1, +200%) · 24h 5 (antes 2, +150%)
+
+### ⚪ en observación — WIF
+- **Quote:** `7YsDXgFz7mMtiTfz385VPpErvWTjfE43thGdz4tzpump`
+- **Pools nuevos:** 1h 5 (antes 0) · 6h 5 (antes 0, nuevo) · 24h 5 (antes 0, nuevo)
+
+### ⚪ en observación — Peace
+- **Quote:** `uoGmpEGmFyZHB28MmSRnEbtnr2peM45fV9UCmwhpump`
+- **Pools nuevos:** 1h 5 (antes 0) · 6h 5 (antes 0, nuevo) · 24h 5 (antes 0, nuevo)
 
 ### ⚪ en observación — Pirinolo
 - **Quote:** `C4hPjcK4Bfcs5vrj5TYExkxFLvKE8wMSGgyHUbwpump`
@@ -40,14 +48,6 @@
 ### ⚪ en observación — LM
 - **Quote:** `J7qAaHruypLdFUJzViWqvNL8NdRr8SBhsNRCFWyNpump`
 - **Pools nuevos:** 1h 0 (antes 0) · 6h 4 (antes 0, nuevo) · 24h 4 (antes 0, nuevo)
-
-### ⚪ en observación — Quake
-- **Quote:** `62y6VCJw9tX6FdafbgfTpoiMLQeohRZjvKknRXu7GV9C`
-- **Pools nuevos:** 1h 0 (antes 0) · 6h 0 (antes 3, -100%) · 24h 3 (antes 0, nuevo)
-
-### ⚪ en observación — ZECDesk
-- **Quote:** `CZZhV2uVnMpXrL3dDEq8p9RJL26N1bZCL7U337pZwKoX`
-- **Pools nuevos:** 1h 0 (antes 0) · 6h 0 (antes 3, -100%) · 24h 3 (antes 0, nuevo)
 
 ## Plataformas con ingresos acelerando (DefiLlama)
 
