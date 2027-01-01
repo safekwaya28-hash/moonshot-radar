@@ -1,54 +1,56 @@
 # SCAN C — Meta / Flywheel
-**2027-01-01 09:53 UTC** · cambios estructurales de días/semanas · nunca es orden de compra: la entrada la decides tú
+**2027-01-01 16:08 UTC** · cambios estructurales de días/semanas · nunca es orden de compra: la entrada la decides tú
 
-> GeckoTerminal no disponible: no responde: https://api.geckoterminal.com/api/v2/networks/solana/new_pools
-
-## Metas por token de pago (1 activándose)
+## Metas por token de pago (2 activándose)
 
 ### 🟡 META ACTIVÁNDOSE — 10M
 - **Quote:** `3ZwWFFqcAPkdTuJDLX3zJCbmFqbkQouUY5wgs2aWpump`
 - **Pools nuevos:** 1h 0 (antes 0) · 6h 0 (antes 0, —) · 24h 11 (antes 0, nuevo)
 - **Amplitud (24h):** 11 tokens distintos · 0 superan $100k · 0 superan $1M · el mayor = — del volumen
 - **Token de pago:** MC $1.3k · volumen 24h $68.9k · liquidez $1.3k
-- **Líder (más volumen):** WRAP `8899vBTVudKG8Dtjry4W6TynVwrymqm6eJgAMTe7AzRY` · MC — · vol 24h — · 24h None%
-- **Líder (mayor subida 24h):** WRAP `8899vBTVudKG8Dtjry4W6TynVwrymqm6eJgAMTe7AzRY` · MC — · vol 24h — · 24h None%
 - **Catalizador:** META ACCELERATION (pools 24h nuevo)
+
+### 🟡 META ACTIVÁNDOSE — SPCX
+- **Quote:** `SPCXxcqXj6e5dJDVNovHN8744zkbhM2bYudU45BimGb`
+- **Pools nuevos:** 1h 9 (antes 0) · 6h 9 (antes 0, nuevo) · 24h 10 (antes 1, +900%)
+- **Amplitud (24h):** 10 tokens distintos · 0 superan $100k · 0 superan $1M · el mayor = 46% del volumen
+- **Token de pago:** MC — · volumen 24h $2.20M · liquidez $3.50M
+- **Líder (más volumen):** AGI `BB65c8bgsn2HqaX1J2Qo3qCC2rpUJcxuDtsMka7Epump` · MC $3.9k · vol 24h $16.8k · 24h 7%
+- **Líder (mayor subida 24h):** AGI `BB65c8bgsn2HqaX1J2Qo3qCC2rpUJcxuDtsMka7Epump` · MC $3.9k · vol 24h $16.8k · 24h 7%
+- **Catalizador:** META ACCELERATION (pools 24h +900%)
+- **Riesgos:** liquidez 0% del MC
+
+### ⚪ en observación — FART
+- **Quote:** `EHUK2zbKeDSX3L5nJdHrRUx6Lm6Ruf2kH2mmd1azCMQe`
+- **Pools nuevos:** 1h 8 (antes 0) · 6h 8 (antes 0, nuevo) · 24h 8 (antes 0, nuevo)
+
+### ⚪ en observación — KALI
+- **Quote:** `7gWY2DgQHyG9faixawk2HmMsdpGwbbGU5w19ruy9pump`
+- **Pools nuevos:** 1h 7 (antes 0) · 6h 7 (antes 0, nuevo) · 24h 7 (antes 0, nuevo)
 
 ### ⚪ en observación — EXFIL
 - **Quote:** `6FhVPctYg363pQbs4iSvqyHe2cJzfsvFD96gePy6pump`
 - **Pools nuevos:** 1h 0 (antes 0) · 6h 0 (antes 0, —) · 24h 5 (antes 0, nuevo)
 
-### ⚪ en observación — Pirinolo
-- **Quote:** `C4hPjcK4Bfcs5vrj5TYExkxFLvKE8wMSGgyHUbwpump`
-- **Pools nuevos:** 1h 0 (antes 0) · 6h 0 (antes 4, -100%) · 24h 4 (antes 0, nuevo)
-
 ### ⚪ en observación — PUMP
 - **Quote:** `pumpCmXqMfrsAkQ5r49WcJnRayYRqmXz6ae8H7H9Dfn`
-- **Pools nuevos:** 1h 0 (antes 0) · 6h 0 (antes 1, -100%) · 24h 3 (antes 2, +50%)
+- **Pools nuevos:** 1h 1 (antes 0) · 6h 1 (antes 0, nuevo) · 24h 4 (antes 2, +100%)
 
-### ⚪ en observación — GABL
-- **Quote:** `HE1eE6AGYC4f7wrRUSdzSqGK9x1AsnCPA85jjP9Fpump`
-- **Pools nuevos:** 1h 0 (antes 0) · 6h 0 (antes 0, —) · 24h 2 (antes 0, nuevo)
+### ⚪ en observación — Pirinolo
+- **Quote:** `C4hPjcK4Bfcs5vrj5TYExkxFLvKE8wMSGgyHUbwpump`
+- **Pools nuevos:** 1h 0 (antes 0) · 6h 0 (antes 0, —) · 24h 4 (antes 0, nuevo)
 
-### ⚪ en observación — 1st
-- **Quote:** `7QGUEj4ZUe4teAmEHfN3YFAEJTqGdRUjWwMaZs7Epump`
-- **Pools nuevos:** 1h 0 (antes 0) · 6h 0 (antes 0, —) · 24h 2 (antes 0, nuevo)
+### ⚪ en observación — SPCXx
+- **Quote:** `Xs3oZwbHvqis4NYcf4YKWmEia2eC84wSiVrcYcTqpH8`
+- **Pools nuevos:** 1h 4 (antes 0) · 6h 4 (antes 0, nuevo) · 24h 4 (antes 0, nuevo)
 
-### ⚪ en observación — ZEC
-- **Quote:** `A7bdiYdS5GjqGFtxf17ppRHtDKPkkRqbKtR27dxvQXaS`
-- **Pools nuevos:** 1h 0 (antes 0) · 6h 0 (antes 1, -100%) · 24h 1 (antes 0, nuevo)
+### ⚪ en observación — Quake
+- **Quote:** `62y6VCJw9tX6FdafbgfTpoiMLQeohRZjvKknRXu7GV9C`
+- **Pools nuevos:** 1h 3 (antes 0) · 6h 3 (antes 0, nuevo) · 24h 3 (antes 0, nuevo)
 
-### ⚪ en observación — WBTC
-- **Quote:** `3NZ9JMVBmGAqocybic2c7LQCJScmgsAZ6vQqTDzcqmJh`
-- **Pools nuevos:** 1h 0 (antes 0) · 6h 0 (antes 1, -100%) · 24h 1 (antes 0, nuevo)
-
-### ⚪ en observación — SPCX
-- **Quote:** `SPCXxcqXj6e5dJDVNovHN8744zkbhM2bYudU45BimGb`
-- **Pools nuevos:** 1h 0 (antes 0) · 6h 0 (antes 1, -100%) · 24h 1 (antes 1, +0%)
-
-### ⚪ en observación — $LEANBOY
-- **Quote:** `5C2PmN3aHgiXLysmsWafgQGiy3znLHt1MtAKvgjzpump`
-- **Pools nuevos:** 1h 0 (antes 0) · 6h 0 (antes 0, —) · 24h 1 (antes 0, nuevo)
+### ⚪ en observación — ZECDesk
+- **Quote:** `CZZhV2uVnMpXrL3dDEq8p9RJL26N1bZCL7U337pZwKoX`
+- **Pools nuevos:** 1h 3 (antes 0) · 6h 3 (antes 0, nuevo) · 24h 3 (antes 0, nuevo)
 
 ## Plataformas con ingresos acelerando (DefiLlama)
 
