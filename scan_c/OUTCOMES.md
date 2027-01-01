@@ -1,20 +1,20 @@
 # OUTCOMES — qué pasó después de cada decisión (incluidas las descartadas)
-**2027-01-01 16:08 UTC** · 3007 monedas seguidas · la decisión original nunca se cambia
+**2027-01-01 18:17 UTC** · 3007 monedas seguidas · la decisión original nunca se cambia
 
 | Escáner | Decisión | Monedas | con 24h | Mediana MC 24h / inicial | Muertas a 24h (≤ −50%) | Máx. ≥2x | ≥5x | ≥10x | 2x antes de −30% | 5x antes de −50% | 10x antes de −70% |
 |---|---|---|---|---|---|---|---|---|---|---|---|
 | A | NO | 1 | 1 | 1.00x | 0% | 0% | 0% | 0% | 0% (n=1) | 0% (n=1) | — |
-| B | DESCARTAR | 1759 | 962 | 0.32x | 73% | 22% | 5% | 2% | 5% (n=1640) | 2% (n=1629) | 2% (n=1280) |
-| B | FUERA | 200 | 160 | 0.42x | 83% | 47% | 10% | 2% | 8% (n=162) | 8% (n=156) | 7% (n=43) |
-| B | WATCH | 720 | 547 | 0.24x | 90% | 37% | 11% | 5% | 11% (n=551) | 8% (n=547) | 6% (n=436) |
-| C-meta | 🟡 META ACTIVÁNDOSE | 326 | 186 | 0.85x | 30% | 24% | 7% | 2% | 42% (n=105) | 24% (n=70) | 12% (n=43) |
+| B | DESCARTAR | 1759 | 962 | 0.32x | 73% | 22% | 5% | 2% | 5% (n=1643) | 2% (n=1632) | 2% (n=1283) |
+| B | FUERA | 200 | 160 | 0.42x | 83% | 47% | 10% | 2% | 8% (n=163) | 8% (n=157) | 7% (n=44) |
+| B | WATCH | 720 | 548 | 0.24x | 90% | 37% | 11% | 5% | 11% (n=551) | 8% (n=547) | 6% (n=436) |
+| C-meta | 🟡 META ACTIVÁNDOSE | 326 | 186 | 0.85x | 30% | 25% | 7% | 2% | 42% (n=106) | 24% (n=70) | 12% (n=43) |
 | C-meta | 🟢 CANDIDATA | 1 | 1 | 0.03x | 100% | 0% | 0% | 0% | 0% (n=1) | 0% (n=1) | 0% (n=1) |
 
 ## ¿Qué filtro mata ganadoras? (descartadas por motivo)
 
 | Motivo del descarte | Monedas | con 24h | Mediana 24h | Muertas a 24h | Máx. ≥5x | ≥10x | 2x antes de −30% | 5x antes de −50% | 10x antes de −70% |
 |---|---|---|---|---|---|---|---|---|---|
-| concentración | 1208 | 463 | 0.45x | 53% | 3% | 1% | 2% (n=1125) | 1% (n=1119) | 1% (n=931) |
+| concentración | 1208 | 463 | 0.45x | 53% | 3% | 1% | 2% (n=1128) | 1% (n=1122) | 1% (n=934) |
 | dev vendió | 320 | 285 | 0.25x | 93% | 8% | 3% | 9% (n=294) | 4% (n=290) | 4% (n=201) |
 | compras en el bloque de creación | 217 | 200 | 0.26x | 92% | 8% | 3% | 9% (n=207) | 5% (n=206) | 4% (n=140) |
 | volumen en bucle | 12 | 12 | 0.34x | 92% | 8% | 8% | 17% (n=12) | 0% (n=12) | 0% (n=6) |
