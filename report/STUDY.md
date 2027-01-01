@@ -1,8 +1,8 @@
 # ESTUDIO · ¿qué entrada y qué forma de vender dan más 10x–50x cobrados?
-**2027-01-01 08:23 UTC** · fuente: todas las graduadas de pump.fun (PumpSwap)
+**2027-01-01 17:27 UTC** · fuente: todas las graduadas de pump.fun (PumpSwap)
 
-- Monedas revisadas: **66,526 / 206,007** (32%) · con pico ≥ $500k: **13,666**
-- Entradas simuladas: **1,099 monedas** · **100% con < 180 días de datos después** (⚠️ con tanta censura el estudio todavía no puede afirmar nada sobre 50x)
+- Monedas revisadas: **66,615 / 206,007** (32%) · con pico ≥ $500k: **13,680**
+- Entradas simuladas: **1,100 monedas** · **100% con < 180 días de datos después** (⚠️ con tanta censura el estudio todavía no puede afirmar nada sobre 50x)
 
 ## Ranking (EV = lo que multiplicas de media por operación, cobrado con esa regla de venta)
 
@@ -16,10 +16,10 @@
 | 6 | dd85_mc50k_72h_base | escalonada | 135 | 1.82x | 0.78x–2.56x | 0.96x ⚠️ | 0.95x | 1.23x | 1% | 1% | -22% | -22% |
 | 7 | dd85_mc150k_72h_base | escalonada | 142 | 1.77x | 0.80x–2.49x | 0.95x ⚠️ | 0.94x | 1.21x | 1% | 1% | +1133% | -22% |
 | 8 | dd70_mc150k_72h_base | escalonada | 144 | 1.77x | 0.80x–2.49x | 0.95x ⚠️ | 0.95x | 1.22x | 1% | 1% | +1133% | -22% |
-| 9 | TIPO_SOAP_pico200k_dd75_mc50k_72h_base | trailing | 296 | 1.64x | 0.88x–2.20x | 0.95x ⚠️ | 0.95x | 1.19x | 0% | 0% | -4% | -21% |
+| 9 | TIPO_SOAP_pico200k_dd75_mc50k_72h_base | trailing | 297 | 1.63x | 0.84x–2.20x | 0.95x ⚠️ | 0.95x | 1.19x | 0% | 0% | -9% | -21% |
 | 10 | REF_dd85_mc150k_sin_base | trailing | 515 | 1.43x | 0.98x–1.90x | 1.00x | 0.98x | 1.26x | 0% | 0% | +39% | -29% |
 | 11 | REF_dd70_mc150k_sin_base | trailing | 521 | 1.42x | 0.97x–1.88x | 0.99x ⚠️ | 0.98x | 1.27x | 0% | 0% | -3% | -28% |
-| 12 | TIPO_SOAP_pico200k_dd75_mc50k_72h_base | escalonada | 296 | 1.37x | 0.89x–1.70x | 0.97x ⚠️ | 0.95x | 1.21x | 0% | 0% | +1% | -18% |
+| 12 | TIPO_SOAP_pico200k_dd75_mc50k_72h_base | escalonada | 297 | 1.37x | 0.85x–1.70x | 0.97x ⚠️ | 0.95x | 1.21x | 0% | 0% | -4% | -18% |
 | 13 | REF_dd85_mc150k_sin_base | escalonada | 515 | 1.29x | 1.04x–1.57x | 1.03x | 0.98x | 1.28x | 0% | 0% | +65% | -21% |
 | 14 | REF_dd70_mc150k_sin_base | escalonada | 521 | 1.28x | 1.03x–1.55x | 1.02x | 0.98x | 1.28x | 0% | 0% | +21% | -23% |
 | 15 | REF_dd85_mc150k_sin_base | tuya | 515 | 1.04x | 1.03x–1.17x | 1.02x | 0.99x | 1.30x | 0% | 0% | +54% | -19% |
