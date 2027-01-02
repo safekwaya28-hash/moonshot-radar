@@ -1,5 +1,5 @@
 # SCAN C — Meta / Flywheel
-**2027-01-02 19:30 UTC** · cambios estructurales de días/semanas · nunca es orden de compra: la entrada la decides tú
+**2027-01-02 21:43 UTC** · cambios estructurales de días/semanas · nunca es orden de compra: la entrada la decides tú
 
 > GeckoTerminal no disponible: no responde: https://api.geckoterminal.com/api/v2/networks/solana/new_pools
 
@@ -9,9 +9,9 @@
 - **Quote:** `SATqS9DYpLQsM2z51P4QCoqJRHa5wboV4qjJerJRUSH`
 - **Pools nuevos:** 1h 0 (antes 0) · 6h 14 (antes 0, nuevo) · 24h 14 (antes 0, nuevo)
 - **Amplitud (24h):** 14 tokens distintos · 0 superan $100k · 0 superan $1M · el mayor = — del volumen
-- **Token de pago:** MC $43407.77M · volumen 24h $20.21M · liquidez $23.70M
+- **Token de pago:** MC $4.30M · volumen 24h $786.5k · liquidez $505.7k
 - **Catalizador:** META ACCELERATION (pools 24h nuevo)
-- **Riesgos:** concentración: top10 27%, wallet máx 21.2%; liquidez 0% del MC
+- **Riesgos:** concentración: top10 28%, wallet máx 21.2%
 - **Descartado por seguridad:** mint authority activa
 
 ### ⚪ en observación — WIF
@@ -60,7 +60,7 @@
 
 ### 🟡 FLYWHEEL ACELERANDO — Geodnet (Oracle)
 - **Ingresos 7d:** $374.9k · 7d anteriores $141.4k · cambio 2.7×
-- **Ingresos 24h:** $49.3k · 24h anteriores $78.0k · -37% (¿sigue acelerando hoy?)
+- **Ingresos 24h:** $24.6k · 24h anteriores $78.0k · -68% (¿sigue acelerando hoy?)
 - **A holders (recompras/quemas/repartos) 7d:** $299.9k
 - **Token:** sin token listado en CoinGecko
 

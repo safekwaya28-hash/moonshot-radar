@@ -1,12 +1,12 @@
 # OUTCOMES — qué pasó después de cada decisión (incluidas las descartadas)
-**2027-01-02 19:30 UTC** · 3024 monedas seguidas · la decisión original nunca se cambia
+**2027-01-02 21:43 UTC** · 3029 monedas seguidas · la decisión original nunca se cambia
 
 | Escáner | Decisión | Monedas | con 24h | Mediana MC 24h / inicial | Muertas a 24h (≤ −50%) | Máx. ≥2x | ≥5x | ≥10x | 2x antes de −30% | 5x antes de −50% | 10x antes de −70% |
 |---|---|---|---|---|---|---|---|---|---|---|---|
 | A | NO | 1 | 1 | 1.00x | 0% | 0% | 0% | 0% | 0% (n=1) | 0% (n=1) | — |
-| B | DESCARTAR | 1771 | 966 | 0.31x | 73% | 22% | 5% | 2% | 4% (n=1654) | 2% (n=1643) | 2% (n=1294) |
-| B | FUERA | 200 | 160 | 0.42x | 83% | 47% | 10% | 2% | 8% (n=163) | 8% (n=157) | 7% (n=44) |
-| B | WATCH | 725 | 548 | 0.24x | 90% | 38% | 11% | 5% | 11% (n=555) | 8% (n=551) | 6% (n=439) |
+| B | DESCARTAR | 1772 | 968 | 0.31x | 73% | 22% | 5% | 2% | 4% (n=1655) | 2% (n=1644) | 2% (n=1295) |
+| B | FUERA | 201 | 160 | 0.42x | 83% | 47% | 10% | 2% | 8% (n=164) | 8% (n=158) | 7% (n=45) |
+| B | WATCH | 728 | 550 | 0.24x | 90% | 37% | 11% | 5% | 11% (n=557) | 8% (n=553) | 6% (n=441) |
 | C-meta | 🟡 META ACTIVÁNDOSE | 326 | 187 | 0.85x | 29% | 25% | 7% | 2% | 42% (n=106) | 24% (n=70) | 12% (n=43) |
 | C-meta | 🟢 CANDIDATA | 1 | 1 | 0.03x | 100% | 0% | 0% | 0% | 0% (n=1) | 0% (n=1) | 0% (n=1) |
 
@@ -14,7 +14,7 @@
 
 | Motivo del descarte | Monedas | con 24h | Mediana 24h | Muertas a 24h | Máx. ≥5x | ≥10x | 2x antes de −30% | 5x antes de −50% | 10x antes de −70% |
 |---|---|---|---|---|---|---|---|---|---|
-| concentración | 1217 | 465 | 0.44x | 53% | 3% | 1% | 2% (n=1137) | 1% (n=1131) | 1% (n=943) |
+| concentración | 1218 | 467 | 0.44x | 53% | 3% | 1% | 2% (n=1138) | 1% (n=1132) | 1% (n=944) |
 | dev vendió | 323 | 287 | 0.25x | 93% | 8% | 3% | 8% (n=296) | 4% (n=292) | 4% (n=203) |
 | compras en el bloque de creación | 217 | 200 | 0.26x | 92% | 8% | 3% | 9% (n=207) | 5% (n=206) | 4% (n=140) |
 | volumen en bucle | 12 | 12 | 0.34x | 92% | 8% | 8% | 17% (n=12) | 0% (n=12) | 0% (n=6) |
