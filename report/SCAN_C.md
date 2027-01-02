@@ -1,17 +1,13 @@
 # SCAN C — Meta / Flywheel
-**2027-01-01 23:51 UTC** · cambios estructurales de días/semanas · nunca es orden de compra: la entrada la decides tú
+**2027-01-02 02:57 UTC** · cambios estructurales de días/semanas · nunca es orden de compra: la entrada la decides tú
 
-## Metas por token de pago (1 activándose)
+> GeckoTerminal no disponible: no responde: https://api.geckoterminal.com/api/v2/networks/solana/new_pools
 
-### 🟡 META ACTIVÁNDOSE — SPCX
+## Metas por token de pago (0 activándose)
+
+### ⚪ en observación — SPCX
 - **Quote:** `SPCXxcqXj6e5dJDVNovHN8744zkbhM2bYudU45BimGb`
-- **Pools nuevos:** 1h 0 (antes 0) · 6h 0 (antes 9, -100%) · 24h 10 (antes 0, nuevo)
-- **Amplitud (24h):** 10 tokens distintos · 0 superan $100k · 0 superan $1M · el mayor = 46% del volumen
-- **Token de pago:** MC — · volumen 24h $3.16M · liquidez $2.64M
-- **Líder (más volumen):** AGI `BB65c8bgsn2HqaX1J2Qo3qCC2rpUJcxuDtsMka7Epump` · MC $3.1k · vol 24h $17.4k · 24h -15.37%
-- **Líder (mayor subida 24h):** AGI `BRpZrDm5uk4StjryU4X1yWVwvVNG7Tze6Fspqfiupump` · MC $3.1k · vol 24h $101 · 24h -4.7%
-- **Catalizador:** META ACCELERATION (pools 24h nuevo)
-- **Riesgos:** liquidez 0% del MC
+- **Pools nuevos:** 1h 0 (antes 0) · 6h 0 (antes 9, -100%) · 24h 9 (antes 1, +800%)
 
 ### ⚪ en observación — FART
 - **Quote:** `EHUK2zbKeDSX3L5nJdHrRUx6Lm6Ruf2kH2mmd1azCMQe`
@@ -23,23 +19,19 @@
 
 ### ⚪ en observación — LoveyDovey
 - **Quote:** `CGg4R9pdMkZrvNhPKr1NmAMjS2LjEBpAYfrTPh2vpump`
-- **Pools nuevos:** 1h 0 (antes 0) · 6h 6 (antes 0, nuevo) · 24h 6 (antes 0, nuevo)
-
-### ⚪ en observación — PUMP
-- **Quote:** `pumpCmXqMfrsAkQ5r49WcJnRayYRqmXz6ae8H7H9Dfn`
-- **Pools nuevos:** 1h 0 (antes 2) · 6h 3 (antes 1, +200%) · 24h 5 (antes 2, +150%)
+- **Pools nuevos:** 1h 0 (antes 0) · 6h 0 (antes 6, -100%) · 24h 6 (antes 0, nuevo)
 
 ### ⚪ en observación — WIF
 - **Quote:** `7YsDXgFz7mMtiTfz385VPpErvWTjfE43thGdz4tzpump`
-- **Pools nuevos:** 1h 5 (antes 0) · 6h 5 (antes 0, nuevo) · 24h 5 (antes 0, nuevo)
+- **Pools nuevos:** 1h 0 (antes 0) · 6h 5 (antes 0, nuevo) · 24h 5 (antes 0, nuevo)
 
 ### ⚪ en observación — Peace
 - **Quote:** `uoGmpEGmFyZHB28MmSRnEbtnr2peM45fV9UCmwhpump`
-- **Pools nuevos:** 1h 5 (antes 0) · 6h 5 (antes 0, nuevo) · 24h 5 (antes 0, nuevo)
+- **Pools nuevos:** 1h 0 (antes 0) · 6h 5 (antes 0, nuevo) · 24h 5 (antes 0, nuevo)
 
-### ⚪ en observación — Pirinolo
-- **Quote:** `C4hPjcK4Bfcs5vrj5TYExkxFLvKE8wMSGgyHUbwpump`
-- **Pools nuevos:** 1h 0 (antes 0) · 6h 0 (antes 0, —) · 24h 4 (antes 0, nuevo)
+### ⚪ en observación — PUMP
+- **Quote:** `pumpCmXqMfrsAkQ5r49WcJnRayYRqmXz6ae8H7H9Dfn`
+- **Pools nuevos:** 1h 0 (antes 0) · 6h 2 (antes 2, +0%) · 24h 4 (antes 3, +33%)
 
 ### ⚪ en observación — SPCXx
 - **Quote:** `Xs3oZwbHvqis4NYcf4YKWmEia2eC84wSiVrcYcTqpH8`
@@ -47,31 +39,35 @@
 
 ### ⚪ en observación — LM
 - **Quote:** `J7qAaHruypLdFUJzViWqvNL8NdRr8SBhsNRCFWyNpump`
-- **Pools nuevos:** 1h 0 (antes 0) · 6h 4 (antes 0, nuevo) · 24h 4 (antes 0, nuevo)
+- **Pools nuevos:** 1h 0 (antes 0) · 6h 0 (antes 4, -100%) · 24h 4 (antes 0, nuevo)
+
+### ⚪ en observación — DJT
+- **Quote:** `DJTu7vi8norVzdVAffgvb39VP7wjKeTsgaMBJrzfxvoF`
+- **Pools nuevos:** 1h 0 (antes 0) · 6h 1 (antes 2, -50%) · 24h 3 (antes 0, nuevo)
 
 ## Plataformas con ingresos acelerando (DefiLlama)
 
 ### 🟡 FLYWHEEL ACELERANDO — Sat Rush (Gamified Mining)
-- **Ingresos 7d:** $795.8k · 7d anteriores $342.7k · cambio 2.3×
-- **Ingresos 24h:** $114.5k · 24h anteriores $113.0k · +1% (¿sigue acelerando hoy?)
-- **A holders (recompras/quemas/repartos) 7d:** $710.7k
+- **Ingresos 7d:** $881.1k · 7d anteriores $351.7k · cambio 2.5×
+- **Ingresos 24h:** $140.3k · 24h anteriores $114.5k · +23% (¿sigue acelerando hoy?)
+- **A holders (recompras/quemas/repartos) 7d:** $787.0k
 - **Token:** sin token listado en CoinGecko
 
 ### 🟡 FLYWHEEL ACELERANDO — Geodnet (Oracle)
-- **Ingresos 7d:** $381.0k · 7d anteriores $129.8k · cambio 2.9×
-- **Ingresos 24h:** $29.5k · 24h anteriores $71.5k · -59% (¿sigue acelerando hoy?)
-- **A holders (recompras/quemas/repartos) 7d:** $304.8k
+- **Ingresos 7d:** $374.9k · 7d anteriores $141.4k · cambio 2.7×
+- **Ingresos 24h:** $24.7k · 24h anteriores $78.0k · -68% (¿sigue acelerando hoy?)
+- **A holders (recompras/quemas/repartos) 7d:** $299.9k
 - **Token:** sin token listado en CoinGecko
 
 ### 🟡 FLYWHEEL ACELERANDO — Phygitals (Physical TCG)
-- **Ingresos 7d:** $137.0k · 7d anteriores $48.0k · cambio 2.9×
-- **Ingresos 24h:** $0 · 24h anteriores $29.7k · -100% (¿sigue acelerando hoy?)
+- **Ingresos 7d:** $131.9k · 7d anteriores $42.1k · cambio 3.1×
+- **Ingresos 24h:** $0 · 24h anteriores $0 · — (¿sigue acelerando hoy?)
 - **A holders (recompras/quemas/repartos) 7d:** $0
 - **Token:** sin token listado en CoinGecko
 
 ### 🟡 FLYWHEEL ACELERANDO — Huma (RWA)
-- **Ingresos 7d:** $100.9k · 7d anteriores $7 · cambio 14190.2×
-- **Ingresos 24h:** $96.2k · 24h anteriores $3 · +3699131% (¿sigue acelerando hoy?)
+- **Ingresos 7d:** $100.9k · 7d anteriores $7 · cambio 13726.8×
+- **Ingresos 24h:** $96.2k · 24h anteriores $96.2k · +0% (¿sigue acelerando hoy?)
 - **A holders (recompras/quemas/repartos) 7d:** $0
 - **Token:** sin token listado en CoinGecko
 
