@@ -1,5 +1,5 @@
 # SCAN C — Meta / Flywheel
-**2027-01-02 10:37 UTC** · cambios estructurales de días/semanas · nunca es orden de compra: la entrada la decides tú
+**2027-01-02 14:06 UTC** · cambios estructurales de días/semanas · nunca es orden de compra: la entrada la decides tú
 
 > GeckoTerminal no disponible: no responde: https://api.geckoterminal.com/api/v2/networks/solana/new_pools
 
@@ -23,11 +23,11 @@
 
 ### ⚪ en observación — WIF
 - **Quote:** `7YsDXgFz7mMtiTfz385VPpErvWTjfE43thGdz4tzpump`
-- **Pools nuevos:** 1h 0 (antes 0) · 6h 0 (antes 5, -100%) · 24h 5 (antes 0, nuevo)
+- **Pools nuevos:** 1h 0 (antes 0) · 6h 0 (antes 0, —) · 24h 5 (antes 0, nuevo)
 
 ### ⚪ en observación — Peace
 - **Quote:** `uoGmpEGmFyZHB28MmSRnEbtnr2peM45fV9UCmwhpump`
-- **Pools nuevos:** 1h 0 (antes 0) · 6h 0 (antes 5, -100%) · 24h 5 (antes 0, nuevo)
+- **Pools nuevos:** 1h 0 (antes 0) · 6h 0 (antes 0, —) · 24h 5 (antes 0, nuevo)
 
 ### ⚪ en observación — PUMP
 - **Quote:** `pumpCmXqMfrsAkQ5r49WcJnRayYRqmXz6ae8H7H9Dfn`
@@ -43,7 +43,7 @@
 
 ### ⚪ en observación — DJT
 - **Quote:** `DJTu7vi8norVzdVAffgvb39VP7wjKeTsgaMBJrzfxvoF`
-- **Pools nuevos:** 1h 0 (antes 0) · 6h 0 (antes 1, -100%) · 24h 3 (antes 0, nuevo)
+- **Pools nuevos:** 1h 0 (antes 0) · 6h 0 (antes 0, —) · 24h 3 (antes 0, nuevo)
 
 ## Plataformas con ingresos acelerando (DefiLlama)
 
@@ -67,7 +67,7 @@
 
 ### 🟡 FLYWHEEL ACELERANDO — Huma (RWA)
 - **Ingresos 7d:** $100.9k · 7d anteriores $7 · cambio 13726.8×
-- **Ingresos 24h:** $96.2k · 24h anteriores $96.2k · +0% (¿sigue acelerando hoy?)
+- **Ingresos 24h:** $0 · 24h anteriores $96.2k · -100% (¿sigue acelerando hoy?)
 - **A holders (recompras/quemas/repartos) 7d:** $0
 - **Token:** sin token listado en CoinGecko
 
